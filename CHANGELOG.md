@@ -2,6 +2,20 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 30/11/2026 — controllo automatico dei contatti
+- Copie del server del 30/11/2026 (branch `copie-siti`). Controllate 870 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.725 numeri: sono nella copia della loro pagina. `verified` ora è 2026-11-30, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
+- Dubbi con un numero diverso sulla pagina (un `todo` nell'azienda, decide una persona):
+  - Napoli 2 Nord, URP: nei dati 081 18840933, sulla pagina 081 18840226, 081 18840609, 081 18840248, 081 18840763, 081 18840764.
+  - Rieti, PUA di Magliano Sabina: nei dati 0744 912286, sulla pagina 0744/ 912222. Anche l'orario è diverso (pagina: lunedì e giovedì 8.30–14).
+  - Medio Campidano, centralino: nei dati 070 93841, sulla pagina 070/93781.
+  - Ogliastra, PUA di Tortolì: nei dati 0782 600374, sulla pagina 0782 451 642.
+  - Palermo, Ospedali Cervello e Villa Sofia (cartelle cliniche): 091 7802080 e 091 7804074 non sono più sulla pagina.
+  - Milano, PUA di Rozzano: sulla pagina c'è ancora 02 9805.8990 – 02 9805.8991 (già nel `todo` del 26/10).
+- Pagine non scaricate (numeri non ricontrollati, un `todo`): URP dell'ASP di Reggio Calabria (503); 4 pagine della Regione Liguria (403); ASST Bergamo Ovest, 68.asp e 642.asp (404); URP del San Gerardo di Monza (nessuna risposta); ASST Sette Laghi, prenotazioni (404); screening dell'ASP di Trapani (503).
+- Pagine che ora portano a un altro indirizzo (un `todo`): AUSL di Imola, guardia medica (alla homepage); ASL TO3, URP (a `/urp-2/`, il numero c'è); ASL Lecce, centralino e 5 guardie mediche, e ASL Taranto, 4 uffici protesi (alla homepage del portale). ASST Brianza, URP: già nel `todo`.
+- Solo segnalati: orari diversi a Maniago (PUA, mercoledì 12.30–15.30 sulla pagina), San Cataldo (presidi, martedì 9–12.30), Grosseto (URP su appuntamento dal 28 ottobre), Augusta (PUA, già noto). Indirizzi: San Vito al Tagliamento (sulla pagina Via della Bontà 2), PUA di Chieti (la pagina non scrive Via Tiro a Segno 8). Già noti: Enna (7 numeri, JavaScript), Ragusa (4 PUA), Caltanissetta e Ospedale Civico di Palermo (`proof: "estratto"`), Firenze, Alto Adige (guardia medica di Bolzano, CUPP). Homepage che non rispondono (403): ASP di Vibo Valentia, ASL VCO (già nel `todo`).
+
 ## 09/11/2026 — Home sul telefono: le schede subito
 
 - Sul telefono, sopra le schede c'era un muro di testo. Ora in alto restano il titolo, «Siamo volontari» e la regione. La descrizione si nasconde; la frase sulla regione va nel riquadro in fondo (`js/home.js`, `css/style.css`). Controllo nuovo in `tests/errori-noti.test.mjs`.
