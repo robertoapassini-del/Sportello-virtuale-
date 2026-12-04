@@ -1,33 +1,33 @@
 {
  "regione": "abruzzo",
- "aggiornato": "2026-12-03T02:34:02.226Z",
+ "aggiornato": "2026-12-04T02:33:57.657Z",
  "pagine": [
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/84e6c2ee4f18.txt",
    "titolo": "Home page | ASL2 Abruzzo",
-   "sha": "6914c04e035bd553e8b4c14a74b33fae3f5c1ce7103a75f15128f7f6000c1ca1",
-   "caratteri": 5147,
+   "sha": "386927517e4803d5e77cf7a72d744d5c05422a66d8934fe6ed3297bd974f2c97",
+   "caratteri": 5186,
    "cambiata": true
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/strutture/continuita-assistenziale/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/7825b1bcde97.txt",
    "titolo": "Postazioni di continuità assistenziale (ex guardia medica) | ASL2 Abruzzo",
    "sha": "8840c9cdfdff638bc337100361d01033483677019e41b3931fb13362ecd815e1",
    "caratteri": 7697,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/834827f824ed.txt",
    "titolo": "Cure domiciliari | ASL2 Abruzzo",
@@ -103,12 +103,12 @@
      "testo": "Informativa sul trattamento dei dati personali per l’assistenza domiciliare programmata e integrata"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://sanita.regione.abruzzo.it/servizi-online",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "chieti/dfd098b78ada.txt",
@@ -120,20 +120,16 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/centro-unico-di-prenotazione-cup/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/4184f8f9385b.txt",
    "titolo": "Centro unico di prenotazione – Cup | ASL2 Abruzzo",
-   "sha": "581ef8ae9f3b51f2ff05441447e42fcb918d447872ba58da85da80998bb00ff2",
-   "caratteri": 10271,
+   "sha": "3328d0113ad490cab0a4755803b05f2b5c6a4fb61e42f691947e201c4eb6f51a",
+   "caratteri": 10362,
    "link_pdf": [
     {
      "url": "https://www.asl2abruzzo.it/files/su_del_del-dg_1995_2023.pdf",
      "testo": "Piano operativo per il recupero delle liste di attesa, anno 2023"
-    },
-    {
-     "url": "https://www.info.asl2abruzzo.it/files/ddg-838-del-09.06.2022-piano-operativo-aziendale.pdf",
-     "testo": "Piano operativo per il recupero delle liste di attesa, anno 2022"
     },
     {
      "url": "https://www.asl2abruzzo.it/files/210811_delibera_dg_869_revisione-piano-industriale-anno-2021.pdf",
@@ -165,7 +161,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/urp-e-privacy/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/be790db3762c.txt",
    "titolo": "Urp e privacy | ASL2 Abruzzo",
@@ -193,12 +189,12 @@
      "testo": "Regolamento per l'esercizio del diritto di accesso ai documenti amministrativi"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.regione.abruzzo.it/notizie/attivo-da-oggi-il-nuovo-numero-unico-116117-l-assistenza-sanitaria-non-urgente",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "chieti/246f15e14b60.txt",
@@ -210,12 +206,12 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/be089fcc946e.txt",
    "titolo": "Casa della comunità hub - Chieti | ASL2 Abruzzo",
-   "sha": "ee006c4879044d636f38cc419b5f0c3af67183aa5672eb0ccf2c978384a2f24b",
-   "caratteri": 55990,
+   "sha": "4f7cdd1f82d40b322ecb63ea05d479cbe933cba1f1fab97f97b7c032688da9ed",
+   "caratteri": 55955,
    "link_pdf": [
     {
      "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/11/area-distrettuale-1_modulo-scelta-revoca-medico.pdf",
@@ -242,19 +238,19 @@
      "testo": "Delega dichiarazione esenzione ticket per reddito"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/distretto-chieti/istanza-esenzione-ticket-per-malattia.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/istanza-esenzione-ticket-per-malattia.pdf",
      "testo": "Istanza esenzione ticket per malattia"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/distretto-chieti/richiesta-esenzione-ticket-per-malattia-rara.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/richiesta-esenzione-ticket-per-malattia-rara.pdf",
      "testo": "Richiesta esenzione ticket per malattia rara"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/certificazione-esenzione-ticket-per-malattia-cronica.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/certificazione-esenzione-ticket-per-malattia-cronica.pdf",
      "testo": "Certificazione esenzione ticket per malattia cronica"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/certificazione-esenzione-ticket-per-malattia-rara.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/certificazione-esenzione-ticket-per-malattia-rara.pdf",
      "testo": "Certificazione esenzione ticket per malattia rara"
     },
     {
@@ -262,11 +258,11 @@
      "testo": "Richiesta buoni celiachia"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/richiesta-rimborso-viaggi-pz-nefropatico-trapiantato.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/richiesta-rimborso-viaggi-pz-nefropatico-trapiantato.pdf",
      "testo": "Richiesta rimborso viaggi per paziente nefropatico trapiantato"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/scheda-paziente-nefropatico-trapiantato.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/scheda-paziente-nefropatico-trapiantato.pdf",
      "testo": "Scheda paziente nefropatico trapiantato"
     },
     {
@@ -274,7 +270,7 @@
      "testo": "Richiesta dispositivi / ausili protesici"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/modulo-prescrizione-ausili-assorbenza.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/modulo-prescrizione-ausili-assorbenza.pdf",
      "testo": "Modulo prescrizione ausili assorbenza"
     },
     {
@@ -282,23 +278,23 @@
      "testo": "Modulo prescrizione piano riabilitativo dispositivi protesici"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/dichiarazione-sostitutiva-di-morte-sospensione-fornitura-pannoloni.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/dichiarazione-sostitutiva-di-morte-sospensione-fornitura-pannoloni.pdf",
      "testo": "Dichiarazione sostitutiva di morte sospensione fornitura pannoloni"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/scheda-anamnestica-per-adi.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/scheda-anamnestica-per-adi.pdf",
      "testo": "Scheda anamnestica per Adi"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/dimissione-protetta.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/dimissione-protetta.pdf",
      "testo": "Dimissione protetta"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/scheda-anamnestica-per-cure-riabilitative-residenziali.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/scheda-anamnestica-per-cure-riabilitative-residenziali.pdf",
      "testo": "Scheda anamnestica per cure riabilitative residenziali"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/delega-presentazione-istanza-ritiro-autorizzazione.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/delega-presentazione-istanza-ritiro-autorizzazione.pdf",
      "testo": "Delega presentazione istanza ritiro autorizzazione"
     },
     {
@@ -310,7 +306,7 @@
      "testo": "Modulo richiesta erogazione benefici ai sensi dell’art. 2 comma 1, a) b) c) (Trapianti) del regolamento regionale n. 2 d"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/dichiarazioni-sostitutive.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/dichiarazioni-sostitutive.pdf",
      "testo": "Scarica Dichiarazioni sostitutive"
     },
     {
@@ -322,7 +318,7 @@
      "testo": "Informativa unica sul trattamento dei dati personali"
     },
     {
-     "url": "https://www.asl2abruzzo.it/files/distretto-chieti/delega.pdf",
+     "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/delega.pdf",
      "testo": "Atto di delega"
     },
     {
@@ -343,7 +339,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-lanciano/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/e4d86ed18ba1.txt",
    "titolo": "Casa della comunità hub di Lanciano | ASL2 Abruzzo",
@@ -363,12 +359,12 @@
      "testo": "Richiesta di benefici per celiachia"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-vasto/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/a487157731a4.txt",
    "titolo": "Casa della comunità spoke di Vasto | ASL2 Abruzzo",
@@ -400,23 +396,23 @@
      "testo": "Modulo per domanda di estensione del congedo di maternità"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/partecipa-screening-oncologici-gratuiti/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/4a9137f35bb5.txt",
    "titolo": "Partecipa agli screening oncologici gratuiti della Asl | ASL2 Abruzzo",
    "sha": "0090fdc5f96e81a8519765ddc03c48be493b43c506b1debe4d66d42deec5d39b",
    "caratteri": 4503,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/funzioni-di-staff/servizio-governo-delle-liste-dattesa-e-dei-sistemi-di-prenotazione/liste-di-attesa/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/85468a9d9208.txt",
    "titolo": "Liste di attesa | ASL2 Abruzzo",
@@ -444,12 +440,12 @@
      "testo": "Ospedale VASTO anno 2025"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-mammografico/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/83f9f66295a3.txt",
    "titolo": "Screening mammografico | ASL2 Abruzzo",
@@ -465,12 +461,12 @@
      "testo": "Consenso informato per aderire allo screening mammografico"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/lo-screening-per-la-prevenzionedei-tumori-del-colon-retto/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/0f12e4dd4eed.txt",
    "titolo": "Screening per la prevenzione dei tumori del colon retto | ASL2 Abruzzo",
@@ -482,12 +478,12 @@
      "testo": "Brochure informativa sullo screening per la prevenzione dei tumori del colon retto"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/0392059186cf.txt",
    "titolo": "Screening per la prevenzione dei tumori della cervice uterina | ASL2 Abruzzo",
@@ -543,12 +539,12 @@
      "testo": "Recapiti centri prelievo"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/files/piano-operativo-aziendale-leste-di-attesa_def.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "chieti/8938f718d8d8.txt",
    "titolo": "PIANO OPERATIVO REGIONALE LESTE DI ATTESA_DEF",
@@ -560,7 +556,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/carta-servizi_global-med-care.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
    "http": 200,
    "file": "chieti/6a4416bc5b39.txt",
@@ -573,7 +569,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/carta-servizi_rti-home-medicine.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
    "http": 200,
    "file": "chieti/ff4d45f39c7b.txt",
@@ -586,7 +582,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/carta-servizi_domys.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
    "http": 200,
    "file": "chieti/93fba7e846b1.txt",
@@ -599,7 +595,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/carta-servizi_medicasa.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
    "http": 200,
    "file": "chieti/5f75fd986e2f.txt",
@@ -612,7 +608,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/carta-servizi_rti-life-cure.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/area-territoriale/cure-domiciliari/",
    "http": 200,
    "file": "chieti/85d6781dd0cb.txt",
@@ -625,7 +621,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/modulo_segnalazioni_urp-nuovo.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/urp-e-privacy/",
    "http": 200,
    "file": "chieti/f174acdd0312.txt",
@@ -638,7 +634,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/04/urp_modulo-accesso-civico-generalizzato-2026.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/urp-e-privacy/",
    "http": 200,
    "file": "chieti/2edc17d7fad9.txt",
@@ -651,7 +647,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/04/urp_modulo-accesso-civico-semplice-2026.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/urp-e-privacy/",
    "http": 200,
    "file": "chieti/fa0e7f4b9e42.txt",
@@ -664,7 +660,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/11/area-distrettuale-1_modulo-scelta-revoca-medico.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
    "http": 200,
    "file": "chieti/e43644c36b03.txt",
@@ -677,7 +673,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/11/area-distrettuale-1_modulo-scelta-medico-non-residenti.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
    "http": 200,
    "file": "chieti/651feaca4ada.txt",
@@ -690,7 +686,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/modulo_unico-esenzione-reddito.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
    "http": 200,
    "file": "chieti/340b1712fbfb.txt",
@@ -702,21 +698,21 @@
   },
   {
    "asl": "chieti",
-   "url": "https://www.asl2abruzzo.it/files/distretto-chieti/istanza-esenzione-ticket-per-malattia.pdf",
-   "controllata": "2026-12-03",
+   "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/03/istanza-esenzione-ticket-per-malattia.pdf",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
    "http": 200,
-   "file": "chieti/a9560f1fcdc5.txt",
+   "file": "chieti/3cb897b1bfb4.txt",
    "titolo": "ASL 2 LANCIANO-VASTO-CHIETI",
    "sha": "fb9f34a1f440aaf1ac6aec9ede0accd28db047dbf87ebf14579d833ce77cbe9a",
    "caratteri": 2902,
    "pdf": true,
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/05/modulo_area-distrettuale-1_celiachia_richiesta-benefici.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-chieti/",
    "http": 200,
    "pdf": true,
@@ -725,7 +721,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/files/distretto-vasto/distretto-vasto_esenzione-ticket.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-vasto/",
    "http": 200,
    "pdf": true,
@@ -734,7 +730,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/files/modulo_accesso_cure-riabilitative_rsa-rp.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-vasto/",
    "http": 200,
    "pdf": true,
@@ -743,7 +739,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2026/07/vasto_area-distrettuale_modulo-domanda-estensione-congedo-maternita.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/strutture/altre-strutture-del-territorio/sede-di-vasto/",
    "http": 200,
    "file": "chieti/b0e715ad765c.txt",
@@ -756,7 +752,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/09/Piano_Operativo_SU_DEL_DEL-DG_1162_2025.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/funzioni-di-staff/servizio-governo-delle-liste-dattesa-e-dei-sistemi-di-prenotazione/liste-di-attesa/",
    "http": 200,
    "file": "chieti/5048754c1415.txt",
@@ -769,7 +765,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening_mammografico_brochure.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-mammografico/",
    "http": 200,
    "file": "chieti/96739663652b.txt",
@@ -782,7 +778,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/consensoinformato_screeningmammograficonew.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-mammografico/",
    "http": 200,
    "file": "chieti/2c0f5d0c3021.txt",
@@ -795,7 +791,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/Screening-Colon_PieghevoleRev3.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/lo-screening-per-la-prevenzionedei-tumori-del-colon-retto/",
    "http": 200,
    "file": "chieti/0469298aa539.txt",
@@ -808,7 +804,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening-cervice-uterina-frequently-asked-questions-faq_2017.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
    "http": 200,
    "file": "chieti/c9766777154a.txt",
@@ -821,7 +817,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening_cervice_a-chi-si-rivolge_2017.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
    "http": 200,
    "file": "chieti/18240ffb5a37.txt",
@@ -834,7 +830,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening_cervice_percorso-utente_2017.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
    "http": 200,
    "file": "chieti/e51385e7787f.txt",
@@ -847,7 +843,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening_cervice_organigramma_2017.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
    "http": 200,
    "file": "chieti/7d0ea3619e0b.txt",
@@ -860,7 +856,7 @@
   {
    "asl": "chieti",
    "url": "https://www.asl2abruzzo.it/wp-content/uploads/2025/04/screening_cervice_utilizzo-sedi_2017.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl2abruzzo.it/organizzazione/dipartimento-di-prevenzione/screening-oncologici/screening-per-la-prevenzionedei-tumori-della-cervice-uterina/",
    "http": 200,
    "file": "chieti/639ac532a30f.txt",
@@ -873,7 +869,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/2a5085bbced3.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Home",
@@ -884,7 +880,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/pagina37_continuit-assistenziale-ex-guardia-medica.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/9270581625be.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Continuit&agrave; assistenziale (ex Guardia Medica)",
@@ -895,7 +891,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/pagina516_cure-domiciliari.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/d60aa1399d68.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Cure domiciliari",
@@ -906,7 +902,7 @@
   {
    "asl": "laquila",
    "url": "https://sanita.regione.abruzzo.it/servizi-online",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "laquila/dfd098b78ada.txt",
@@ -918,7 +914,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/pagina529_urp.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/9f084a13105c.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - URP",
@@ -935,7 +931,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/pagina509_prenota-e-disdici-telefonicamente.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/3a72ff9d7831.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Prenota e disdici telefonicamente",
@@ -946,7 +942,7 @@
   {
    "asl": "laquila",
    "url": "https://www.regione.abruzzo.it/notizie/attivo-da-oggi-il-nuovo-numero-unico-116117-l-assistenza-sanitaria-non-urgente",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "laquila/246f15e14b60.txt",
@@ -958,7 +954,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/pagina536_liste-dattesa.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/ed95a2ab40f3.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Liste d'Attesa",
@@ -975,7 +971,7 @@
   {
    "asl": "laquila",
    "url": "https://www.asl1abruzzo.it/moduli/output_immagine.php?id=2135",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "laquila/557b1f144c62.txt",
    "titolo": "\\",
@@ -987,7 +983,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/f92bb44c4751.txt",
    "titolo": "Home Page - Azienda USL di Pescara",
@@ -998,7 +994,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/DettaglioStruttura.jsp?id=4&idSezione=11",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/3b679688ef40.txt",
    "titolo": "Guardia Medica – Continuità Assistenziale - Azienda USL di Pescara",
@@ -1009,7 +1005,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?idSezione=898",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/72a30fd59605.txt",
    "titolo": "Assistenza Domiciliare Integrata (ADI) - Azienda USL di Pescara",
@@ -1078,7 +1074,7 @@
   {
    "asl": "pescara",
    "url": "https://sanita.regione.abruzzo.it/servizi-online",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "pescara/dfd098b78ada.txt",
@@ -1090,7 +1086,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/6932ea51f541.txt",
    "titolo": "Centro Unico Prenotazioni (CUP) - Azienda USL di Pescara",
@@ -1139,7 +1135,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?idSezione=59",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/8a3160a280b3.txt",
    "titolo": "Ufficio Relazioni con il Pubblico - Azienda USL di Pescara",
@@ -1172,7 +1168,7 @@
   {
    "asl": "pescara",
    "url": "https://www.regione.abruzzo.it/notizie/attivo-da-oggi-il-nuovo-numero-unico-116117-l-assistenza-sanitaria-non-urgente",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "pescara/246f15e14b60.txt",
@@ -1184,7 +1180,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/DettaglioStruttura.jsp?id=108&idSezione=11",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/4c4cc7eabd07.txt",
    "titolo": "Screening Oncologici - Azienda USL di Pescara",
@@ -1205,7 +1201,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?idSezione=1105",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "pescara/35f1f68b6571.txt",
    "titolo": "Liste di attesa e percorsi di tutela nella ASL di Pescara - Azienda USL di Pescara",
@@ -1238,7 +1234,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/modulo%20richiesta%20proroga%20di%20pz%20in%20ADI_161031040809.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=898",
    "http": 200,
    "pdf": true,
@@ -1247,7 +1243,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/percorsi/cittadini/adi/opuscolo%20SNG_prendersi%20cura%201.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=898",
    "http": 200,
    "file": "pescara/2e44afa9a93b.txt",
@@ -1260,7 +1256,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/percorsi/cittadini/adi/cod%20137779_opuscolo%20PEG_prendersi%20cura%202%20-%20PROTETTO.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=898",
    "http": 200,
    "file": "pescara/54ce6faf0033.txt",
@@ -1273,7 +1269,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/percorsi/cittadini/adi/VademecumAnziani%20-%20Breve%20guida%20per%20colui%20che%20si%20prende%20cura%20del%20paziente%20Caregiver%20familiare.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=898",
    "http": 200,
    "file": "pescara/e90f41170492.txt",
@@ -1286,7 +1282,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/COMUNICAZIONI%20INERENTI%20LA%20MANCATA%20DISDETTA%20AL%20CUP%20AZIENDALE%20%20DELLE%20PRESTAZIONI%20PRENOTATE%20ENTRO%202%20GIORNI%20LAVORATIVI%20ANTECENTI%20L%E2%80%99APPUNTAMENTO%20DELLE%20PRESTAZIONI.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
    "http": 200,
    "file": "pescara/fc955b7fcda8.txt",
@@ -1299,7 +1295,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/INFORMAZIONI%20AGLI%20UTENTI%20SUI%20PERCORSI%20DI%20TUTELA.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
    "http": 200,
    "file": "pescara/2e38b3510785.txt",
@@ -1312,7 +1308,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/Modalit%C3%A0%20di%20prenotazione%20delle%20visite%20medico%20legali%20per%20rilascio%20di%20contrassegno%20per%20disabili.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
    "http": 200,
    "file": "pescara/4e5df84c9608.txt",
@@ -1325,7 +1321,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/PIANO%20NAZIONALE%20DI%20GOVERNO%20DELLE%20LISTE%20D'ATTESA%20(PNGLA)%202026-2028_%20INDIRIZZI%20OPERATIVI%20ALLE%20AZIENDE%20SANITARIE%20LOCALI%20PER%20LA%20CONFIGURAZIONE%20DELLE%20AGENDE%20DI%20PRENOTAZIONE.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
    "http": 200,
    "file": "pescara/f7374ca4dad4.txt",
@@ -1338,7 +1334,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/comunicati-stampa/Comunicato%20stampa_prenotazione%20CUP%20via%20WhatsApp_210125.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=863",
    "http": 200,
    "file": "pescara/716718ada191.txt",
@@ -1351,7 +1347,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/SCHEDA%20ISTANZA%20PERCORSO%20DI%20TUTELA_261117121624.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=59",
    "http": 200,
    "file": "pescara/c9303af16b2c.txt",
@@ -1364,7 +1360,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/MODULO%20ELOGIO_261117121529.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=59",
    "http": 200,
    "file": "pescara/31e0ff5e3d34.txt",
@@ -1377,7 +1373,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/percorsi/cittadini/screening-oncologici/Schema%20cervice%20per%20sito%20ASL%202023%20pdf.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/DettaglioStruttura.jsp?id=108&idSezione=11",
    "http": 200,
    "file": "pescara/483c450b384e.txt",
@@ -1390,7 +1386,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/percorsi/cittadini/screening-oncologici/Link%20Gisci%20per%20stranieri%20per%20sito%20ASL%202023.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/DettaglioStruttura.jsp?id=108&idSezione=11",
    "http": 200,
    "file": "pescara/c674d0b31cd3.txt",
@@ -1403,7 +1399,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/Comunicazione%20dell'attivazione%20del%20percorso%20di%20tutela%20solo%20per%20i%20soli%20residenti%20nell'ASL%20di%20Pescara%20.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=1105",
    "http": 200,
    "file": "pescara/83e52bb951b7.txt",
@@ -1416,7 +1412,7 @@
   {
    "asl": "pescara",
    "url": "https://www.asl.pe.it/allegati/SCHEDA%20ISTANZA%20PERCORSO%20DI%20TUTELA.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.asl.pe.it/Sezione.jsp?idSezione=1105",
    "http": 200,
    "file": "pescara/d0ee55379dcf.txt",
@@ -1429,12 +1425,12 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/05b30d65a47c.txt",
    "titolo": "ASL Teramo",
-   "sha": "3ab3ffaa8e7dd85242165bded727cedf18753712d853be0435ba45f1bdffad56",
-   "caratteri": 4583,
+   "sha": "a76f65792c838b4e4c5bb689d456bf878f1c4bc89a9085d851e89e779f626e24",
+   "caratteri": 4788,
    "link_pdf": [
     {
      "url": "https://www.aslteramo.it/wp-content/uploads/2020/01/Organigramma-Aziendale-2020.pdf",
@@ -1450,11 +1446,11 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/servizi-sanitari/guardia-medica/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/1a6c122acb81.txt",
    "titolo": "ASL Teramo | Guardia medica",
-   "sha": "41dfc6f1ad514fc6c71be715466adaefbf48be0a35a8cef937ad931d602b9fb3",
+   "sha": "9610516f8dd1bd6c39da05e9d692a3c210a58a6470b8b597e173563cbd9d9c4d",
    "caratteri": 3898,
    "link_pdf": [
     {
@@ -1471,11 +1467,11 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/servizio-cure-domiciliari-adi/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/0b60fd7c1527.txt",
    "titolo": "Cure Domiciliari – ADI – Azienda Sanitaria Locale di Teramo",
-   "sha": "f448ba334ef74508d4018a94c061a2f35f2003278bbcdd23180cc39e51e3e652",
+   "sha": "cde0f4b4060d1ef1ee4bdfc5aa7b6f552ace76e9392ffe63a658c470d3b5fef1",
    "caratteri": 9214,
    "link_pdf": [
     {
@@ -1532,7 +1528,7 @@
   {
    "asl": "teramo",
    "url": "https://sanita.regione.abruzzo.it/servizi-online",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "teramo/dfd098b78ada.txt",
@@ -1544,11 +1540,11 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/contatti/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/b5041cabb133.txt",
    "titolo": "Contatti – Azienda Sanitaria Locale di Teramo",
-   "sha": "775bee8588aaffcce9ffe5893ed4535ae19cf9ef57e0bbbe34c257a5fbf433cc",
+   "sha": "cebe300b88b522acad0d7153a07d2df9785df029f94a114af776ba4b1cad0c5f",
    "caratteri": 4551,
    "link_pdf": [
     {
@@ -1565,11 +1561,11 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/cittadini-utenti/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/f58daad63724.txt",
    "titolo": "ASL Teramo | Come fare per… Cittadini Utenti",
-   "sha": "8b9b76d24b144e2ef0ffeb1b2de7c1f41b3ad8129f9214bb1184f2f9d3fe4d0f",
+   "sha": "0e6e7ef0510bd1dcc61658b70af8a82249bc6ef6c1435a0e2a89414726fa2e3c",
    "caratteri": 50330,
    "link_pdf": [
     {
@@ -1622,7 +1618,7 @@
   {
    "asl": "teramo",
    "url": "https://www.regione.abruzzo.it/notizie/attivo-da-oggi-il-nuovo-numero-unico-116117-l-assistenza-sanitaria-non-urgente",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "teramo/246f15e14b60.txt",
@@ -1634,12 +1630,12 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/sos-liste-di-attesa-da-oggi-al-via-un-nuovo-servizio/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "teramo/5cf8b65c79d1.txt",
    "titolo": "“Sos liste di attesa”, da oggi al via un nuovo servizio – Azienda Sanitaria Locale di Teramo",
-   "sha": "e2659ae9335b1de17b3d993cedee88494994c26362bb8535865ea5f3ddc18b6f",
-   "caratteri": 5875,
+   "sha": "44efd9f0eaf10b6afe79cf81dbeb064a4d88bb8f4547810ffae06c022887f0c8",
+   "caratteri": 5870,
    "link_pdf": [
     {
      "url": "https://www.aslteramo.it/wp-content/uploads/2020/01/Organigramma-Aziendale-2020.pdf",
@@ -1663,7 +1659,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2025/04/MODULO_ATTIVAZIONE_ADI_MMG-1-1.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/servizio-cure-domiciliari-adi/",
    "http": 200,
    "pdf": true,
@@ -1672,7 +1668,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2025/04/Scheda-dimissione-protetta-ADI.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/servizio-cure-domiciliari-adi/",
    "http": 200,
    "pdf": true,
@@ -1681,7 +1677,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2019/08/DOMANDA-ASL-TE.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/cittadini-utenti/",
    "http": 200,
    "file": "teramo/ebde2d8aff17.txt",
@@ -1694,7 +1690,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2018/04/modulo_spedizione_domicilio_2015-1.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/cittadini-utenti/",
    "http": 200,
    "pdf": true,
@@ -1703,7 +1699,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2018/05/Regolamento_pub_tut_Delibera-n.-648-del-20.06.2011.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/cittadini-utenti/",
    "http": 200,
    "file": "teramo/33bdd4651715.txt",
@@ -1716,7 +1712,7 @@
   {
    "asl": "teramo",
    "url": "https://www.aslteramo.it/wp-content/uploads/2025/10/PERCORSI-DI-TUTELA-PER-LACCESSO-ALLE-PRESTAZIONI-SANITARIE-AMBULATORIALI-IN-PRIMO-ACCESSO.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://www.aslteramo.it/sos-liste-di-attesa-da-oggi-al-via-un-nuovo-servizio/",
    "http": 200,
    "file": "teramo/dcd57e6cc6ef.txt",
@@ -1729,7 +1725,7 @@
   {
    "asl": "regole",
    "url": "https://sanita.regione.abruzzo.it/fse",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "regole/0fbb886797e8.txt",
@@ -1759,7 +1755,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.230000.230000-elencoStruttureInps.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/1aae2a6048be.txt",
    "titolo": "Portale Inps - Chieti",
@@ -1770,7 +1766,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.380000.380000-elencoStruttureInps.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/f48da065c3e3.txt",
    "titolo": "Portale Inps - L'Aquila",
@@ -1781,7 +1777,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.600000.600000-elencoStruttureInps.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/2d8e6a49f566.txt",
    "titolo": "Portale Inps - Pescara",
@@ -1792,7 +1788,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.790000.790000-elencoStruttureInps.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/26ef3dea343a.txt",
    "titolo": "Portale Inps - Teramo",
@@ -1803,7 +1799,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.disabilita.governo.it/it/notizie/al-via-sperimentazione-riforma-disabilita-in-altre-40-province/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/cb8037740243.txt",
    "titolo": "Al via sperimentazione riforma disabilità in altre 40 province",
@@ -1814,7 +1810,7 @@
   {
    "asl": "inps-abruzzo",
    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "inps-abruzzo/aad63b63390a.txt",
    "titolo": "Portale Inps - Riforma della disabilità: al via la terza fase sperimentale",
@@ -1825,7 +1821,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://sanita.regione.abruzzo.it/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "regione-abruzzo/e988e669aa6f.txt",
@@ -1837,7 +1833,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://sanita.regione.abruzzo.it/canale-cittadini",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "regione-abruzzo/a87725b75ba1.txt",
@@ -1849,7 +1845,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://sanita.regione.abruzzo.it/aziende_sanitarie",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "regione-abruzzo/986186459faa.txt",
@@ -1861,7 +1857,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://sanita.regione.abruzzo.it/canale-assistenza-territoriale/cup",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "regione-abruzzo/625fab9756bd.txt",
@@ -1895,7 +1891,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://trasparenza.regione.abruzzo.it/servizi-erogati/carta-servizi/servizio-online-sportello-centro-unico-prenotazioni-regionale",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "regione-abruzzo/bcdd1e5e4c86.txt",
    "titolo": "Servizio online - Sportello Centro Unico Prenotazioni Regionale | Amministrazione trasparente",
@@ -1912,7 +1908,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://www.regione.abruzzo.it/content/servizio-line-fascicolo-sanitario-elettronico",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 403,
    "finale": "https://www2.regione.abruzzo.it/content/servizio-line-fascicolo-sanitario-elettronico",
    "certificato": "non valido"
@@ -1920,7 +1916,7 @@
   {
    "asl": "regione-abruzzo",
    "url": "https://trasparenza.regione.abruzzo.it/system/files/servizi-erogati/956/manuale-servizio-prenotazioni.pdf",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "da_pagina": "https://trasparenza.regione.abruzzo.it/servizi-erogati/carta-servizi/servizio-online-sportello-centro-unico-prenotazioni-regionale",
    "http": 200,
    "file": "regione-abruzzo/9b454c077a83.txt",
@@ -1933,7 +1929,7 @@
   {
    "asl": "asl-avezzano-sulmona-laquila",
    "url": "https://www.asl1abruzzo.it/pagina314_contatti.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-avezzano-sulmona-laquila/6a24ec4eac3e.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Contatti",
@@ -1944,7 +1940,7 @@
   {
    "asl": "asl-avezzano-sulmona-laquila",
    "url": "https://www.asl1abruzzo.it/pagina65_informazioni-per-lutenza.html",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-avezzano-sulmona-laquila/418b07816619.txt",
    "titolo": "ASL 1 - Avezzano Sulmona L'Aquila - Informazioni per l'utenza",
@@ -1955,36 +1951,36 @@
   {
    "asl": "asl-lanciano-vasto-chieti",
    "url": "https://www.info.asl2abruzzo.it/urp/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 403,
    "certificato": "non valido"
   },
   {
    "asl": "asl-lanciano-vasto-chieti",
    "url": "https://www.asl2abruzzo.it/come-fare-per/usare-il-cup-online-e-pagare-il-ticket/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-lanciano-vasto-chieti/bb7697d76962.txt",
    "titolo": "Usare il Cup online e pagare il ticket | ASL2 Abruzzo",
    "sha": "a809508d7ea2b37fdba83cb0bbed64e4c6aa032c202244d313ebe4e53e8bb300",
    "caratteri": 6382,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "asl-lanciano-vasto-chieti",
    "url": "https://www.asl2abruzzo.it/assistenza-domiciliare-in-provincia-di-chieti-cambia-il-modello-liberta-di-scelta-per-chi-si-cura-a-casa/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-lanciano-vasto-chieti/96461af9f339.txt",
    "titolo": "Assistenza domiciliare in provincia di Chieti, cambia il modello: libertà di scelta per chi si cura a casa | ASL2 Abruzzo",
    "sha": "ec54b2ec661c58a2c5dc86294c75f6de574cd96cba92cbc476a802e5d3b967df",
    "caratteri": 4925,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "asl-pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?titolo=CUP+ASL+Pescara&idSezione=1006",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-pescara/2e6946892670.txt",
    "titolo": "CUP ASL Pescara - Azienda USL di Pescara",
@@ -1995,7 +1991,7 @@
   {
    "asl": "asl-pescara",
    "url": "https://www.asl.pe.it/Sezione.jsp?titolo=faq&idSezione=1762",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-pescara/d4dac778f049.txt",
    "titolo": "FAQ - Azienda USL di Pescara",
@@ -2012,11 +2008,11 @@
   {
    "asl": "asl-teramo",
    "url": "https://www.aslteramo.it/uo_complesse/ufficio-relazioni-con-il-pubblico/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-teramo/6f4b31c72c79.txt",
    "titolo": "UFFICIO RELAZIONI CON IL PUBBLICO (aggiornato 10.2026) – Azienda Sanitaria Locale di Teramo",
-   "sha": "44432a2785f93dcf67595f18cb975f5ed27242da3207be5409a31041a1a03b15",
+   "sha": "4c4beabca5284acc455259766a3cfbd0b5cc62a5484ccbb70f5731242e74f51e",
    "caratteri": 4976,
    "link_pdf": [
     {
@@ -2057,11 +2053,11 @@
   {
    "asl": "asl-teramo",
    "url": "https://www.aslteramo.it/prenotazioni/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-teramo/92c5ebe913c0.txt",
    "titolo": "Prenotazioni – Azienda Sanitaria Locale di Teramo",
-   "sha": "e2d76c24ebd912208f761cee93792b4ee14ef67b6b79de09e3d4efa0499c1fb1",
+   "sha": "a1e9713340aed6d522c5c8bd037fee25602a83f5f3dafa77d626d846e2d97fcc",
    "caratteri": 2310,
    "link_pdf": [
     {
@@ -2078,11 +2074,11 @@
   {
    "asl": "asl-teramo",
    "url": "https://www.aslteramo.it/prenotazioni/informazioni-sui-cup/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-teramo/ecdeb416f17c.txt",
    "titolo": "Informazioni sui CUP – Azienda Sanitaria Locale di Teramo",
-   "sha": "336ad888b763842bca84664e22afc7fbf7cdbeef76d86ebb10573e66d6805ad0",
+   "sha": "51000d092a5032e7e0284050525e6fde0e0cda638db2aad3db4e5fdd436540b7",
    "caratteri": 3843,
    "link_pdf": [
     {
@@ -2099,11 +2095,11 @@
   {
    "asl": "asl-teramo",
    "url": "https://www.aslteramo.it/faqwd/118-pronto-soccorso-e-guardia-medica-come-attivare-i-servizi-di-urgenzaemergenza-sanitaria/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "asl-teramo/bf79a3a9ebb6.txt",
    "titolo": "118, Pronto Soccorso e Guardia Medica (come attivare i Servizi di Urgenza/Emergenza Sanitaria) – Azienda Sanitaria Locale di Teramo",
-   "sha": "8bec5afa827478f835d8a5e52a52da69885e73581b73dd0488e560bc72248191",
+   "sha": "ce1e0e1f03f3784078dd6fa3b4e0980d9826a8ae9d8e683eb9c2ceca19cc3db7",
    "caratteri": 3361,
    "link_pdf": [
     {
@@ -2120,11 +2116,11 @@
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.aslteramo.it/prestazioni_servizi/osservazione-breve-pronto-soccorso-teramo/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "ticket-pronto-soccorso/3db9dee43359.txt",
    "titolo": "PRONTO SOCCORSO Teramo – Azienda Sanitaria Locale di Teramo",
-   "sha": "1deb6f5d5516e126cdfb6dc2d939164876ee9a89c06a325bf7c35c3e25d1e954",
+   "sha": "2e1d474e93217f953b1d227ed63bd7274d5bafa7ffd5cc32db6651e8ed37bab2",
    "caratteri": 6338,
    "link_pdf": [
     {
@@ -2141,18 +2137,18 @@
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.asl2abruzzo.it/come-fare-per/pagare-il-ticket-per-una-visita-o-un-esame/",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "file": "ticket-pronto-soccorso/58fe15caa334.txt",
    "titolo": "Pagare il ticket per una visita o un esame | ASL2 Abruzzo",
    "sha": "2185c230abc5ea23ce263c75ca934f1c2f0c4652740b18ab35f2c7c483682279",
    "caratteri": 7939,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "medico-online",
    "url": "https://sanita.regione.abruzzo.it/come-fare/scelta-medico-e-pediatra",
-   "controllata": "2026-12-03",
+   "controllata": "2026-12-04",
    "http": 200,
    "certificato": "non valido",
    "file": "medico-online/de177011202a.txt",
