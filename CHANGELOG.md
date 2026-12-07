@@ -2,6 +2,23 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 07/12/2026 — controllo automatico dei contatti
+- Copie del server del 07/12/2026 (branch `copie-siti`). Controllate 870 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.700 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-07, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato. Alto Adige, CUPP Prevenzione: la pagina scrive «100 100 (prefisso 0471/0472/0473/0474)», quindi i 4 numeri sono confermati.
+- Numero diverso sulla pagina (un `todo` nell'azienda, decide una persona):
+  - Napoli 2 Nord, URP: nei dati 081 18840933, sulla pagina ora 081 18840226, 081 18840609, 081 18840248, 081 18840763, 081 18840764.
+  - Rieti, PUA di Magliano Sabina: nei dati 0744 912286, sulla pagina ora 0744 912222. Anche l'orario è diverso: sulla pagina lunedì e giovedì 8.30–14.00, nei dati lunedì e venerdì 8.30–13.30.
+  - Cremona, CUP della Casa di Comunità di Casalmaggiore: nei dati 0375 284120, sulla pagina ora 0375 281821.
+  - Alessandria, URP: nei dati il numero verde 800 200330, sulla pagina ora 800 234960.
+  - Medio Campidano, centralino: nei dati 070 93841, sulla pagina ora 070 93781.
+  - Ogliastra, PUA di Tortolì: nei dati 0782 600374, sulla pagina ora 0782 451642.
+  - Bolzano, guardia medica: nei dati 0471 438288, sulla pagina del distretto ora 116117.
+  - Palermo, Villa Sofia (cartelle cliniche): 091 7804074 non è più nella pagina, che dà solo il centralino 091 7801111.
+- Pagine non copiate (un `todo`, numeri non ricontrollati): 404 a Bergamo (ASST Bergamo Ovest, 2 pagine) e Varese (CUP dell'ASST Sette Laghi); 403 alla Regione Liguria (3 pagine); 503 a Reggio Calabria (URP), Trapani (screening), Merano (ospedale); tempo scaduto a Monza (URP) e Alto Adige (CUPP prenotazioni).
+- Pagine che ora portano a un altro indirizzo (un `todo`): Imola (guardia medica, ora la home), ASL TO3 (URP, ora `/urp-2/`), Lecce e Taranto (il vecchio portale porta alla home di pugliasalute), homepage di Fermo, Caltanissetta e Trapani.
+- Orari diversi, solo segnalati: Pordenone, PUA di Maniago (sulla pagina 9–12 e mercoledì 12:30–15:30); Catania, URP numero verde (sulla pagina lunedì 15–16:30, mercoledì e giovedì 10–12); Grosseto, URP (9.30–12.15 non è nella pagina); Caltanissetta, presidi e ausili di San Cataldo (9:30 non è nella pagina).
+- Già noti, non cambiati: Enna (7 numeri), Ragusa (4 PUA con `proof: "estratto"`), Palermo (Civico e Cervello), Firenze (segretariato sociale), Caltanissetta (centralino), Rozzano (PUA); homepage di Vibo Valentia e ASL VCO (403); titolo vuoto sul sito dell'ASP di Catanzaro.
+
 ## 09/11/2026 — Home sul telefono: le schede subito
 
 - Sul telefono, sopra le schede c'era un muro di testo. Ora in alto restano il titolo, «Siamo volontari» e la regione. La descrizione si nasconde; la frase sulla regione va nel riquadro in fondo (`js/home.js`, `css/style.css`). Controllo nuovo in `tests/errori-noti.test.mjs`.
