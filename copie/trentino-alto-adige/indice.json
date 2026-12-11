@@ -1,35 +1,30 @@
 {
  "regione": "trentino-alto-adige",
- "aggiornato": "2026-12-10T04:34:43.624Z",
+ "aggiornato": "2026-12-11T04:35:02.199Z",
  "pagine": [
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://www.asdaa.it/it/home",
    "file": "bolzano/a77b7ff470b2.txt",
    "titolo": "Azienda Sanitaria dell'Alto Adige",
-   "sha": "21cbe001da80104e3310c199627510885afe274aacf623114af7b6bd536c8f3f",
-   "caratteri": 23708,
+   "sha": "d9bf1ad07fc43b4167e8d242a1cd8204775aa0802a59e27f284072592a7a4055",
+   "caratteri": 24248,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://home.sabes.it/it/comprensori-sanitari/merano/3026.asp",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/5cedc1cec8ce.txt",
-   "titolo": "Servizio di Medicina di base | Azienda Sanitaria dell'Alto Adige",
-   "sha": "4aa21f2cac727e1a1c548a8bc863b49426f8ef9e974baf1b9d82548280179e2b",
-   "caratteri": 15699,
-   "cambiata": true
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://salute.provincia.bz.it/it/numero-116117",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/a351aa31949c.txt",
@@ -41,7 +36,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/centro-piani-rencio",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/023046b9a5bd.txt",
@@ -53,38 +48,30 @@
   {
    "asl": "bolzano",
    "url": "https://home.sabes.it/it/prenotazione-me.asp",
-   "controllata": "2026-12-10",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/servizi.asp",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/436fa81472bf.txt",
-   "titolo": "Servizi | Azienda Sanitaria dell'Alto Adige",
-   "sha": "bbb669f75a81a2d3e3690c249f158570c856c8cf7c5a6c6d890b2d382bbc0447",
-   "caratteri": 6975,
-   "cambiata": true
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/default.asp",
-   "controllata": "2026-12-10",
-   "browser": true,
+   "controllata": "2026-12-11",
    "http": 200,
-   "finale": "https://www.asdaa.it/it/home",
    "file": "bolzano/9e045b839f76.txt",
-   "titolo": "Azienda Sanitaria dell'Alto Adige",
-   "sha": "21cbe001da80104e3310c199627510885afe274aacf623114af7b6bd536c8f3f",
-   "caratteri": 23708,
+   "titolo": "Südtiroler Sanitätsbetrieb",
+   "sha": "392d4be341b5601bf3ac0de4fb35ecc68611c7c9a2e451ea79d9bec90721e5ed",
+   "caratteri": 38,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/comprensorio-sanitario-di-bolzano",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/6b56fb181413.txt",
@@ -96,7 +83,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/oltrisarco",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/b1256d744071.txt",
@@ -108,7 +95,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/bassa-atesina",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/6b75adaac397.txt",
@@ -120,7 +107,7 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/m/it/contatti.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://home.asdaa.it/ricerca/ricerca.asp?404;m/it/contatti.asp",
    "file": "bolzano/0374f6fa570c.txt",
@@ -132,7 +119,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.sabes.it/it/contatti-sabes.asp?addt_apid=53001",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://www.asdaa.it/it/contatti",
@@ -145,7 +132,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/informazioni-per-pazienti-e-visitatori-bz",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/55ed5d9f3c74.txt",
@@ -157,14 +144,20 @@
   {
    "asl": "bolzano",
    "url": "https://home.sabes.it/it/ospedali/bolzano/segnalazioni-e-reclami.asp",
-   "controllata": "2026-12-10",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+   "controllata": "2026-12-11",
+   "browser": true,
+   "http": 200,
+   "finale": "https://www.asdaa.it/it/ospedali",
+   "file": "bolzano/aea8b401c57d.txt",
+   "titolo": "Ospedali | Azienda Sanitaria dell’Alto Adige",
+   "sha": "977d136258d32c55b5b70f9ca1bff694c619e7071cfb0ffbd0a358ebd65baa00",
+   "caratteri": 20906,
+   "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/one/116-117",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/de01cc62c3cf.txt",
@@ -176,14 +169,20 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/medicina-di-base.asp",
-   "controllata": "2026-12-10",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+   "controllata": "2026-12-11",
+   "browser": true,
+   "http": 200,
+   "finale": "https://www.asdaa.it/it/servizio-di-medicina-di-base-territorio-bz",
+   "file": "bolzano/aa3b128c6f97.txt",
+   "titolo": "Servizio di Medicina di base | Comprensorio Bolzano",
+   "sha": "c6d60185bd528877b7d0cbef3108b09ae94176cdd494671f9d5428908820cdfd",
+   "caratteri": 31958,
+   "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/ambulatori-per-le-piccole-urgenze",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/469d29ce1d22.txt",
@@ -195,7 +194,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/temi/pronto-soccorso-solo-per-le-emergenze",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/71198a2983b8.txt",
@@ -207,20 +206,18 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/comprensori-sanitari/merano/3181.asp",
-   "controllata": "2026-12-10",
-   "browser": true,
+   "controllata": "2026-12-11",
    "http": 200,
-   "finale": "https://home.asdaa.it/it/comprensori-sanitari/merano/3181.asp",
    "file": "bolzano/f2819aebdf8b.txt",
-   "titolo": "Servizio infermieristico | Azienda Sanitaria dell'Alto Adige",
-   "sha": "63e2879d3d25cb6dbc1c59c0b1221e0fa551588ba75db555e10884ce450c7123",
-   "caratteri": 8725,
+   "titolo": "Südtiroler Sanitätsbetrieb",
+   "sha": "392d4be341b5601bf3ac0de4fb35ecc68611c7c9a2e451ea79d9bec90721e5ed",
+   "caratteri": 38,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://pnrr.asdaa.it/progetti/centrali-operative-territoriali",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "bolzano/100f30a952c7.txt",
    "titolo": "Centrali operative territoriali",
@@ -231,21 +228,21 @@
   {
    "asl": "bolzano",
    "url": "https://www.provincia.bz.it/salute-benessere/salute/cittadini-utenti/tempi-di-prenotazione.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 0,
    "errore": "curl: (47) Maximum (50) redirects followed"
   },
   {
    "asl": "bolzano",
    "url": "https://www.provincia.bz.it/salute-benessere/salute/cittadini-utenti/fascicolo-sanitario-elettronico-fse.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 0,
    "errore": "curl: (47) Maximum (50) redirects followed"
   },
   {
    "asl": "bolzano",
    "url": "https://salute.provincia.bz.it/it/ticket-esenzioni",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/ea6b76cd97bf.txt",
@@ -257,7 +254,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.provincia.bz.it/famiglia-sociale-comunita/anziani/sportelli-unici-assistenza-cura.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://sociale.provincia.bz.it/it/persone-anziane",
@@ -270,7 +267,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.provincia.bz.it/famiglia-sociale-comunita/anziani/assistenza-domiciliare/servizio-infermieristico.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://sociale.provincia.bz.it/it/persone-anziane",
@@ -283,43 +280,40 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/prevenzione/prestazioni.asp?bnsv_svid=1008640",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "finale": "https://www.asdaa.it/it/prevenzione-salute?bnsv_svid=1008640",
-   "file": "bolzano/fbeef31a6b03.txt",
-   "titolo": "Südtiroler Sanitätsbetrieb",
-   "sha": "392d4be341b5601bf3ac0de4fb35ecc68611c7c9a2e451ea79d9bec90721e5ed",
-   "caratteri": 38,
-   "cambiata": true
+   "controllata": "2026-12-11",
+   "http": 0,
+   "errore": "curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
   },
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/servizi-informazione.asp?bnsv_svid=1032224",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://www.asdaa.it/it/servizi",
    "file": "bolzano/bbc0f1d38083.txt",
    "titolo": "I servizi in myCIVIS - Azienda Sanitaria dell'Alto Adige",
-   "sha": "69de39b8f30b713f0bfb179fbe957736991325888a796ca89c5255d5b290bef7",
-   "caratteri": 23355,
+   "sha": "647c0aef838a2f35d11f50f0045a09bb564d874a96d4eb664935490fb5c2e6a4",
+   "caratteri": 23370,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/servizi-informazione.asp?bnsv_svid=1033546",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
+   "browser": true,
    "http": 200,
+   "finale": "https://www.asdaa.it/it/servizi",
    "file": "bolzano/1a6f833fe6c4.txt",
-   "titolo": "Südtiroler Sanitätsbetrieb",
-   "sha": "392d4be341b5601bf3ac0de4fb35ecc68611c7c9a2e451ea79d9bec90721e5ed",
-   "caratteri": 38,
+   "titolo": "I servizi in myCIVIS - Azienda Sanitaria dell'Alto Adige",
+   "sha": "647c0aef838a2f35d11f50f0045a09bb564d874a96d4eb664935490fb5c2e6a4",
+   "caratteri": 23370,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/one/fascicolo-sanitario-elettronico",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/be012c612438.txt",
@@ -331,7 +325,7 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/amministrazione-trasparente/4056.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "bolzano/cf4cd0ccb41d.txt",
    "titolo": "Telefono e posta elettronica | Azienda Sanitaria dell'Alto Adige",
@@ -342,7 +336,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/contatti/53004",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/fe7512b5a1bb.txt",
@@ -354,7 +348,7 @@
   {
    "asl": "bolzano",
    "url": "https://pnrr.asdaa.it/note_legali",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "bolzano/b857fb342b96.txt",
    "titolo": "Note legali",
@@ -365,7 +359,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/ospedale-di-bolzano",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/65ef60e7a915.txt",
@@ -377,7 +371,7 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/comprensori-sanitari/bolzano/2852.asp?addt_apid=53058",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "bolzano/f9e4fb907759.txt",
    "titolo": "Amministrazione | Azienda Sanitaria dell'Alto Adige",
@@ -388,7 +382,7 @@
   {
    "asl": "bolzano",
    "url": "https://www.sabes.it/it/ospedali/bressanone/3779.asp?addt_apid=53297",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://www.asdaa.it/it/ospedali?addt_apid=53297",
@@ -401,7 +395,7 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/tempi-di-prenotazione.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "finale": "https://www.asdaa.it/it/informazioni-sulle-liste-d-attesa-e-sulle-classi-di-priorita",
@@ -414,51 +408,20 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/amministrazione-trasparente/4070.asp",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/f3492fe57fb2.txt",
-   "titolo": "Liste di attesa | Azienda Sanitaria dell'Alto Adige",
-   "sha": "4c83e01e3ef2a2c07027c2af5e74281dd998e6b82045be8136ac40af25a8194a",
-   "caratteri": 8677,
-   "link_pdf": [
-    {
-     "url": "https://home.asdaa.it/download/DGP_n._915_del_05.11.2019_-_PPGLA_2019-2021(1).pdf",
-     "testo": "Deliberazione della Giunta provinciale n. 915 del 05.11.2019 - Piano Provinciale per il governo delle liste di attesa 20"
-    },
-    {
-     "url": "https://home.asdaa.it/download/SABES_2020.02.04_n._84_-_PAAGTA_2020-2022(1).pdf",
-     "testo": "Deliberazione aziendale n. 84 del 04.02.2020 - Piano Attuativo Aziendale per il governo dei tempi di attesa 2020-2022 de"
-    },
-    {
-     "url": "https://home.asdaa.it/download/1B_-_Esempio_della_rilevazione_-_Tempo_medio_di_attesa.pdf",
-     "testo": "cliccare qui"
-    },
-    {
-     "url": "https://home.asdaa.it/download/2B_-_Esempio_della_rilevazione_-_Indice_offerta.pdf",
-     "testo": "cliccare qui"
-    },
-    {
-     "url": "https://home.asdaa.it/download/3B_-_Esempio_della_rilevazione_-_Indice_ministeriale.pdf",
-     "testo": "cliccare qui"
-    }
-   ],
-   "cambiata": false
+   "controllata": "2026-12-11",
+   "http": 0,
+   "errore": "curl: (56) Recv failure: Connection reset by peer"
   },
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/it/amministrazione-trasparente/cartadeiservizisanitari.asp",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/a5da44f29c93.txt",
-   "titolo": "Carta dei Servizi Sanitari | Azienda Sanitaria dell'Alto Adige",
-   "sha": "be947c6255ecb1d6025f860d1cfdfb8e2c8dc5840b2f2d33c8cac76f81858f97",
-   "caratteri": 8164,
-   "cambiata": false
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/contatti/53003",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/c7ac9f080e58.txt",
@@ -470,39 +433,30 @@
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/servizi-informazione.asp?bnsv_svid=1008061",
-   "controllata": "2026-12-10",
-   "browser": true,
+   "controllata": "2026-12-11",
    "http": 200,
-   "finale": "https://www.asdaa.it/it/servizi",
    "file": "bolzano/9dafa4bd3a88.txt",
-   "titolo": "I servizi in myCIVIS - Azienda Sanitaria dell'Alto Adige",
-   "sha": "69de39b8f30b713f0bfb179fbe957736991325888a796ca89c5255d5b290bef7",
-   "caratteri": 23355,
+   "titolo": "Südtiroler Sanitätsbetrieb",
+   "sha": "392d4be341b5601bf3ac0de4fb35ecc68611c7c9a2e451ea79d9bec90721e5ed",
+   "caratteri": 38,
    "cambiata": true
   },
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/m/it/servizi-informazione.asp?bnsv_svid=1008063",
-   "controllata": "2026-12-10",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 30003 milliseconds with 0 bytes received"
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://home.sabes.it/download/Carta_servizi_MMG_ITA.pdf",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/03b873f9b284.txt",
-   "titolo": "Carta dei Servizi",
-   "sha": "d53159846a01eaad6dfef8d82488734c78f7739113157857243ec2151c13abc0",
-   "caratteri": 31972,
-   "pdf": true,
-   "cambiata": false
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://www.asdaa.it/it/distretti-sanitari",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "bolzano/6087f8da8919.txt",
@@ -514,42 +468,30 @@
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/download/SABES_2020.02.04_n._84_-_PAAGTA_2020-2022(1).pdf",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/433c13c322fc.txt",
-   "titolo": "BESCHLUSSNIEDERSCHRIFT DES A VERBALE DI DELIBERAZIONE DEL",
-   "sha": "c8b002cd45c4e8392be10e6610b8a85cf598fdefc4ee23300fc4a0dc86e6ea3d",
-   "caratteri": 111392,
-   "pdf": true,
-   "cambiata": false
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "bolzano",
    "url": "https://home.asdaa.it/download/DGP_n._915_del_05.11.2019_-_PPGLA_2019-2021(1).pdf",
-   "controllata": "2026-12-10",
-   "http": 200,
-   "file": "bolzano/b3428e868a63.txt",
-   "titolo": "ALLEGATO A",
-   "sha": "cca6fb125bfbbe2b21f962b6a721d2028284e15e62c78e529d7e83d695b3f2f3",
-   "caratteri": 239861,
-   "pdf": true,
-   "cambiata": false
+   "controllata": "2026-12-11",
+   "http": 503
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/731021dc4745.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/continuita-assistenziale-ex-guardia-medica",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/d01ebfbb01ff.txt",
    "titolo": "Continuità assistenziale (ex guardia medica) | ASUIT Trento",
@@ -560,29 +502,29 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/punto-unico-di-accesso-pua",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/080a714b1d36.txt",
    "titolo": "Punto unico di accesso PUA | ASUIT Trento",
    "sha": "74458a59a87b6dffd5031f6d7ad9eef097a5883df7d27d93605afa6ad0f965b5",
    "caratteri": 12094,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/cambio-o-prima-scelta-del-medico-o-del-pediatra",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/e2a7f985f628.txt",
    "titolo": "Cambio o prima scelta del medico o del pediatra | ASUIT Trento",
    "sha": "04f1151c3610fbacda06e005e88e9e6394483b446309d15c1f373601c2026d91",
    "caratteri": 13497,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/prenotazione-visite-specialistiche-ed-esami-di-diagnostica",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/43bdb1c702e9.txt",
    "titolo": "Prenotazione visite specialistiche ed esami di diagnostica | ASUIT Trento",
@@ -593,7 +535,7 @@
   {
    "asl": "trento",
    "url": "https://asuit.tn.it/servizi/segnalazioni-commissione-mista-conciliativa-cmc",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "certificato": "non valido",
    "file": "trento/1ad777cff7f6.txt",
@@ -605,7 +547,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/rilascio-documentazione-sanitaria",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/57a43cf90b5c.txt",
    "titolo": "Rilascio documentazione sanitaria | ASUIT Trento",
@@ -616,19 +558,19 @@
   {
    "asl": "trento",
    "url": "https://asuit.tn.it/servizi/cure-palliative",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "certificato": "non valido",
    "file": "trento/b4f8f7871930.txt",
    "titolo": "Cure Palliative | ASUIT Trento",
    "sha": "87368d50fef9dcfd16ebf2a131884e3068c5671e016ac601dcf77761ef9f0d36",
    "caratteri": 14829,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/screening-del-tumore-del-colon-retto",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/3db482f038a7.txt",
    "titolo": "Screening del tumore del colon-retto | ASUIT Trento",
@@ -639,7 +581,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/screening-del-tumore-del-seno",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/84d49604124e.txt",
    "titolo": "Screening del tumore del seno | ASUIT Trento",
@@ -650,18 +592,18 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/strutture",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/e52df2567a2c.txt",
    "titolo": "Strutture | ASUIT Trento",
    "sha": "7398fa2523c0bccf57206cb5cba511196356813cde94b17b93f350f65cd76c03",
    "caratteri": 73117,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/faq/dove-posso-avere-ulteriori-informazioni",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/db5a3700eb94.txt",
    "titolo": "Dove posso avere ulteriori informazioni? | ASUIT Trento",
@@ -672,7 +614,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/amministrazione-trasparente/telefono-e-posta-elettronica",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/aa0ea1412a70.txt",
    "titolo": "Telefono e posta elettronica | ASUIT Trento",
@@ -683,7 +625,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/domande-frequenti/prenotazioni-online-di-prestazioni-sanitarie-domande-frequenti",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/2199e15fa72c.txt",
    "titolo": "Prenotazioni online di prestazioni sanitarie: domande frequenti | ASUIT Trento",
@@ -694,7 +636,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/assistenza-specialistica-ambulatoriale",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/677465bb07b0.txt",
    "titolo": "Assistenza specialistica ambulatoriale | ASUIT Trento",
@@ -705,7 +647,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/trec",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/24ce2d2504aa.txt",
    "titolo": "TreC+ | ASUIT Trento",
@@ -716,7 +658,7 @@
   {
    "asl": "trento",
    "url": "https://asuit.tn.it/servizi/continuita-assistenziale-guardia-medica",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://asuit.tn.it/servizi/continuita-assistenziale-ex-guardia-medica",
    "certificato": "non valido",
@@ -729,7 +671,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/strutture/guardia-medica-trento",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/7f87ccb9ad13.txt",
    "titolo": "Guardia medica - Trento | ASUIT Trento",
@@ -740,7 +682,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/strutture/guardia-medica-rovereto",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/a70352728432.txt",
    "titolo": "Guardia medica - Rovereto | ASUIT Trento",
@@ -751,7 +693,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/assistenza-domiciliare",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/eadfc8c86f9e.txt",
    "titolo": "Assistenza domiciliare | ASUIT Trento",
@@ -762,7 +704,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/impegnative-e-ricette",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/fcb3c1e0caca.txt",
    "titolo": "Impegnative e ricette | ASUIT Trento",
@@ -773,31 +715,31 @@
   {
    "asl": "trento",
    "url": "https://www.apss.tn.it/Azienda/Unita-operative-e-strutture/Ufficio-rapporti-con-il-pubblico-URP",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.asuit.tn.it/",
    "file": "trento/00438a822dda.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   },
   {
    "asl": "trento",
    "url": "https://www.apss.tn.it/Servizi-e-Prestazioni/Assistenza-domiciliare",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.asuit.tn.it/",
    "file": "trento/89eb44173d6d.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   },
   {
    "asl": "trento",
    "url": "https://www.provincia.tn.it/Amministrazione/Enti-societa-e-fondazioni/Asuit-Azienda-sanitaria-universitaria-integrata-del-Trentino",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/d28e2dedb1ce.txt",
    "titolo": "Asuit - Azienda sanitaria universitaria integrata del Trentino - Provincia autonoma di Trento",
@@ -808,7 +750,7 @@
   {
    "asl": "trento",
    "url": "https://www.trentinosalute.net/Argomenti/LISTE-DI-ATTESA",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.trentinosalute.net/Argomenti/TEMPI-DI-ATTESA",
    "file": "trento/0d2b7924d034.txt",
@@ -820,18 +762,18 @@
   {
    "asl": "trento",
    "url": "https://www.trentinosalute.net/Argomenti/SERVIZI-DI-EMERGENZA-E-URGENZA-E-TRASPORTI-SANITARI",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/80c54c57d0ca.txt",
-   "titolo": "SERVIZI DI EMERGENZA E URGENZA E TRASPORTI SANITARI",
-   "sha": "f27ab3fd58a0d76b476443a06da5243e80499c73cf1ec52e06a6dcdb7d71563e",
-   "caratteri": 3355,
+   "titolo": "SERVIZI DI EMERGENZA E URGENZA E TRASPORTI SANITARI - Trentino Salute",
+   "sha": "9e08321d023769f608d1159c82dd7da9236bb839d4947ca68c230f247826733e",
+   "caratteri": 3373,
    "cambiata": true
   },
   {
    "asl": "trento",
    "url": "https://www.ufficiostampa.provincia.tn.it/Comunicati/Numero-unico-europeo-116117-oltre-240-mila-chiamate-nel-2025",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/f70809a58f11.txt",
    "titolo": "Numero unico europeo 116117: oltre 240 mila chiamate nel 2025",
@@ -842,13 +784,13 @@
   {
    "asl": "trento",
    "url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-RICERCA/Fascicolo-sanitario-elettronico-FSE",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Fascicolo-sanitario-elettronico-FSE",
    "file": "trento/0c85d7f8ec7e.txt",
-   "titolo": "Fascicolo sanitario elettronico (FSE) - Trentino Salute",
-   "sha": "d4ec4347b67ed05474370adaf6be4e15756dfbcd6a117191577f2cca6d6f1471",
-   "caratteri": 17102,
+   "titolo": "Fascicolo sanitario elettronico (FSE)",
+   "sha": "fbdc956de4339c5a4ee957e290ddb4f30c26c12a1835fd45c60c59bc99b8ecbd",
+   "caratteri": 17084,
    "link_pdf": [
     {
      "url": "https://www.trentinosalute.net/content/download/4260233/40818516/file/FSE_Informativa_trattamento_dati_2024_2.pdf",
@@ -871,12 +813,12 @@
      "testo": "Delibera_596_2018"
     }
    ],
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "trento",
    "url": "https://trec.trentinosalute.net/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/9b7bec7f226f.txt",
    "titolo": "TreC",
@@ -887,7 +829,7 @@
   {
    "asl": "trento",
    "url": "https://trec.trentinosalute.net/domande-frequenti",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/74e1a376be51.txt",
    "titolo": "TreC",
@@ -898,7 +840,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/faq/come-posso-richiedere-la-copia-della-mia-cartella-clinica-o-dei-referti",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/a293d266e36a.txt",
    "titolo": "Come posso richiedere la copia della mia cartella clinica o dei referti? | ASUIT Trento",
@@ -909,13 +851,13 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/servizi/rilascio-documentazione-sanitaria-amministrativa-e-radiologica",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 403
   },
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/strutture/ufficio-multizonale-assistenza-protesica-trento",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/5bb9122867c3.txt",
    "titolo": "Ufficio multizonale assistenza protesica - Trento | ASUIT Trento",
@@ -926,7 +868,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/amministrazione-trasparente/liste-di-attesa",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/1db60b0a0ef2.txt",
    "titolo": "Liste di attesa | ASUIT Trento",
@@ -937,7 +879,7 @@
   {
    "asl": "trento",
    "url": "https://www.asuit.tn.it/system/files/content/documento/5035/allegati/4491/Piano%20attuativo%20aziendale%20per%20il%20governo%20dei%20tempi%20di%20attesa%20per%20il%20triennio%202019-2021.pdf",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "trento/19769b6657bb.txt",
    "titolo": "Scaletta intesa Piano nazionale contenimento tempi di attesa 2006-2008",
@@ -949,20 +891,20 @@
   {
    "asl": "trento",
    "url": "https://www.trentinosalute.net/content/download/4609519/43685934/file/DeliberaGP_696_2019.pdf",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 0,
    "errore": "file più grande di 5 MB: non copiato"
   },
   {
    "asl": "regole",
    "url": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-RICERCA/Fascicolo-sanitario-elettronico-FSE",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.trentinosalute.net/Argomenti/INNOVAZIONE-E-SANITA-DIGITALE/Fascicolo-sanitario-elettronico-FSE",
    "file": "regole/0c85d7f8ec7e.txt",
-   "titolo": "Fascicolo sanitario elettronico (FSE) - Trentino Salute",
-   "sha": "d4ec4347b67ed05474370adaf6be4e15756dfbcd6a117191577f2cca6d6f1471",
-   "caratteri": 17102,
+   "titolo": "Fascicolo sanitario elettronico (FSE)",
+   "sha": "fbdc956de4339c5a4ee957e290ddb4f30c26c12a1835fd45c60c59bc99b8ecbd",
+   "caratteri": 17084,
    "link_pdf": [
     {
      "url": "https://www.trentinosalute.net/content/download/4260233/40818516/file/FSE_Informativa_trattamento_dati_2024_2.pdf",
@@ -985,12 +927,12 @@
      "testo": "Delibera_596_2018"
     }
    ],
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "regole",
    "url": "https://www.asdaa.it/it/one/fascicolo-sanitario-elettronico",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "browser": true,
    "http": 200,
    "file": "regole/be012c612438.txt",
@@ -1002,7 +944,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.140000.140000-elencoStruttureInps.html",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/a69e8cd675ec.txt",
    "titolo": "Portale Inps - Bolzano",
@@ -1013,7 +955,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.830000.830000-elencoStruttureInps.html",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/5f9dac6f2002.txt",
    "titolo": "Portale Inps - Trento",
@@ -1024,7 +966,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.disabilita.governo.it/it/notizie/individuate-le-9-province-per-sperimentare-la-riforma-disabilita/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/4016319a363c.txt",
    "titolo": "Individuate le 9 province per sperimentare la riforma disabilità",
@@ -1035,7 +977,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.disabilita.governo.it/it/notizie/individuate-le-altre-11-province-per-la-sperimentazione-della-riforma-della-disabilita/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/49a147b501cb.txt",
    "titolo": "Individuate le altre 11 province per la sperimentazione della riforma della disabilità",
@@ -1046,7 +988,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.disabilita.governo.it/it/notizie/al-via-sperimentazione-riforma-disabilita-in-altre-40-province/",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/cb8037740243.txt",
    "titolo": "Al via sperimentazione riforma disabilità in altre 40 province",
@@ -1057,7 +999,7 @@
   {
    "asl": "inps-trentino-alto-adige",
    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "inps-trentino-alto-adige/aad63b63390a.txt",
    "titolo": "Portale Inps - Riforma della disabilità: al via la terza fase sperimentale",
@@ -1068,26 +1010,26 @@
   {
    "asl": "regione-trentino-alto-adige",
    "url": "https://trentinosalute.net/Argomenti/INNOVAZIONE-E-RICERCA/Ecosistema-sanita-digitale-TreC",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 404,
    "certificato": "non valido"
   },
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.apss.tn.it/Servizi-e-Prestazioni/Pronto-soccorso",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.asuit.tn.it/",
    "file": "ticket-pronto-soccorso/ff272fc956d7.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   },
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.ufficiostampa.provincia.tn.it/content/download/38838/647260/file/Tabella_nuovi_criteri_ticket_pronto_soccorso.pdf",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "file": "ticket-pronto-soccorso/8db9681e8b74.txt",
    "titolo": "Tabella nuovi criteri ticket pronto soccorso",
@@ -1099,32 +1041,32 @@
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.provincia.bz.it/salute-benessere/salute/cittadini-utenti/tariffe-e-compartecipazioni-alla-spesa-sanitaria-ticket-ed-esenzioni.asp",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 0,
    "errore": "curl: (47) Maximum (50) redirects followed"
   },
   {
    "asl": "medico-online",
    "url": "https://www.apss.tn.it/content/view/full/21609",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.asuit.tn.it/",
    "file": "medico-online/669b1d1e3c26.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   },
   {
    "asl": "ticket-farmaci",
    "url": "https://www.apss.tn.it/Servizi-e-Prestazioni/(view)/Farmaci%20-%20Ticket%20-%20Esenzioni",
-   "controllata": "2026-12-10",
+   "controllata": "2026-12-11",
    "http": 200,
    "finale": "https://www.asuit.tn.it/",
    "file": "ticket-farmaci/38a37c8ad3f4.txt",
    "titolo": "Homepage | ASUIT Trento",
-   "sha": "04f8dfa33ab1c6c1a42bb47febb82be49153a1d73c6e6c4ae80f5a0ea9904d55",
-   "caratteri": 10882,
+   "sha": "6e4ae62339ca75ecf2eb0a70542bfae2b1457e0941c6f8547bb88e2504ef098c",
+   "caratteri": 10886,
    "cambiata": true
   }
  ]
