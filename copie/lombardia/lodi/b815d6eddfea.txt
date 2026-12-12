@@ -1,0 +1,17 @@
+https://www.ats-milano.it/telefono-posta-elettronica
+
+
+Fatal error : Uncaught Error: Cannot use object of type Redis as array in /opt/drupal/web/modules/contrib/redis/src/Cache/PhpRedis.php:70
+Stack trace:
+#0 /opt/drupal/web/core/lib/Drupal/Core/Config/CachedStorage.php(87): Drupal\redis\Cache\PhpRedis->getMultiple(Array)
+#1 /opt/drupal/web/core/lib/Drupal/Core/Config/ConfigFactory.php(165): Drupal\Core\Config\CachedStorage->readMultiple(Array)
+#2 /opt/drupal/web/core/lib/Drupal/Core/Config/ConfigFactory.php(104): Drupal\Core\Config\ConfigFactory->doLoadMultiple(Array, true)
+#3 /opt/drupal/web/core/lib/Drupal/Core/Config/ConfigFactory.php(89): Drupal\Core\Config\ConfigFactory->doGet('system.logging')
+#4 /opt/drupal/web/core/lib/Drupal.php(421): Drupal\Core\Config\ConfigFactory->get('system.logging')
+#5 /opt/drupal/web/core/includes/errors.inc(331): Drupal::config('system.logging')
+#6 /opt/drupal/web/core/includes/errors.inc(118): _drupal_get_error_level()
+#7 /opt/drupal/web/core/includes/bootstrap.inc(142): error_displayable()
+#8 /opt/drupal/web/core/includes/bootstrap.inc(126): _drupal_exception_handler_additional(Object(Error), Object(Error))
+#9 [internal function]: _drupal_exception_handler(Object(Error))
+#10 {main}
+thrown in /opt/drupal/web/modules/contrib/redis/src/Cache/PhpRedis.php on line 70

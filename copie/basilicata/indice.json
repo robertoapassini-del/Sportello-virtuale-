@@ -1,22 +1,22 @@
 {
  "regione": "basilicata",
- "aggiornato": "2026-12-11T02:42:01.324Z",
+ "aggiornato": "2026-12-12T02:39:56.453Z",
  "pagine": [
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/0293f11dd9e7.txt",
    "titolo": "ASM Matera",
-   "sha": "8972cff941ba197dda2f159d54e19baaf5348e081d65fe4537ef4e3340382ec1",
-   "caratteri": 8105,
+   "sha": "f82dc40cfb049cab32161f908d8011af618f557924909d4eb91aa88da5571364",
+   "caratteri": 8158,
    "cambiata": true
   },
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/servizio/guardia-medica-servizio-di-continuita-assistenziale/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/12322b897639.txt",
    "titolo": "Servizio di continuità assistenziale – guardia medica – ASM Matera",
@@ -27,7 +27,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/servizio/cambiare-scegliere-il-medico-di-base-o-pediatra/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/6ee2c8265d39.txt",
    "titolo": "Cambiare/scegliere il medico di base o pediatra – ASM Matera",
@@ -44,18 +44,18 @@
   {
    "asl": "matera",
    "url": "https://agr.regione.basilicata.it/post/latronico-sul-numero-europeo-armonizzato",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/a4a72d01829e.txt",
    "titolo": "Latronico sul Numero europeo Armonizzato - AGR Basilicata",
-   "sha": "4d5be07aaed59145bf5e05b88be9b02d7929e7ed50dedb36ad3d486eb01bb7c8",
-   "caratteri": 5458,
+   "sha": "5ad84e62b7dc4751aa3e59ad29645095c8e792d04cf3552f9366c2eccc52e628",
+   "caratteri": 5429,
    "cambiata": true
   },
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/servizio/prenotazioni-e-ticket/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/96fc54a26520.txt",
    "titolo": "Prenotazioni e ticket – ASM Matera",
@@ -66,7 +66,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/ufficio-relazioni-con-il-pubblico-urp/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/6f68aa41f5f3.txt",
    "titolo": "Unità Operativa Semplice Dipartimentale “URP – Comunicazione – Ufficio Stampa – Privacy” – Prevenzione della Corruzione e Trasparenza” – ASM Matera",
@@ -83,7 +83,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/chi-siamo/unita-organizzativa/punto-informativo-ufficio-relazioni-con-il-pubblico-urp-policoro/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/73cdd7e1988e.txt",
    "titolo": "Punto Informativo “Ufficio Relazioni con il Pubblico – URP” – Policoro – ASM Matera",
@@ -94,17 +94,17 @@
   {
    "asl": "matera",
    "url": "https://old.asmbasilicata.it/servizi/Menu/dinamica.aspx?idSezione=616&idArea=17682&idCat=17691&ID=41146&TipoElemento=pagina",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 0,
-   "errore": "curl: (28) Connection timed out after 30001 milliseconds"
+   "errore": "curl: (28) Connection timed out after 30002 milliseconds"
   },
   {
    "asl": "matera",
    "url": "https://www.salute.basilicata.it/servizi-agli-assistiti/servizi-di-prevenzione/screening-oncologici/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "browser": true,
    "http": 200,
-   "finale": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/login.do?RelayState=HeeCTyb8j_Pt-70OzWpQ_sJkP29Zl8lotCXJb7AUj7A.-Xq3DKUxVjI.servizi.salute.basilicata.it&commonAuthCallerPath=%2Fsamlsso&forceAuth=true&passiveAuth=false&tenantDomain=carbon.super&sessionDataKey=2e00c3f4-0352-4b2f-b4c4-8fcd1a2390f0&relyingParty=id.salute.basilicata.it&type=samlsso&sp=id.salute.basilicata.it&isSaaSApp=false&authenticators=SAMLSSOAuthenticator:SPID_LIV_2:SPID_LIV_3:LOCAL",
+   "finale": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/login.do?RelayState=l5Dri_J-_Hixdb5OYBMrp98m1wM0KTOFIH0m8fSarJU.HLjofRhdAng.servizi.salute.basilicata.it&commonAuthCallerPath=%2Fsamlsso&forceAuth=true&passiveAuth=false&tenantDomain=carbon.super&sessionDataKey=a7b74805-395e-46bb-9ef1-9885ac2ed373&relyingParty=id.salute.basilicata.it&type=samlsso&sp=id.salute.basilicata.it&isSaaSApp=false&authenticators=SAMLSSOAuthenticator:SPID_LIV_2:SPID_LIV_3:LOCAL",
    "file": "matera/de4da2f6f01b.txt",
    "titolo": "SISIR",
    "sha": "e05eab48fb40c3ac25b451eb03c57e087cf5cd055d28a95424ac258b3f6fb579",
@@ -120,7 +120,7 @@
   {
    "asl": "matera",
    "url": "https://screening.regione.basilicata.it/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "certificato": "non valido",
    "file": "matera/5531e554e5bf.txt",
@@ -132,7 +132,7 @@
   {
    "asl": "matera",
    "url": "https://www.salute.basilicata.it/assistenza/screening-oncologici/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/a258d18f1fc2.txt",
    "titolo": "Archivi Faq - Salute Basilicata",
@@ -143,14 +143,14 @@
   {
    "asl": "matera",
    "url": "https://old.asmbasilicata.it/servizi/Menu/dinamica.aspx?idSezione=17695&idArea=17697&idCat=17730&ID=18170&TipoElemento=pagina",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 0,
    "errore": "curl: (28) Connection timed out after 30003 milliseconds"
   },
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/servizio/cartella-clinica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/6352d970570b.txt",
    "titolo": "Richiesta cartella clinica – ASM Matera",
@@ -171,7 +171,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/servizio/scelta-revoca-medico-di-famiglia-4/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/d5b5b8700372.txt",
    "titolo": "Scelta / revoca Medico di Famiglia – ASM Matera",
@@ -200,7 +200,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/tutti-i-come-fare-per/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "matera/d59ecd88dde3.txt",
    "titolo": "Tutti i come fare per – ASM Matera",
@@ -211,7 +211,7 @@
   {
    "asl": "matera",
    "url": "https://www.asmbasilicata.it/wp-content/uploads/2025/07/modelloreclamiurp_77_287.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.asmbasilicata.it/ufficio-relazioni-con-il-pubblico-urp/",
    "http": 200,
    "file": "matera/a0d04701e3b2.txt",
@@ -224,7 +224,7 @@
   {
    "asl": "matera",
    "url": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/resources/SISIR%20-%20Guida%20Accesso%20agli%20applicativi%20-%20v1%20-%20r2.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.salute.basilicata.it/servizi-agli-assistiti/servizi-di-prevenzione/screening-oncologici/",
    "http": 200,
    "file": "matera/dbbea8c824ad.txt",
@@ -237,18 +237,18 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/28b106b78182.txt",
    "titolo": "ASP Basilicata",
-   "sha": "6ed630b93a5dca94f1fa4e0b3aa28e103da97b222b48c4393b30640cb9741282",
-   "caratteri": 5499,
+   "sha": "7bfbdd1957c2bff2c1ae5e656cfc5790e23c014d58f43abb117eb40665ae3a47",
+   "caratteri": 5606,
    "cambiata": true
   },
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/come-fare-per/continuita-assistenziale-ex-guardia-medica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/2f4702700fe5.txt",
    "titolo": "Continuità Assistenziale (ex Guardia Medica) - ASP Basilicata",
@@ -259,7 +259,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/amministrazione-trasparente/attivita-e-procedimenti/tipologia-dei-procedimento/cure-domiciliari/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/f8fb0059f541.txt",
    "titolo": "Cure Domiciliari - ASP Basilicata",
@@ -270,7 +270,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/come-fare-per/scelta-e-revoca-del-medico-di-famiglia-e-del-pediatra/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/7a2c22c8c106.txt",
    "titolo": "Scelta e revoca del Medico di Famiglia e del Pediatra - ASP Basilicata",
@@ -295,29 +295,29 @@
   {
    "asl": "potenza",
    "url": "https://agr.regione.basilicata.it/post/latronico-sul-numero-europeo-armonizzato",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/a4a72d01829e.txt",
    "titolo": "Latronico sul Numero europeo Armonizzato - AGR Basilicata",
-   "sha": "4d5be07aaed59145bf5e05b88be9b02d7929e7ed50dedb36ad3d486eb01bb7c8",
-   "caratteri": 5458,
+   "sha": "5ad84e62b7dc4751aa3e59ad29645095c8e792d04cf3552f9366c2eccc52e628",
+   "caratteri": 5429,
    "cambiata": true
   },
   {
    "asl": "potenza",
    "url": "https://www.regione.basilicata.it/centro-unico-di-prenotazione-centro-servizi-regione-basilicata/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/5dbc77a23557.txt",
    "titolo": "Centro Unico di Prenotazione | Centro Servizi Regione Basilicata - Regione Basilicata",
-   "sha": "79c471defb9cea60a8abc73b5bc2bfa9c84836e7acc69b95f3a9c7847da8d14d",
-   "caratteri": 9063,
+   "sha": "fc023296b9798a8708f6030e856248fdb0f24c1dd27a26a15c02603272469345",
+   "caratteri": 9062,
    "cambiata": true
   },
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/urp-e-comunicazione/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/309c91a8b799.txt",
    "titolo": "URP e Comunicazione - ASP Basilicata",
@@ -358,7 +358,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/organizzazione/azienda/dipartimenti/dipartimento-post-acuzie-continuita-ospedale-territorio/oncologia-critica-territoriale-cure-domiciliari-e-palliative-adi/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/bc8319be1dd6.txt",
    "titolo": "UOC Oncologia Critica Territoriale, Cure Domiciliari e Palliative (ADI) - ASP Basilicata",
@@ -379,10 +379,10 @@
   {
    "asl": "potenza",
    "url": "https://www.salute.basilicata.it/servizi-agli-assistiti/servizi-di-prevenzione/screening-oncologici/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "browser": true,
    "http": 200,
-   "finale": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/login.do?RelayState=SfadahGfVZfmNo6v4bnzMmXeZgbsGZh84F6dpa1dSuI.Tt1Zs-MAEMc.servizi.salute.basilicata.it&commonAuthCallerPath=%2Fsamlsso&forceAuth=true&passiveAuth=false&tenantDomain=carbon.super&sessionDataKey=4fbf8eab-e3fd-4179-9f6f-e6b3518b4e37&relyingParty=id.salute.basilicata.it&type=samlsso&sp=id.salute.basilicata.it&isSaaSApp=false&authenticators=SAMLSSOAuthenticator:SPID_LIV_2:SPID_LIV_3:LOCAL",
+   "finale": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/login.do?RelayState=HpiXQp9K2G1eaPgHPT-lIq7zLIrYPhMJWKGSPrTxCn8.ZYXRjxT-r60.servizi.salute.basilicata.it&commonAuthCallerPath=%2Fsamlsso&forceAuth=true&passiveAuth=false&tenantDomain=carbon.super&sessionDataKey=b56b3b7d-da77-42b3-959e-8b9f17e5752b&relyingParty=id.salute.basilicata.it&type=samlsso&sp=id.salute.basilicata.it&isSaaSApp=false&authenticators=SAMLSSOAuthenticator:SPID_LIV_2:SPID_LIV_3:LOCAL",
    "file": "potenza/de4da2f6f01b.txt",
    "titolo": "SISIR",
    "sha": "e05eab48fb40c3ac25b451eb03c57e087cf5cd055d28a95424ac258b3f6fb579",
@@ -398,7 +398,7 @@
   {
    "asl": "potenza",
    "url": "https://screening.regione.basilicata.it/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "certificato": "non valido",
    "file": "potenza/5531e554e5bf.txt",
@@ -410,7 +410,7 @@
   {
    "asl": "potenza",
    "url": "https://www.salute.basilicata.it/assistenza/screening-oncologici/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/a258d18f1fc2.txt",
    "titolo": "Archivi Faq - Salute Basilicata",
@@ -421,7 +421,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/liste-di-attesa/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/0a039cbc1d47.txt",
    "titolo": "Liste di attesa - ASP Basilicata",
@@ -474,18 +474,18 @@
   {
    "asl": "potenza",
    "url": "https://www.regione.basilicata.it/sanita-digitale-nuovi-servizi-online/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/772f6c77a4a7.txt",
    "titolo": "Sanità digitale, nuovi servizi online - Regione Basilicata",
-   "sha": "e1ce1039b94a737631c782f816d59f782463a6b8eb332b77db335553b2a9ab48",
-   "caratteri": 11634,
+   "sha": "9e90ad660e6a3eb5af85389eea97d311a63b93f4688096ba6c24f8cd218c5f64",
+   "caratteri": 11614,
    "cambiata": true
   },
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/come-fare-per/cartella-clinica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/4f310d2d12aa.txt",
    "titolo": "Cartella clinica - ASP Basilicata",
@@ -496,7 +496,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/modulistica/assistenza-ospedaliera-richiesta-copia-cartella-clinica-radiogrammi-0/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/10b9bf459839.txt",
    "titolo": "Assistenza Ospedaliera - richiesta copia Cartella Clinica / Radiogrammi - ASP Basilicata",
@@ -507,7 +507,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/modulistica/assistenza-protesica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "potenza/cab9f56d45a9.txt",
    "titolo": "Assistenza Protesica - ASP Basilicata",
@@ -524,7 +524,7 @@
   {
    "asl": "potenza",
    "url": "http://www.aspbasilicata.it/wp-content/uploads/Istanza-Esenzione.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.aspbasilicata.it/come-fare-per/scelta-e-revoca-del-medico-di-famiglia-e-del-pediatra/",
    "http": 0,
    "errore": "curl: (28) Connection timed out after 60002 milliseconds"
@@ -532,7 +532,7 @@
   {
    "asl": "potenza",
    "url": "https://www.aspbasilicata.it/wp-content/uploads/Carta_dei_Servizi_ADI_ASP.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.aspbasilicata.it/organizzazione/azienda/dipartimenti/dipartimento-post-acuzie-continuita-ospedale-territorio/oncologia-critica-territoriale-cure-domiciliari-e-palliative-adi/",
    "http": 200,
    "file": "potenza/06c1a9b353b5.txt",
@@ -545,7 +545,7 @@
   {
    "asl": "potenza",
    "url": "https://idp.sanita.basilicata.it:9443/authenticationendpoint/resources/SISIR%20-%20Guida%20Accesso%20agli%20applicativi%20-%20v1%20-%20r2.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.salute.basilicata.it/servizi-agli-assistiti/servizi-di-prevenzione/screening-oncologici/",
    "http": 200,
    "file": "potenza/dbbea8c824ad.txt",
@@ -558,18 +558,18 @@
   {
    "asl": "regole",
    "url": "https://www.regione.basilicata.it/fascicolo-sanitario-elettronico-2-0/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regole/3961077a0e4e.txt",
    "titolo": "Fascicolo Sanitario Elettronico 2.0 - Regione Basilicata",
-   "sha": "8c120c3e7cf1210b9bd39bba480d4e8da4dd55437e0c7828798812a38556e6b9",
-   "caratteri": 10189,
+   "sha": "fca8b71c23b466ad8a04706f378517510f2fde7cdb4e18c766ac123e098b7afe",
+   "caratteri": 10156,
    "cambiata": true
   },
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.470000.470000-elencoStruttureInps.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/d37e344b6702.txt",
    "titolo": "Portale Inps - Matera",
@@ -580,7 +580,7 @@
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.640000.640000-elencoStruttureInps.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/156c6d3cae70.txt",
    "titolo": "Portale Inps - Potenza",
@@ -591,7 +591,7 @@
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2024.12.accertamento-della-disabilit-avvio-sperimentazione-della-riforma.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/f9d950ca5afd.txt",
    "titolo": "Portale Inps - Accertamento della disabilità: avvio sperimentazione della riforma",
@@ -602,7 +602,7 @@
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2025.09.riforma-della-disabilit-in-avvio-la-seconda-fase-di-sperimentazione.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/3962e31a95f6.txt",
    "titolo": "Portale Inps - Riforma della disabilità: in avvio la seconda fase di sperimentazione",
@@ -613,7 +613,7 @@
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.02.riforma-della-disabilit-al-via-la-terza-fase-sperimentale.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/aad63b63390a.txt",
    "titolo": "Portale Inps - Riforma della disabilità: al via la terza fase sperimentale",
@@ -624,32 +624,96 @@
   {
    "asl": "regione-basilicata",
    "url": "https://www.regione.basilicata.it/fanelli-cup-attiva-prenotazione-online-delle-prestazioni/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regione-basilicata/2f606e3336a5.txt",
    "titolo": "Fanelli: “CUP, attiva prenotazione online delle prestazioni\" - Regione Basilicata",
-   "sha": "20811c3f51a476ab24b38d4821950329491c17f39f6dd116d26892443ca8fc30",
-   "caratteri": 12273,
+   "sha": "8224d779cd8ccf27861a9c707b76357e1101a541ca0e6d2066fde58e0e497121",
+   "caratteri": 12240,
    "cambiata": true
   },
   {
    "asl": "regione-basilicata",
    "url": "https://regione.basilicata.it/giunta/site/Giunta/detail.jsp?otype=1012&id=3077951",
-   "controllata": "2026-12-11",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 9129 milliseconds with 0 bytes received"
+   "controllata": "2026-12-12",
+   "http": 200,
+   "finale": "https://www.regione.basilicata.it/privacy/",
+   "file": "regione-basilicata/8f50bf0e199f.txt",
+   "titolo": "Trattamento dati personali e privacy - Regione Basilicata",
+   "sha": "776babe6e790e68672b38011e067b2fa5ae051457d155eb5a140bdb327119406",
+   "caratteri": 16262,
+   "link_pdf": [
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2024/12/Privacy-Atto-designazione-responsabile-protezione-dati.pdf",
+     "testo": "Atto di Designazione del Responsabile della Protezione Dati"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2024/12/Privacy-Definizione-gestione-e-controlli-inerenti-Cybersecurity-e-protezione-dati-personali.pdf",
+     "testo": "Definizione della gestione e dei controlli inerenti la Cybersecurity e la protezione dei dati personali"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2024/12/Privacy-Regolamento-UE-2016-679-Ridefinizione-modello-organizzativo.pdf",
+     "testo": "Regolamento (UE) 2016/679 - Ridefinizione modello organizzativo"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2024/12/Codice-Privacy-D.lgs_.-196-2003-ssmmii-Testo-coordinato.pdf",
+     "testo": "Codice della Privacy D.lgs. 196/2003 ss.mm.ii. (Testo coordinato)"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2024/12/Comunicazione-violazione-dati-personali-27-05-2024.pdf",
+     "testo": "Comunicazione di violazione dei dati personali del 27 maggio 2024"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/10/Contenuto-essenziale-accordo-contitolarita-LucAS.pdf",
+     "testo": "Contenuto essenziale accordo contitolarità LucAS"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/12/Informativa-SINTESI.pdf",
+     "testo": "Informativa per il trattamento dei dati personali Progetto SINTESI"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/12/Contenuto-essenziale-Accordo-SINTESI.pdf",
+     "testo": "Contenuto essenziale accordo contitolarità Progetto SINTESI"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/10/Informativa-contitolarita-digitalizzazione.pdf",
+     "testo": "Informativa per il trattamento dei dati personali Progetto digitalizzazione processi sistema sanitario"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/10/Contenuto-essenziale-contitolarita-digitalizzazione.pdf",
+     "testo": "Contenuto essenziale dell'accordo di contitolarità Progetto digitalizzazione processi sistema sanitario"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2025/11/Sintesi-accordo-contitolarita-Lattanzio-1.1.pdf",
+     "testo": "Sintesi informazioni sulla contitolarità"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2026/03/Sintesi-accordo-contitolarita-Ecoter-Iniziativa-Cube-1.1.pdf",
+     "testo": "Sintesi informazioni sulla contitolarità - Lotto 1"
+    },
+    {
+     "url": "https://www.regione.basilicata.it/wp-content/uploads/2026/03/Sintesi-accordo-contitolarita-FSC-Lotto-2-PA-Advice.pdf",
+     "testo": "Sintesi informazioni sulla contitolarità - Lotto 2"
+    }
+   ],
+   "cambiata": true
   },
   {
    "asl": "regione-basilicata",
    "url": "https://www.regione.basilicata.it/giunta/site/Giunta/department.jsp?dep=100061&area=535615&level=0",
-   "controllata": "2026-12-11",
-   "http": 0,
-   "errore": "curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+   "controllata": "2026-12-12",
+   "http": 200,
+   "finale": "https://www.regione.basilicata.it/?temi-spp=servizi-online",
+   "file": "regione-basilicata/24e95f5e1ed6.txt",
+   "titolo": "Servizi online - Regione Basilicata",
+   "sha": "641e65de17f488ab65424a122c01eb2ccf90d3f658ad6ac1f3bf70ab0dfdf914",
+   "caratteri": 9022,
+   "cambiata": true
   },
   {
    "asl": "regione-basilicata",
    "url": "https://www.salute.basilicata.it/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regione-basilicata/48632ed247cd.txt",
    "titolo": "Home - Salute Basilicata",
@@ -660,7 +724,7 @@
   {
    "asl": "regione-basilicata",
    "url": "https://digitalefacile.regione.basilicata.it/wp-content/uploads/2025/05/Fascicolo-Sanitario-Elettronico-e-Televisita.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regione-basilicata/e1b3d8c64ab8.txt",
    "titolo": "Presentazione standard di PowerPoint",
@@ -672,18 +736,18 @@
   {
    "asl": "regione-basilicata",
    "url": "https://www.regione.basilicata.it/liste-dattesa-ok-a-piano-per-la-specialistica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regione-basilicata/6b0c6f848ed1.txt",
    "titolo": "Liste d’attesa, ok a piano per la specialistica - Regione Basilicata",
-   "sha": "968ca2d28be0ae4d584b0c52e5b43ff7c591715dbd030c97fe244301ee06a991",
-   "caratteri": 12255,
+   "sha": "9a6cb97b3f017e47dd0e19e9e2ad03249dd0c529562a7e4a3298dc35e20e1294",
+   "caratteri": 12222,
    "cambiata": true
   },
   {
    "asl": "regione-basilicata",
    "url": "https://www.regione.basilicata.it/wp-content/uploads/giunta/docs/DOCUMENT_FILE_3084825.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "regione-basilicata/370c9dfdf61e.txt",
    "titolo": "Microsoft Word - Allegato 2 RELAZIONE SULLA GESTIONE Consolidato 2020_20apr2022",
@@ -695,7 +759,7 @@
   {
    "asl": "inps-basilicata",
    "url": "https://www.inps.it/it/it/sedi-e-contatti/sedi/ricerca-sede/dettaglio-sedi.it.sezione-sedi.sedi-inps.648000.648000-elencoStruttureInps.html",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "inps-basilicata/9ca54e087d23.txt",
    "titolo": "Portale Inps - Basilicata",
@@ -706,7 +770,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/pec/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/6e70da32bb46.txt",
    "titolo": "PEC - ASP Basilicata",
@@ -717,7 +781,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/servizi/ufficio-protocollo-generale-sedi-e-orari/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/9199faa6f388.txt",
    "titolo": "Ufficio Protocollo Generale - sedi e orari - ASP Basilicata",
@@ -728,7 +792,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/cup-e-pagamento-ticket/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/ada96eb89099.txt",
    "titolo": "Cup e Pagamento Ticket - ASP Basilicata",
@@ -745,7 +809,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/servizi-per-i-cittadini/guardia-medica/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/fb48b8b182b6.txt",
    "titolo": "Guardia medica - ASP Basilicata",
@@ -756,7 +820,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/organizzazione/azienda/dipartimenti/dipartimento-emergenza-urgenza-118/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/4f52c3091539.txt",
    "titolo": "Dipartimento Emergenza Urgenza - 118 - ASP Basilicata",
@@ -773,7 +837,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/modulistica-cure-domiciliari/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/79d9a9f70479.txt",
    "titolo": "modulistica cure domiciliari - ASP Basilicata",
@@ -798,7 +862,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/organizzazione/azienda/distretti-della-salute/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/e10a8d2fc625.txt",
    "titolo": "Distretti della Salute - ASP Basilicata",
@@ -809,7 +873,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/wp-content/uploads/CARTA-DEI-SERVIZI-agg-al-17-02-2026.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asp-potenza/3d7128597d39.txt",
    "titolo": "CARTA DEI SERVIZI",
@@ -821,7 +885,7 @@
   {
    "asl": "asp-potenza",
    "url": "https://www.aspbasilicata.it/wp-content/uploads/FronteRetro_-Autocerficazione-Esenzione-Reddito_2024-pdf.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.aspbasilicata.it/servizi-per-i-cittadini/cup-e-pagamento-ticket/",
    "http": 200,
    "file": "asp-potenza/2672f88946af.txt",
@@ -834,7 +898,7 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/chi-siamo/punto-informativo-urp-matera/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "finale": "https://www.asmbasilicata.it/chi-siamo/unita-organizzativa/punto-informativo-urp-matera/",
    "file": "asm-matera/a8d700f42df2.txt",
@@ -846,7 +910,7 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/chi-siamo/punto-informativo-ufficio-relazioni-con-il-pubblico-urp-policoro/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "finale": "https://www.asmbasilicata.it/chi-siamo/unita-organizzativa/punto-informativo-ufficio-relazioni-con-il-pubblico-urp-policoro/",
    "file": "asm-matera/6e5142301a5e.txt",
@@ -858,7 +922,7 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/chi-siamo/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asm-matera/9ffcee840716.txt",
    "titolo": "Chi siamo – ASM Matera",
@@ -875,7 +939,7 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/chi-siamo/sportello-cup-piazza-firenze-matera/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "finale": "https://www.asmbasilicata.it/chi-siamo/unita-organizzativa/sportello-cup-piazza-firenze-matera/",
    "file": "asm-matera/c07f7993bc3a.txt",
@@ -887,13 +951,13 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/servizi/Menu/dinamica.aspx?idSezione=616&idArea=17682&idCat=17691&ID=40324&TipoElemento=pagina",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 404
   },
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/modalita-di-tutela/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asm-matera/2cf7c4013706.txt",
    "titolo": "Modalità di tutela – ASM Matera",
@@ -918,7 +982,7 @@
   {
    "asl": "asm-matera",
    "url": "https://www.asmbasilicata.it/servizi-app-io/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "asm-matera/94497666f277.txt",
    "titolo": "Servizi App IO – ASM Matera",
@@ -929,7 +993,7 @@
   {
    "asl": "ticket-pronto-soccorso",
    "url": "https://www.aspbasilicata.it/2013/09/26/il-funzionamento-dei-codici-colore-presso-i-pronto-soccorso-degli-ospedali/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "ticket-pronto-soccorso/65ff21ae7fc6.txt",
    "titolo": "Il funzionamento dei codici-colore presso i Pronto Soccorso degli Ospedali - ASP Basilicata",
@@ -940,7 +1004,7 @@
   {
    "asl": "medico-online",
    "url": "https://www.aspbasilicata.it/servizi-on-line/portale-anagrafe-web/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "medico-online/06817467c1bb.txt",
    "titolo": "Portale Anagrafe Web - ASP Basilicata",
@@ -957,31 +1021,31 @@
   {
    "asl": "medico-online",
    "url": "http://www.aspbasilicata.it/wp-content/uploads/Guida-Utente-Portale-Anagrafe-Web-in-formato-pdf.pdf",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "da_pagina": "https://www.aspbasilicata.it/servizi-on-line/portale-anagrafe-web/",
    "http": 0,
-   "errore": "curl: (28) Connection timed out after 60001 milliseconds"
+   "errore": "curl: (28) Connection timed out after 60002 milliseconds"
   },
   {
    "asl": "ticket-farmaci",
    "url": "https://agr.regione.basilicata.it/post/farmaci-quota-di-250-euro-esenti-le-fasce-fragili",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "ticket-farmaci/ab50cb44dc0e.txt",
    "titolo": "Farmaci, quota di 2,50 euro: esenti le fasce fragili - AGR Basilicata",
-   "sha": "fd1085f4267a13fd801453bfe5cf5d223f119d1f57f9b68785a36a6c8fbf20c6",
-   "caratteri": 6632,
+   "sha": "9fe8a3ef0618669c856c49e2e1d26ce5bcc8fc55fd6f80916b81c99772db7389",
+   "caratteri": 6603,
    "cambiata": true
   },
   {
    "asl": "ticket-farmaci",
    "url": "https://www.regione.basilicata.it/sanita-precisazioni-sui-2-50-a-ricetta/",
-   "controllata": "2026-12-11",
+   "controllata": "2026-12-12",
    "http": 200,
    "file": "ticket-farmaci/691ce0debd03.txt",
    "titolo": "Sanità, precisazioni sui 2.50 a ricetta - Regione Basilicata",
-   "sha": "c238c2bdc21c3c5b2bd19bbf840231c000a8662dc0b32a2c5572d85140f305ea",
-   "caratteri": 12596,
+   "sha": "5d73775a6df5302c1c70129710e38044674cf2b098fbb22c42088cbc0ef53bf0",
+   "caratteri": 12563,
    "cambiata": true
   }
  ]
