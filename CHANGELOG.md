@@ -2,6 +2,10 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 09/11/2026 — Home sul telefono: le schede subito
+
+- Sul telefono, sopra le schede c'era un muro di testo. Ora in alto restano il titolo, «Siamo volontari» e la regione. La descrizione si nasconde; la frase sulla regione va nel riquadro in fondo (`js/home.js`, `css/style.css`). Controllo nuovo in `tests/errori-noti.test.mjs`.
+- Sul telefono anche le schede delle aree sono più basse (icona e testo più piccoli): se ne vedono di più senza scorrere.
 ## 09/11/2026 — Ricorso invalidità: la pagina principale completa (prova per Google)
 - Search Console (export del 09/11/2026): dal 24/10 Google ha tolto 7 pagine su 10 dall'indice («scansionata, ma non indicizzata», sorgente «Sistemi di Google»), tra cui `ricorso-invalidita/`. Le pagine scartate avevano 100-470 parole di testo; il resto era nelle sottopagine o dietro il pulsante.
 - `ricorso-invalidita/`: da 204 a 837 parole. Passi numerati, i 6 mesi, cosa portare, quanto costa, cosa fare se i 6 mesi sono passati, 5 domande frequenti. Nessun fatto nuovo: tutte le frasi vengono dalle tre sottopagine e da `js/ricorso.js`, con le fonti di `data/rules-ricorso.json`. Titolo h1 con la procedura: «Ricorso contro il verbale di invalidità: come si fa».
