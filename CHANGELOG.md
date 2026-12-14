@@ -2,6 +2,31 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 14/12/2026 — controllo automatico dei contatti
+- Copie del server del 14/12/2026 (branch `copie-siti`). Controllate 869 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.694 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-14, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
+- Dubbi: sul sito ora c'è un numero diverso per lo stesso ufficio (un `todo` nell'azienda, decide una persona):
+  - Napoli 2 Nord, URP: nei dati 081 18840933; sulla pagina dell'URP ora ci sono 081 18840226, 081 18840609, 081 18840248, 081 18840763, 081 18840764.
+  - Gorizia (ASUGI), anagrafe sanitaria di Cormons: nei dati 0481 629288; sulla pagina ora c'è 0481 648837.
+  - Rieti, PUA di Magliano Sabina: nei dati 0744 912286; sulla pagina ora c'è 0744 912222.
+  - Cremona, CUP della Casa di Comunità di Casalmaggiore: nei dati 0375 284120; sulla pagina ora c'è 0375 281821.
+  - Alessandria, URP: nei dati il numero verde 800 200330; sulla pagina ora c'è 800 234960.
+  - Medio Campidano, centralino: nei dati 070 93841; sulla pagina dei contatti ora c'è 070 93781.
+  - Ogliastra, PUA di Tortolì: nei dati 0782 600374; sulla pagina ora c'è 0782 451642.
+  - Bolzano, guardia medica: nei dati 0471 438288; sulla pagina ora c'è il 116117.
+  - Milano, PUA di Rozzano: sulla pagina c'è ancora 02 9805.8990 – 02 9805.8991 (già nel `todo` dal 26/10/2026).
+- Dubbi: pagine che non rispondono al server (numeri non ricontrollati, un `todo` nell'azienda):
+  - 404: ASST Bergamo Ovest (centralini, URP, cartelle cliniche, PUA); ASST Sette Laghi (Contact Center della Regione).
+  - 503: ASP di Reggio Calabria (URP); screening dell'ASP di Trapani; Azienda sanitaria dell'Alto Adige (Ospedale di Merano, CUPP, CUPP Prevenzione).
+  - 403: pagine della Regione Liguria (CUP Liguria, 116117 nel Tigullio, numeri delle Case della Comunità di Sanremo, Albenga, Cairo Montenotte, Pietra Ligure, Vado Ligure).
+  - Tempo scaduto: vecchio sito dell'ASM di Matera (Distretto di Policoro); URP della Fondazione San Gerardo di Monza.
+  - Homepage che non risponde (403): ASP di Vibo Valentia, ASL VCO (già nel `todo`).
+- Dubbi: pagine che ora portano a un altro indirizzo (numeri non ricontrollati, un `todo` nell'azienda): Imola (guardia medica, ora la homepage), Lecce (centralino e guardia medica, ora la homepage di sist.sanita.puglia.it), Taranto (protesica, ora la homepage di aress.sanita.puglia.it), ULSS 4 Veneto Orientale (CUP, ora la homepage), ASST Brianza (URP, già nel `todo`).
+- Dubbi solo segnalati (già noti, senza un numero nuovo): ASP di Enna (7 numeri, la pagina li mostra solo con JavaScript); Caltanissetta, centralino e URP (la pagina dell'URP non ha più il numero); Palermo, cartelle cliniche di Civico, Cervello e Villa Sofia; Ragusa, 4 PUA con `proof: "estratto"`; Firenze, Segretariato sociale Nord Ovest.
+- Orari nei dati che non sono nella pagina (solo segnalati): PUA di Maniago (13:30), PUA di Magliano Sabina (13:30), URP di Grosseto (9:30, 12:15), presidi di San Cataldo (9:30), URP di Catania (9:30), PUA di Augusta (16:30, già noto), Enna (screening e cartelle cliniche), Taranto e ULSS 4 (pagina spostata).
+- Titolo vuoto (la pagina risponde 200 e ha il testo): ASP di Catanzaro, homepage, guardia medica e PUA; comunicato sul 116117 usato da Cosenza e Vibo Valentia.
+- `npm test`: un controllo non passa, ma non dipende da questo giro: in `data/rules-prevenzione.json` la cifra «vaccines.influenza» andava ricontrollata entro il 30/11/2026.
+
 ## 09/11/2026 — Home sul telefono: le schede subito
 
 - Sul telefono, sopra le schede c'era un muro di testo. Ora in alto restano il titolo, «Siamo volontari» e la regione. La descrizione si nasconde; la frase sulla regione va nel riquadro in fondo (`js/home.js`, `css/style.css`). Controllo nuovo in `tests/errori-noti.test.mjs`.
