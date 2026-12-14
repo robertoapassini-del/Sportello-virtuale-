@@ -153,7 +153,7 @@ Note Legali
 Mappa sito
 
 J! Info Request Session Profile Queries 34
-Settings #1 3496-in-vigore-i-nuovi-codici-colore-per-classificare-le-urgenze-al-pronto-soccorso.html (04:23:51) 6.548MB Memory Usage 58.38ms Request Duration
+Settings #1 3496-in-vigore-i-nuovi-codici-colore-per-classificare-le-urgenze-al-pronto-soccorso.html (04:21:48) 6.548MB Memory Usage 64.71ms Request Duration
 
 Theme
 Auto (System preference) Light Dark
@@ -214,8 +214,8 @@ session
 array:3 [
 "counter" => 1
 "timer" => array:3 [
-"start" => 1797135831
-"last" => 1797135831...
+"start" => 1797222108
+"last" => 1797222108...
 registry
 array:3 [
 "data" => []
@@ -230,65 +230,65 @@ array:21 [
 "email" => null
 "password" => "***r...
 
-afterLoad (83.63KB) (572μs)
+afterLoad (83.63KB) (847μs)
 
-afterInitialise (1.14MB) (12.39ms)
+afterInitialise (1.14MB) (13.83ms)
 
-afterRoute (980.71KB) (4.2ms)
+afterRoute (980.71KB) (5.14ms)
 
-beforeRenderComponent com_content (28.78KB) (1.42ms)
+beforeRenderComponent com_content (28.78KB) (1.55ms)
 
-Before Access::preloadComponents (all components) (33.84KB) (608μs)
+Before Access::preloadComponents (all components) (33.84KB) (624μs)
 
-After Access::preloadComponents (all components) (116.2KB) (535μs)
+After Access::preloadComponents (all components) (116.2KB) (620μs)
 
 Before Access::preloadPermissions (com_content) (1.55KB) (11μs)
 
-After Access::preloadPermissions (com_content) (2.89MB) (5.71ms)
+After Access::preloadPermissions (com_content) (2.89MB) (6.17ms)
 
-Before Access::getAssetRules (id:3955 name:com_content.article.3496) (130.63KB) (98μs)
+Before Access::getAssetRules (id:3955 name:com_content.article.3496) (130.63KB) (118μs)
 
-After Access::getAssetRules (id:3955 name:com_content.article.3496) (8.01KB) (62μs)
+After Access::getAssetRules (id:3955 name:com_content.article.3496) (8.01KB) (68μs)
 
-afterRenderComponent com_content (339.91KB) (15.28ms)
+afterRenderComponent com_content (339.91KB) (17.33ms)
 
-Before Access::getAssetRules (id:8 name:com_content) (10.98KB) (995μs)
+Before Access::getAssetRules (id:8 name:com_content) (10.98KB) (1.11ms)
 
-After Access::getAssetRules (id:8 name:com_content) (6.8KB) (34μs)
+After Access::getAssetRules (id:8 name:com_content) (6.8KB) (35μs)
 
-afterDispatch (12.42KB) (538μs)
+afterDispatch (12.42KB) (606μs)
 
-beforeRenderRawModule mod_custom (Footer Credit) (152.05KB) (1ms)
+beforeRenderRawModule mod_custom (Footer Credit) (152.05KB) (1.23ms)
 
-afterRenderRawModule mod_custom (Footer Credit) (4.5KB) (527μs)
+afterRenderRawModule mod_custom (Footer Credit) (4.5KB) (566μs)
 
 beforeRenderModule mod_custom (Footer Credit) (720B) (5μs)
 
-afterRenderModule mod_custom (Footer Credit) (4.61KB) (264μs)
+afterRenderModule mod_custom (Footer Credit) (4.61KB) (309μs)
 
-beforeRenderRawModule mod_custom (Area informativa) (448B) (42μs)
+beforeRenderRawModule mod_custom (Area informativa) (448B) (46μs)
 
-beforeRenderRawModule mod_custom (Menu Principale) (51.73KB) (1.22ms)
+beforeRenderRawModule mod_custom (Menu Principale) (51.73KB) (1.24ms)
 
-afterRenderRawModule mod_custom (Menu Principale) (1.29KB) (223μs)
+afterRenderRawModule mod_custom (Menu Principale) (1.29KB) (230μs)
 
-beforeRenderModule mod_custom (Menu Principale) (720B) (3μs)
+beforeRenderModule mod_custom (Menu Principale) (720B) (4μs)
 
 afterRenderModule mod_custom (Menu Principale) (3.42KB) (237μs)
 
-afterRenderRawModule mod_custom (Area informativa) (41.17KB) (94μs)
+afterRenderRawModule mod_custom (Area informativa) (41.17KB) (100μs)
 
-beforeRenderModule mod_custom (Area informativa) (720B) (3μs)
+beforeRenderModule mod_custom (Area informativa) (720B) (2μs)
 
-afterRenderModule mod_custom (Area informativa) (3.73KB) (66μs)
+afterRenderModule mod_custom (Area informativa) (3.73KB) (80μs)
 
-beforeRenderRawModule mod_custom (Area istituzionale) (1.48KB) (11μs)
+beforeRenderRawModule mod_custom (Area istituzionale) (1.48KB) (12μs)
 
-afterRenderRawModule mod_custom (Area istituzionale) (1008B) (171μs)
+afterRenderRawModule mod_custom (Area istituzionale) (1008B) (182μs)
 
 beforeRenderModule mod_custom (Area istituzionale) (736B) (2μs)
 
-afterRenderModule mod_custom (Area istituzionale) (3.75KB) (59μs)
+afterRenderModule mod_custom (Area istituzionale) (3.75KB) (63μs)
 
 beforeRenderRawModule mod_custom (Trasparenza) (904B) (10μs)
 
@@ -296,167 +296,167 @@ afterRenderRawModule mod_custom (Trasparenza) (1.03KB) (171μs)
 
 beforeRenderModule mod_custom (Trasparenza) (720B) (2μs)
 
-afterRenderModule mod_custom (Trasparenza) (5.23KB) (58μs)
+afterRenderModule mod_custom (Trasparenza) (5.23KB) (60μs)
 
 beforeRenderRawModule mod_custom (Contatti) (1.37KB) (10μs)
 
-afterRenderRawModule mod_custom (Contatti) (295.28KB) (1.7ms)
+afterRenderRawModule mod_custom (Contatti) (295.28KB) (1.79ms)
 
-beforeRenderModule mod_custom (Contatti) (720B) (4μs)
+beforeRenderModule mod_custom (Contatti) (720B) (5μs)
 
-afterRenderModule mod_custom (Contatti) (3.98KB) (76μs)
+afterRenderModule mod_custom (Contatti) (3.98KB) (104μs)
 
 beforeRenderRawModule mod_custom (Seguici su) (1.38KB) (21μs)
 
-afterRenderRawModule mod_custom (Seguici su) (1.03KB) (97μs)
+afterRenderRawModule mod_custom (Seguici su) (1.03KB) (107μs)
 
 beforeRenderModule mod_custom (Seguici su) (720B) (2μs)
 
-afterRenderModule mod_custom (Seguici su) (3.98KB) (60μs)
+afterRenderModule mod_custom (Seguici su) (3.98KB) (65μs)
 
-beforeRenderRawModule mod_custom (Link utili) (1.35KB) (9μs)
+beforeRenderRawModule mod_custom (Link utili) (1.35KB) (10μs)
 
-afterRenderRawModule mod_custom (Link utili) (1.03KB) (194μs)
+afterRenderRawModule mod_custom (Link utili) (1.03KB) (201μs)
 
 beforeRenderModule mod_custom (Link utili) (720B) (2μs)
 
-afterRenderModule mod_custom (Link utili) (4.36KB) (60μs)
+afterRenderModule mod_custom (Link utili) (4.36KB) (65μs)
 
 beforeRenderRawModule mod_breadcrumbs (Percorso) (1.24KB) (53μs)
 
-afterRenderRawModule mod_breadcrumbs (Percorso) (15.52KB) (1.07ms)
+afterRenderRawModule mod_breadcrumbs (Percorso) (15.52KB) (1.14ms)
 
-beforeRenderModule mod_breadcrumbs (Percorso) (704B) (5μs)
+beforeRenderModule mod_breadcrumbs (Percorso) (704B) (8μs)
 
 afterRenderModule mod_breadcrumbs (Percorso) (3.85KB) (75μs)
 
-beforeRenderModule mod_custom (Menu Principale) (712B) (52μs)
+beforeRenderModule mod_custom (Menu Principale) (712B) (49μs)
 
-afterRenderModule mod_custom (Menu Principale) (3.24KB) (22μs)
+afterRenderModule mod_custom (Menu Principale) (3.24KB) (26μs)
 
-afterRender (173.23KB) (8.01ms)
+afterRender (173.23KB) (8.1ms)
 
-1 x afterRenderComponent com_content (339.91KB) (26.17%)
-15.28ms
+1 x afterRenderComponent com_content (339.91KB) (26.78%)
+17.33ms
 
-1 x afterInitialise (1.14MB) (21.22%)
-12.39ms
+1 x afterInitialise (1.14MB) (21.38%)
+13.83ms
 
-1 x afterRender (173.23KB) (13.72%)
-8.01ms
+1 x afterRender (173.23KB) (12.51%)
+8.10ms
 
-1 x After Access::preloadPermissions (com_content) (2.89MB) (9.77%)
-5.71ms
+1 x After Access::preloadPermissions (com_content) (2.89MB) (9.53%)
+6.17ms
 
-1 x afterRoute (980.71KB) (7.2%)
-4.20ms
+1 x afterRoute (980.71KB) (7.94%)
+5.14ms
 
-1 x afterRenderRawModule mod_custom (Contatti) (295.28KB) (2.91%)
-1.70ms
+1 x afterRenderRawModule mod_custom (Contatti) (295.28KB) (2.77%)
+1.79ms
 
-1 x beforeRenderComponent com_content (28.78KB) (2.42%)
-1.42ms
+1 x beforeRenderComponent com_content (28.78KB) (2.39%)
+1.55ms
 
-1 x beforeRenderRawModule mod_custom (Menu Principale) (51.73KB) (2.1%)
-1.22ms
+1 x beforeRenderRawModule mod_custom (Menu Principale) (51.73KB) (1.92%)
+1.24ms
 
-1 x afterRenderRawModule mod_breadcrumbs (Percorso) (15.52KB) (1.84%)
-1.07ms
+1 x beforeRenderRawModule mod_custom (Footer Credit) (152.05KB) (1.9%)
+1.23ms
 
-1 x beforeRenderRawModule mod_custom (Footer Credit) (152.05KB) (1.72%)
-1.00ms
+1 x afterRenderRawModule mod_breadcrumbs (Percorso) (15.52KB) (1.76%)
+1.14ms
 
-1 x Before Access::getAssetRules (id:8 name:com_content) (10.98KB) (1.7%)
-995μs
+1 x Before Access::getAssetRules (id:8 name:com_content) (10.98KB) (1.72%)
+1.11ms
 
-1 x Before Access::preloadComponents (all components) (33.84KB) (1.04%)
-608μs
+1 x afterLoad (83.63KB) (1.31%)
+847μs
 
-1 x afterLoad (83.63KB) (0.98%)
-572μs
+1 x Before Access::preloadComponents (all components) (33.84KB) (0.96%)
+624μs
 
-1 x afterDispatch (12.42KB) (0.92%)
-538μs
+1 x After Access::preloadComponents (all components) (116.2KB) (0.96%)
+620μs
 
-1 x After Access::preloadComponents (all components) (116.2KB) (0.92%)
-535μs
+1 x afterDispatch (12.42KB) (0.94%)
+606μs
 
-1 x afterRenderRawModule mod_custom (Footer Credit) (4.5KB) (0.9%)
-527μs
+1 x afterRenderRawModule mod_custom (Footer Credit) (4.5KB) (0.87%)
+566μs
 
-1 x afterRenderModule mod_custom (Footer Credit) (4.61KB) (0.45%)
-264μs
+1 x afterRenderModule mod_custom (Footer Credit) (4.61KB) (0.48%)
+309μs
 
-1 x afterRenderModule mod_custom (Menu Principale) (3.42KB) (0.41%)
+1 x afterRenderModule mod_custom (Menu Principale) (3.42KB) (0.37%)
 237μs
 
-1 x afterRenderRawModule mod_custom (Menu Principale) (1.29KB) (0.38%)
-223μs
+1 x afterRenderRawModule mod_custom (Menu Principale) (1.29KB) (0.36%)
+230μs
 
-1 x afterRenderRawModule mod_custom (Link utili) (1.03KB) (0.33%)
-194μs
+1 x afterRenderRawModule mod_custom (Link utili) (1.03KB) (0.31%)
+201μs
 
-1 x afterRenderRawModule mod_custom (Area istituzionale) (1008B) (0.29%)
+1 x afterRenderRawModule mod_custom (Area istituzionale) (1008B) (0.28%)
+182μs
+
+1 x afterRenderRawModule mod_custom (Trasparenza) (1.03KB) (0.26%)
 171μs
 
-1 x afterRenderRawModule mod_custom (Trasparenza) (1.03KB) (0.29%)
-171μs
-
-1 x Before Access::getAssetRules (id:3955 name:com_content.article.3496) (130.63KB) (0.17%)
-98μs
+1 x Before Access::getAssetRules (id:3955 name:com_content.article.3496) (130.63KB) (0.18%)
+118μs
 
 1 x afterRenderRawModule mod_custom (Seguici su) (1.03KB) (0.17%)
-97μs
+107μs
 
-1 x afterRenderRawModule mod_custom (Area informativa) (41.17KB) (0.16%)
-94μs
+1 x afterRenderModule mod_custom (Contatti) (3.98KB) (0.16%)
+104μs
 
-1 x afterRenderModule mod_custom (Contatti) (3.98KB) (0.13%)
-76μs
+1 x afterRenderRawModule mod_custom (Area informativa) (41.17KB) (0.15%)
+100μs
 
-1 x afterRenderModule mod_breadcrumbs (Percorso) (3.85KB) (0.13%)
+1 x afterRenderModule mod_custom (Area informativa) (3.73KB) (0.12%)
+80μs
+
+1 x afterRenderModule mod_breadcrumbs (Percorso) (3.85KB) (0.12%)
 75μs
 
-1 x afterRenderModule mod_custom (Area informativa) (3.73KB) (0.11%)
-66μs
-
 1 x After Access::getAssetRules (id:3955 name:com_content.article.3496) (8.01KB) (0.11%)
-62μs
+68μs
 
 1 x afterRenderModule mod_custom (Seguici su) (3.98KB) (0.1%)
-60μs
+65μs
 
 1 x afterRenderModule mod_custom (Link utili) (4.36KB) (0.1%)
-60μs
+65μs
 
 1 x afterRenderModule mod_custom (Area istituzionale) (3.75KB) (0.1%)
-59μs
+63μs
 
-1 x afterRenderModule mod_custom (Trasparenza) (5.23KB) (0.1%)
-58μs
+1 x afterRenderModule mod_custom (Trasparenza) (5.23KB) (0.09%)
+60μs
 
-1 x beforeRenderRawModule mod_breadcrumbs (Percorso) (1.24KB) (0.09%)
+1 x beforeRenderRawModule mod_breadcrumbs (Percorso) (1.24KB) (0.08%)
 53μs
 
-1 x beforeRenderModule mod_custom (Menu Principale) (712B) (0.09%)
-52μs
+1 x beforeRenderModule mod_custom (Menu Principale) (712B) (0.08%)
+49μs
 
 1 x beforeRenderRawModule mod_custom (Area informativa) (448B) (0.07%)
-42μs
+46μs
 
-1 x After Access::getAssetRules (id:8 name:com_content) (6.8KB) (0.06%)
-34μs
+1 x After Access::getAssetRules (id:8 name:com_content) (6.8KB) (0.05%)
+35μs
 
 1 x afterRenderModule mod_custom (Menu Principale) (3.24KB) (0.04%)
-22μs
+26μs
 
-1 x beforeRenderRawModule mod_custom (Seguici su) (1.38KB) (0.04%)
+1 x beforeRenderRawModule mod_custom (Seguici su) (1.38KB) (0.03%)
 21μs
 
-1 x Before Access::preloadPermissions (com_content) (1.55KB) (0.02%)
-11μs
-
 1 x beforeRenderRawModule mod_custom (Area istituzionale) (1.48KB) (0.02%)
+12μs
+
+1 x Before Access::preloadPermissions (com_content) (1.55KB) (0.02%)
 11μs
 
 1 x beforeRenderRawModule mod_custom (Trasparenza) (904B) (0.02%)
@@ -466,27 +466,21 @@ afterRender (173.23KB) (8.01ms)
 10μs
 
 1 x beforeRenderRawModule mod_custom (Link utili) (1.35KB) (0.02%)
-9μs
+10μs
+
+1 x beforeRenderModule mod_breadcrumbs (Percorso) (704B) (0.01%)
+8μs
 
 1 x beforeRenderModule mod_custom (Footer Credit) (720B) (0.01%)
 5μs
 
-1 x beforeRenderModule mod_breadcrumbs (Percorso) (704B) (0.01%)
+1 x beforeRenderModule mod_custom (Contatti) (720B) (0.01%)
 5μs
 
-1 x beforeRenderModule mod_custom (Contatti) (720B) (0.01%)
+1 x beforeRenderModule mod_custom (Menu Principale) (720B) (0.01%)
 4μs
 
-1 x beforeRenderModule mod_custom (Area informativa) (720B) (0.01%)
-3μs
-
-1 x beforeRenderModule mod_custom (Menu Principale) (720B) (0%)
-3μs
-
 1 x beforeRenderModule mod_custom (Area istituzionale) (736B) (0%)
-2μs
-
-1 x beforeRenderModule mod_custom (Trasparenza) (720B) (0%)
 2μs
 
 1 x beforeRenderModule mod_custom (Seguici su) (720B) (0%)
@@ -495,38 +489,44 @@ afterRender (173.23KB) (8.01ms)
 1 x beforeRenderModule mod_custom (Link utili) (720B) (0%)
 2μs
 
-34 statements were executed, 3 of which were duplicates, 31 unique 13.88ms 653.63KB
+1 x beforeRenderModule mod_custom (Area informativa) (720B) (0%)
+2μs
+
+1 x beforeRenderModule mod_custom (Trasparenza) (720B) (0%)
+2μs
+
+34 statements were executed, 3 of which were duplicates, 31 unique 16.6ms 653.63KB
 Uniques Duplicates 1
-SELECT @ @SESSION .sql_mode; 88μs 968B /libraries/vendor/joomla/database/src/Mysqli/MysqliDriver.php:259 Copy
+SELECT @ @SESSION .sql_mode; 91μs 968B /libraries/vendor/joomla/database/src/Mysqli/MysqliDriver.php:259 Copy
 SELECT `data`
 FROM `rgasp1_session`
-WHERE `session_id` = ? 142μs 1008B Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:250 Copy
+WHERE `session_id` = ? 139μs 1008B Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:250 Copy
 SELECT `session_id`
 FROM `rgasp1_session`
-WHERE `session_id` = :session_id LIMIT 1 64μs 1.3KB Params /libraries/src/Session/MetadataManager.php:187 Copy
+WHERE `session_id` = :session_id LIMIT 1 74μs 1.3KB Params /libraries/src/Session/MetadataManager.php:187 Copy
 INSERT INTO `rgasp1_session`
 (`session_id`,`guest`,` time `,`userid`,`username`) VALUES
-(:session_id, :guest, : time , :user_id, :username) 1.5ms 912B Params /libraries/src/Session/MetadataManager.php:260 Copy
+(:session_id, :guest, : time , :user_id, :username) 2.24ms 912B Params /libraries/src/Session/MetadataManager.php:260 Copy
 SELECT `extension_id` AS `id`,`element` AS `option`,`params`,`enabled`
 FROM `rgasp1_extensions`
-WHERE `type` = 'component' AND `state` = 0 AND `enabled` = 1 229μs 1.61KB /libraries/src/Component/ComponentHelper.php:399 Copy
+WHERE `type` = 'component' AND `state` = 0 AND `enabled` = 1 252μs 1.61KB /libraries/src/Component/ComponentHelper.php:399 Copy
 SELECT `id`,`rules`
-FROM `rgasp1_viewlevels` 66μs 672B /libraries/src/Access/Access.php:955 Copy
+FROM `rgasp1_viewlevels` 78μs 672B /libraries/src/Access/Access.php:955 Copy
 SELECT `b`.`id`
 FROM `rgasp1_usergroups` AS `a`
 LEFT JOIN `rgasp1_usergroups` AS `b` ON `b`.`lft` <= `a`.`lft` AND `b`.`rgt` >= `a`.`rgt`
-WHERE `a`.`id` = :guest 110μs 1.33KB Params /libraries/src/Access/Access.php:868 Copy
+WHERE `a`.`id` = :guest 108μs 1.33KB Params /libraries/src/Access/Access.php:868 Copy
 SELECT `folder` AS `type`,`element` AS `name`,`params` AS `params`,`extension_id` AS `id`
 FROM `rgasp1_extensions`
 WHERE `enabled` = 1 AND `type` = 'plugin' AND `state` IN ( 0 , 1 ) AND `access` IN (:preparedArray1,:preparedArray2)
-ORDER BY `ordering` 491μs 3.98KB Params /libraries/src/Plugin/PluginHelper.php:295 Copy
+ORDER BY `ordering` 530μs 3.98KB Params /libraries/src/Plugin/PluginHelper.php:295 Copy
 SELECT *
 FROM `rgasp1_languages`
 WHERE `published` = 1
-ORDER BY `ordering` ASC 143μs 2.23KB /libraries/src/Language/LanguageHelper.php:179 Copy
+ORDER BY `ordering` ASC 176μs 2.23KB /libraries/src/Language/LanguageHelper.php:179 Copy
 SELECT `element`,`name`,`client_id`,`extension_id`
 FROM `rgasp1_extensions`
-WHERE `type` = 'language' AND `state` = 0 AND `enabled` = 1 132μs 784B /libraries/src/Language/LanguageHelper.php:252 Copy
+WHERE `type` = 'language' AND `state` = 0 AND `enabled` = 1 137μs 784B /libraries/src/Language/LanguageHelper.php:252 Copy
 SELECT `m`.`id`,`m`.`menutype`,`m`.`title`,`m`.`alias`,`m`.`note`,`m`.`link`,`m`.`type`,`m`.`level`,`m`.` language `,`m`.`browserNav`,`m`.`access`,`m`.`params`,`m`.`home`,`m`.`img`,`m`.`template_style_id`,`m`.`component_id`,`m`.`parent_id`,`m`.`path` AS `route`,`e`.`element` AS `component`
 FROM `rgasp1_menu` AS `m`
 LEFT JOIN `rgasp1_extensions` AS `e` ON `m`.`component_id` = `e`.`extension_id`
@@ -535,29 +535,29 @@ WHERE
 (`m`.`published` = 1 AND `m`.`parent_id` > 0 AND `m`.`client_id` = 0 ) AND
 (`m`.`publish_up` IS NULL OR `m`.`publish_up` <= :currentDate1)) AND
 (`m`.`publish_down` IS NULL OR `m`.`publish_down` >= :currentDate2)
-ORDER BY `m`.`lft` 996μs 315.3KB Params /libraries/src/Menu/SiteMenu.php:166 Copy
+ORDER BY `m`.`lft` 1.1ms 315.3KB Params /libraries/src/Menu/SiteMenu.php:166 Copy
 SELECT `c`.`id`,`c`.`asset_id`,`c`.`access`,`c`.`alias`,`c`.`checked_out`,`c`.`checked_out_time`,`c`.`created_time`,`c`.`created_user_id`,`c`.`description`,`c`.`extension`,`c`.`hits`,`c`.` language `,`c`.`level`,`c`.`lft`,`c`.`metadata`,`c`.`metadesc`,`c`.`metakey`,`c`.`modified_time`,`c`.`note`,`c`.`params`,`c`.`parent_id`,`c`.`path`,`c`.`published`,`c`.`rgt`,`c`.`title`,`c`.`modified_user_id`,`c`.`version`, CASE WHEN CHAR_LENGTH (`c`.`alias`) != 0 THEN CONCAT_WS ( ':' , `c`.`id`, `c`.`alias`) ELSE `c`.`id` END as `slug`
 FROM `rgasp1_categories` AS `s`
 INNER JOIN `rgasp1_categories` AS `c` ON (`s`.`lft` < `c`.`lft` AND `c`.`lft` < `s`.`rgt` AND `c`.` language ` IN (:preparedArray1,:preparedArray2)) OR (`c`.`lft` <= `s`.`lft` AND `s`.`rgt` <= `c`.`rgt`)
 WHERE (`c`.`extension` = :extension OR `c`.`extension` = 'system' ) AND `c`.`published` = 1 AND `s`.`id` = :id
-ORDER BY `c`.`lft` 255μs 3.91KB Params /libraries/src/Categories/Categories.php:375 Copy
+ORDER BY `c`.`lft` 356μs 3.91KB Params /libraries/src/Categories/Categories.php:375 Copy
 SELECT `alias`
 FROM `rgasp1_content`
-WHERE `id` = :id 74μs 1.31KB Params /components/com_content/src/Service/Router.php:289 Copy
+WHERE `id` = :id 123μs 1.31KB Params /components/com_content/src/Service/Router.php:289 Copy
 SELECT `id`,`home`,`template`,`s`.`params`,`inheritable`,`parent`
 FROM `rgasp1_template_styles` AS `s`
 LEFT JOIN `rgasp1_extensions` AS `e` ON `e`.`element` = `s`.`template` AND `e`.`type` = 'template' AND `e`.`client_id` = `s`.`client_id`
-WHERE `s`.`client_id` = 0 AND `e`.`enabled` = 1 145μs 848B /administrator/components/com_templates/src/Model/StyleModel.php:718 Copy
+WHERE `s`.`client_id` = 0 AND `e`.`enabled` = 1 215μs 848B /administrator/components/com_templates/src/Model/StyleModel.php:718 Copy
 SELECT `id`,`name`,`rules`,`parent_id`
 FROM `rgasp1_assets`
-WHERE `name` IN (:preparedArray1,:preparedArray2,:preparedArray3,:preparedArray4,:preparedArray5,:preparedArray6,:preparedArray7,:preparedArray8,:preparedArray9,:preparedArray10,:preparedArray11,:preparedArray12,:preparedArray13,:preparedArray14,:preparedArray15,:preparedArray16,:preparedArray17,:preparedArray18,:preparedArray19,:preparedArray20,:preparedArray21,:preparedArray22,:preparedArray23,:preparedArray24,:preparedArray25,:preparedArray26,:preparedArray27,:preparedArray28,:preparedArray29,:preparedArray30,:preparedArray31,:preparedArray32,:preparedArray33,:preparedArray34,:preparedArray35,:preparedArray36,:preparedArray37,:preparedArray38,:preparedArray39) 298μs 7.44KB Params /libraries/src/Access/Access.php:357 Copy
+WHERE `name` IN (:preparedArray1,:preparedArray2,:preparedArray3,:preparedArray4,:preparedArray5,:preparedArray6,:preparedArray7,:preparedArray8,:preparedArray9,:preparedArray10,:preparedArray11,:preparedArray12,:preparedArray13,:preparedArray14,:preparedArray15,:preparedArray16,:preparedArray17,:preparedArray18,:preparedArray19,:preparedArray20,:preparedArray21,:preparedArray22,:preparedArray23,:preparedArray24,:preparedArray25,:preparedArray26,:preparedArray27,:preparedArray28,:preparedArray29,:preparedArray30,:preparedArray31,:preparedArray32,:preparedArray33,:preparedArray34,:preparedArray35,:preparedArray36,:preparedArray37,:preparedArray38,:preparedArray39) 333μs 7.44KB Params /libraries/src/Access/Access.php:357 Copy
 SELECT `id`,`name`,`rules`,`parent_id`
 FROM `rgasp1_assets`
-WHERE `name` LIKE :asset OR `name` = :extension OR `parent_id` = 0 1.84ms 245.48KB Params /libraries/src/Access/Access.php:301 Copy
-SHOW FULL COLUMNS FROM `rgasp1_content` 292μs 3.02KB /libraries/vendor/joomla/database/src/Mysqli/MysqliDriver.php:539 Copy
+WHERE `name` LIKE :asset OR `name` = :extension OR `parent_id` = 0 1.95ms 245.48KB Params /libraries/src/Access/Access.php:301 Copy
+SHOW FULL COLUMNS FROM `rgasp1_content` 342μs 3.02KB /libraries/vendor/joomla/database/src/Mysqli/MysqliDriver.php:539 Copy
 UPDATE `rgasp1_content`
 SET `hits` = (`hits` + 1 )
-WHERE `id` = '3496' 1.46ms 48B /libraries/src/Table/Table.php:1411 Copy
+WHERE `id` = '3496' 1.96ms 48B /libraries/src/Table/Table.php:1411 Copy
 SELECT `a`.`id`,`a`.`asset_id`,`a`.`title`,`a`.`alias`,`a`.`introtext`,`a`.`fulltext`,`a`.`state`,`a`.`catid`,`a`.`created`,`a`.`created_by`,`a`.`created_by_alias`,`a`.`modified`,`a`.`modified_by`,`a`.`checked_out`,`a`.`checked_out_time`,`a`.`publish_up`,`a`.`publish_down`,`a`.`images`,`a`.`urls`,`a`.`attribs`,`a`.`version`,`a`.`ordering`,`a`.`metakey`,`a`.`metadesc`,`a`.`access`,`a`.`hits`,`a`.`metadata`,`a`.`featured`,`a`.` language `,`fp`.`featured_up`,`fp`.`featured_down`,`c`.`title` AS `category_title`,`c`.`alias` AS `category_alias`,`c`.`access` AS `category_access`,`c`.` language ` AS `category_language`,`fp`.`ordering`,`u`.`name` AS `author`,`parent`.`title` AS `parent_title`,`parent`.`id` AS `parent_id`,`parent`.`path` AS `parent_route`,`parent`.`alias` AS `parent_alias`,`parent`.` language ` AS `parent_language`,ROUND(`v`.`rating_sum` / `v`.`rating_count`, 1 ) AS `rating`,`v`.`rating_count` AS `rating_count`
 FROM `rgasp1_content` AS `a`
 INNER JOIN `rgasp1_categories` AS `c` ON `c`.`id` = `a`.`catid`
@@ -569,21 +569,21 @@ WHERE
 (
 (`a`.`id` = :pk AND `c`.`published` > 0 AND `a`.` language ` IN (:preparedArray1,:preparedArray2)) AND
 (`a`.`publish_up` IS NULL OR `a`.`publish_up` <= :publishUp)) AND
-(`a`.`publish_down` IS NULL OR `a`.`publish_down` >= :publishDown) AND `a`.`state` IN (:preparedArray3,:preparedArray4) 249μs 6.19KB Params /components/com_content/src/Model/ArticleModel.php:216 Copy
+(`a`.`publish_down` IS NULL OR `a`.`publish_down` >= :publishDown) AND `a`.`state` IN (:preparedArray3,:preparedArray4) 337μs 6.19KB Params /components/com_content/src/Model/ArticleModel.php:216 Copy
 SELECT `c`.`id`,`c`.`asset_id`,`c`.`access`,`c`.`alias`,`c`.`checked_out`,`c`.`checked_out_time`,`c`.`created_time`,`c`.`created_user_id`,`c`.`description`,`c`.`extension`,`c`.`hits`,`c`.` language `,`c`.`level`,`c`.`lft`,`c`.`metadata`,`c`.`metadesc`,`c`.`metakey`,`c`.`modified_time`,`c`.`note`,`c`.`params`,`c`.`parent_id`,`c`.`path`,`c`.`published`,`c`.`rgt`,`c`.`title`,`c`.`modified_user_id`,`c`.`version`, CASE WHEN CHAR_LENGTH (`c`.`alias`) != 0 THEN CONCAT_WS ( ':' , `c`.`id`, `c`.`alias`) ELSE `c`.`id` END as `slug`
 FROM `rgasp1_categories` AS `s`
 INNER JOIN `rgasp1_categories` AS `c` ON (`s`.`lft` < `c`.`lft` AND `c`.`lft` < `s`.`rgt` AND `c`.` language ` IN (:preparedArray3,:preparedArray4)) OR (`c`.`lft` <= `s`.`lft` AND `s`.`rgt` <= `c`.`rgt`)
 WHERE (`c`.`extension` = :extension OR `c`.`extension` = 'system' ) AND `c`.`access` IN (:preparedArray1,:preparedArray2) AND `c`.`published` = 1 AND `s`.`id` = :id
-ORDER BY `c`.`lft` 254μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
+ORDER BY `c`.`lft` 346μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
 SELECT `m`.`tag_id`,`t`. *
 FROM `rgasp1_contentitem_tag_map` AS `m`
 INNER JOIN `rgasp1_tags` AS `t` ON `m`.`tag_id` = `t`.`id`
-WHERE `m`.`type_alias` = :contentType AND `m`.`content_item_id` = :id AND `t`.`published` = 1 AND `t`.`access` IN (:preparedArray1,:preparedArray2) 201μs 3.97KB Params /libraries/src/Helper/TagsHelper.php:392 Copy
+WHERE `m`.`type_alias` = :contentType AND `m`.`content_item_id` = :id AND `t`.`published` = 1 AND `t`.`access` IN (:preparedArray1,:preparedArray2) 226μs 3.97KB Params /libraries/src/Helper/TagsHelper.php:392 Copy
 SELECT `c`.`id`,`c`.`asset_id`,`c`.`access`,`c`.`alias`,`c`.`checked_out`,`c`.`checked_out_time`,`c`.`created_time`,`c`.`created_user_id`,`c`.`description`,`c`.`extension`,`c`.`hits`,`c`.` language `,`c`.`level`,`c`.`lft`,`c`.`metadata`,`c`.`metadesc`,`c`.`metakey`,`c`.`modified_time`,`c`.`note`,`c`.`params`,`c`.`parent_id`,`c`.`path`,`c`.`published`,`c`.`rgt`,`c`.`title`,`c`.`modified_user_id`,`c`.`version`, CASE WHEN CHAR_LENGTH (`c`.`alias`) != 0 THEN CONCAT_WS ( ':' , `c`.`id`, `c`.`alias`) ELSE `c`.`id` END as `slug`
 FROM `rgasp1_categories` AS `s`
 INNER JOIN `rgasp1_categories` AS `c` ON (`s`.`lft` < `c`.`lft` AND `c`.`lft` < `s`.`rgt` AND `c`.` language ` IN (:preparedArray3,:preparedArray4)) OR (`c`.`lft` <= `s`.`lft` AND `s`.`rgt` <= `c`.`rgt`)
 WHERE (`c`.`extension` = :extension OR `c`.`extension` = 'system' ) AND `c`.`access` IN (:preparedArray1,:preparedArray2) AND `c`.`published` = 1 AND `s`.`id` = :id
-ORDER BY `c`.`lft` 246μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
+ORDER BY `c`.`lft` 276μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
 SELECT DISTINCT a.id, a.title, a.name, a.checked_out, a.checked_out_time, a.note, a.state, a.access, a.created_time, a.created_user_id, a.ordering, a.language, a.fieldparams, a.params, a.type, a.default_value, a.context, a.group_id, a.label, a.description, a.required, a.only_use_in_subform,l.title AS language_title, l.image AS language_image,uc.name AS editor,ag.title AS access_level,ua.name AS author_name,g.title AS group_title, g.access as group_access, g.state AS group_state, g.note as group_note
 FROM rgasp1_fields AS a
 LEFT JOIN `rgasp1_languages` AS l ON l.lang_code = a.language
@@ -597,25 +597,25 @@ WHERE
 (`a`.`context` = :context AND (`fc`.`category_id` IS NULL OR `fc`.`category_id` IN (:preparedArray1,:preparedArray2)) AND `a`.`access` IN (:preparedArray3,:preparedArray4)) AND
 (`a`.`group_id` = 0 OR `g`.`access` IN (:preparedArray5,:preparedArray6)) AND `a`.`state` = :state) AND
 (`a`.`group_id` = 0 OR `g`.`state` = :gstate) AND `a`.`only_use_in_subform` = :only_use_in_subform AND `a`.` language ` IN (:preparedArray7,:preparedArray8)
-ORDER BY a.ordering ASC 603μs 4.81KB Params /libraries/src/MVC/Model/BaseDatabaseModel.php:164 Copy
+ORDER BY a.ordering ASC 659μs 4.81KB Params /libraries/src/MVC/Model/BaseDatabaseModel.php:164 Copy
 SELECT `c`.`id`,`c`.`asset_id`,`c`.`access`,`c`.`alias`,`c`.`checked_out`,`c`.`checked_out_time`,`c`.`created_time`,`c`.`created_user_id`,`c`.`description`,`c`.`extension`,`c`.`hits`,`c`.` language `,`c`.`level`,`c`.`lft`,`c`.`metadata`,`c`.`metadesc`,`c`.`metakey`,`c`.`modified_time`,`c`.`note`,`c`.`params`,`c`.`parent_id`,`c`.`path`,`c`.`published`,`c`.`rgt`,`c`.`title`,`c`.`modified_user_id`,`c`.`version`, CASE WHEN CHAR_LENGTH (`c`.`alias`) != 0 THEN CONCAT_WS ( ':' , `c`.`id`, `c`.`alias`) ELSE `c`.`id` END as `slug`
 FROM `rgasp1_categories` AS `s`
 INNER JOIN `rgasp1_categories` AS `c` ON (`s`.`lft` < `c`.`lft` AND `c`.`lft` < `s`.`rgt` AND `c`.` language ` IN (:preparedArray3,:preparedArray4)) OR (`c`.`lft` <= `s`.`lft` AND `s`.`rgt` <= `c`.`rgt`)
 WHERE (`c`.`extension` = :extension OR `c`.`extension` = 'system' ) AND `c`.`access` IN (:preparedArray1,:preparedArray2) AND `c`.`published` = 1 AND `s`.`id` = :id
-ORDER BY `c`.`lft` 277μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
+ORDER BY `c`.`lft` 291μs 3.97KB Params /libraries/src/Categories/Categories.php:375 Copy
 SELECT ` language `,`id`
 FROM `rgasp1_menu`
-WHERE `home` = '1' AND `published` = 1 AND `client_id` = 0 223μs 624B /libraries/src/Language/Multilanguage.php:123 Copy
+WHERE `home` = '1' AND `published` = 1 AND `client_id` = 0 244μs 624B /libraries/src/Language/Multilanguage.php:123 Copy
 SELECT `alias`,`catid`
 FROM rgasp1_content
-WHERE `id` = :key 84μs 1.37KB Params /libraries/src/Component/Router/Rules/PreprocessRules.php:123 Copy
+WHERE `id` = :key 99μs 1.37KB Params /libraries/src/Component/Router/Rules/PreprocessRules.php:123 Copy
 SELECT `c2`.` language `, CONCAT_WS ( ':' , `c2`.`id`, `c2`.`alias`) AS `id`, CONCAT_WS ( ':' , `ca`.`id`, `ca`.`alias`) AS `catid`
 FROM `rgasp1_content` AS `c`
 INNER JOIN `rgasp1_associations` AS `a` ON `a`.`id` = `c`.`id` AND `a`.`context` = :context
 INNER JOIN `rgasp1_associations` AS `a2` ON `a`.`key` = `a2`.`key`
 INNER JOIN `rgasp1_content` AS `c2` ON `a2`.`id` = `c2`.`id`
 INNER JOIN `rgasp1_categories` AS `ca` ON `c2`.`catid` = `ca`.`id` AND `ca`.`extension` = :extension2
-WHERE `c`.`id` = :id AND c2.access IN ( 1 , 5 ) AND c2.language != 'it-IT' AND (c2.publish_up IS NULL OR c2.publish_up <= '2026-12-13 04:23:51' ) AND (c2.publish_down IS NULL OR c2.publish_down >= '2026-12-13 04:23:51' ) AND c2.state = 1 153μs 1.47KB Params /libraries/src/Language/Associations.php:145 Copy
+WHERE `c`.`id` = :id AND c2.access IN ( 1 , 5 ) AND c2.language != 'it-IT' AND (c2.publish_up IS NULL OR c2.publish_up <= '2026-12-14 04:21:48' ) AND (c2.publish_down IS NULL OR c2.publish_down >= '2026-12-14 04:21:48' ) AND c2.state = 1 187μs 1.47KB Params /libraries/src/Language/Associations.php:145 Copy
 SELECT `m`.`id`,`m`.`title`,`m`.` module `,`m`.`position`,`m`.`content`,`m`.`showtitle`,`m`.`params`,`mm`.`menuid`
 FROM `rgasp1_modules` AS `m`
 LEFT JOIN `rgasp1_modules_menu` AS `mm` ON `mm`.`moduleid` = `m`.`id`
@@ -627,7 +627,7 @@ WHERE
 (`m`.`publish_up` IS NULL OR `m`.`publish_up` <= :publishUp)) AND
 (`m`.`publish_down` IS NULL OR `m`.`publish_down` >= :publishDown)) AND
 (`mm`.`menuid` = :itemId OR `mm`.`menuid` <= 0 ) AND `m`.` language ` IN (:preparedArray3,:preparedArray4)
-ORDER BY `m`.`position`,`m`.`ordering` 381μs 18.16KB Params /libraries/src/Cache/Controller/CallbackController.php:51 Copy
+ORDER BY `m`.`position`,`m`.`ordering` 560μs 18.16KB Params /libraries/src/Cache/Controller/CallbackController.php:51 Copy
 SELECT DISTINCT a.id, a.title, a.name, a.checked_out, a.checked_out_time, a.note, a.state, a.access, a.created_time, a.created_user_id, a.ordering, a.language, a.fieldparams, a.params, a.type, a.default_value, a.context, a.group_id, a.label, a.description, a.required, a.only_use_in_subform,l.title AS language_title, l.image AS language_image,uc.name AS editor,ag.title AS access_level,ua.name AS author_name,g.title AS group_title, g.access as group_access, g.state AS group_state, g.note as group_note
 FROM rgasp1_fields AS a
 LEFT JOIN `rgasp1_languages` AS l ON l.lang_code = a.language
@@ -640,20 +640,20 @@ WHERE
 (`a`.`context` = :context AND `a`.`access` IN (:preparedArray1,:preparedArray2)) AND
 (`a`.`group_id` = 0 OR `g`.`access` IN (:preparedArray3,:preparedArray4)) AND `a`.`state` = :state) AND
 (`a`.`group_id` = 0 OR `g`.`state` = :gstate) AND `a`.`only_use_in_subform` = :only_use_in_subform AND `a`.` language ` IN (:preparedArray5,:preparedArray6)
-ORDER BY a.ordering ASC 639μs 4.75KB Params /libraries/src/MVC/Model/BaseDatabaseModel.php:164 Copy
+ORDER BY a.ordering ASC 648μs 4.75KB Params /libraries/src/MVC/Model/BaseDatabaseModel.php:164 Copy
 SELECT `alias`,`catid`
 FROM rgasp1_content
-WHERE `id` = :key 114μs 1.37KB Params /libraries/src/Component/Router/Rules/PreprocessRules.php:123 Copy
+WHERE `id` = :key 111μs 1.37KB Params /libraries/src/Component/Router/Rules/PreprocessRules.php:123 Copy
 SELECT *
 FROM `rgasp1_schemaorg`
-WHERE `itemId` = :itemId AND `context` = :context 129μs 1.55KB Params /plugins/system/schemaorg/src/Extension/Schemaorg.php:442 Copy
+WHERE `itemId` = :itemId AND `context` = :context 148μs 1.55KB Params /plugins/system/schemaorg/src/Extension/Schemaorg.php:442 Copy
 SELECT SUM ( CASE WHEN `a`.`next_execution` <= :now THEN 1 ELSE 0 END ) AS due_count, SUM ( CASE WHEN `a`.`locked` IS NOT NULL AND `a`.`locked` > :threshold THEN 1 ELSE 0 END ) AS locked_count
 FROM `rgasp1_scheduler_tasks` AS `a`
-WHERE `a`.`state` = 1 183μs 1.39KB Params /administrator/components/com_scheduler/src/Model/TasksModel.php:526 Copy
+WHERE `a`.`state` = 1 153μs 1.39KB Params /administrator/components/com_scheduler/src/Model/TasksModel.php:526 Copy
 SELECT `session_id`
 FROM `rgasp1_session`
-WHERE `session_id` = ? 123μs 3.5KB Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:277 Copy
+WHERE `session_id` = ? 114μs 3.5KB Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:277 Copy
 UPDATE `rgasp1_session`
 SET `data` = ?
 , ` time ` = ?
-WHERE `session_id` = ? 1.69ms 592B Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:301 Copy
+WHERE `session_id` = ? 2.01ms 592B Params /libraries/vendor/joomla/session/src/Handler/DatabaseHandler.php:301 Copy
