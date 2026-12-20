@@ -1,6 +1,6 @@
 {
  "regione": "veneto",
- "aggiornato": "2026-12-20T04:52:26.086Z",
+ "aggiornato": "2026-12-20T16:31:33.318Z",
  "pagine": [
   {
    "asl": "belluno",
@@ -11,7 +11,7 @@
    "titolo": "Homepage ULSS 1 Dolomiti",
    "sha": "8da24a9bb1563e45492d7c7a6e3755cb37ad4cbc829667159cca0333b5622f1f",
    "caratteri": 20437,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "belluno",
@@ -469,7 +469,7 @@
    "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
    "sha": "86db5bd7e03087599231aa4550b0fffbb8d81c75ced3981c5c8ffc6aafc98c23",
    "caratteri": 5586,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "venezia",
@@ -499,13 +499,12 @@
    "asl": "venezia",
    "url": "https://www.aulss4.veneto.it/home/dettaglio/servizi/screening-oncologici",
    "controllata": "2026-12-20",
-   "browser": true,
    "http": 200,
    "file": "venezia/1e68a152143d.txt",
-   "titolo": "Screening Oncologici",
-   "sha": "842921f5d4b319bf70d2322c5c538388adfce7a5d649640770e80589aa4d9616",
-   "caratteri": 6333,
-   "cambiata": false
+   "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
+   "sha": "6bc2275696536324da914a4390835a8856b32ef9c71aa40dd59c0c5b84156a8f",
+   "caratteri": 45,
+   "cambiata": true
   },
   {
    "asl": "venezia",
@@ -608,11 +607,12 @@
    "asl": "venezia",
    "url": "https://www.aulss3.veneto.it/come-fare-per/prenotazioni",
    "controllata": "2026-12-20",
+   "browser": true,
    "http": 200,
    "file": "venezia/94b10fd120ae.txt",
-   "titolo": "myPortal | ULSS 3 SERENISSIMA",
-   "sha": "8357c3df048ee62b237df5f1c0798f7afb9809f7a40dee8a34997fae5c66edcc",
-   "caratteri": 29,
+   "titolo": "ULSS 3 SERENISSIMA - Prenotare o disdire una prestazione",
+   "sha": "0787f821893d9c80193a36abb47a8190e8cfa92a3b5e5f174d2cdf17f006fffb",
+   "caratteri": 3909,
    "cambiata": true
   },
   {
@@ -722,7 +722,7 @@
    "titolo": "Azienda ULSS n. 4 Veneto Orientale - Prenotare gli esami di laboratorio",
    "sha": "73e8ee2c3e9b9dadf958c382a4b7f2a7ab8f647e5871ceadafba73ecd3e11877",
    "caratteri": 4835,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "venezia",
@@ -752,13 +752,12 @@
    "asl": "venezia",
    "url": "https://www.aulss4.veneto.it/home/numeri-utili/cup",
    "controllata": "2026-12-20",
-   "browser": true,
    "http": 200,
    "file": "venezia/49f71094169d.txt",
-   "titolo": "Azienda ULSS n. 4 Veneto Orientale - Casse CUP e rubrica dei CUP telefonici",
-   "sha": "b52ce70e91e28ee27d47ccba2b35c8c31383e4adba13d375337e57bb9a30b465",
-   "caratteri": 3316,
-   "cambiata": false
+   "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
+   "sha": "6bc2275696536324da914a4390835a8856b32ef9c71aa40dd59c0c5b84156a8f",
+   "caratteri": 45,
+   "cambiata": true
   },
   {
    "asl": "venezia",
@@ -802,11 +801,13 @@
    "asl": "venezia",
    "url": "https://www.aulss4.veneto.it/home/numeri-utili/centralini",
    "controllata": "2026-12-20",
+   "browser": true,
    "http": 200,
+   "finale": "https://www.aulss4.veneto.it/home",
    "file": "venezia/b9e4061ecc1c.txt",
    "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
-   "sha": "6bc2275696536324da914a4390835a8856b32ef9c71aa40dd59c0c5b84156a8f",
-   "caratteri": 45,
+   "sha": "86db5bd7e03087599231aa4550b0fffbb8d81c75ced3981c5c8ffc6aafc98c23",
+   "caratteri": 5586,
    "cambiata": true
   },
   {
@@ -839,11 +840,13 @@
    "asl": "venezia",
    "url": "https://www.aulss4.veneto.it/dettaglio/contenuto/richiedere-la-cartella-clinica",
    "controllata": "2026-12-20",
+   "browser": true,
    "http": 200,
+   "finale": "https://www.aulss4.veneto.it/home",
    "file": "venezia/901abe8bfa4a.txt",
    "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
-   "sha": "6bc2275696536324da914a4390835a8856b32ef9c71aa40dd59c0c5b84156a8f",
-   "caratteri": 45,
+   "sha": "86db5bd7e03087599231aa4550b0fffbb8d81c75ced3981c5c8ffc6aafc98c23",
+   "caratteri": 5586,
    "cambiata": true
   },
   {
@@ -868,7 +871,7 @@
    "titolo": "Azienda ULSS n. 4 Veneto Orientale - Case della Comunità",
    "sha": "29ad99bcc7cc69f17cc55c30eb885b44c77f2e14e91751b524b67d7da70f754f",
    "caratteri": 4826,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "rovigo",
@@ -2077,12 +2080,13 @@
    "asl": "ulss4-veneto-orientale",
    "url": "https://aulss4.veneto.it/amministrazione/urp-ufficio-relazioni-con-il-pubblico",
    "controllata": "2026-12-20",
+   "browser": true,
    "http": 200,
    "finale": "https://www.aulss4.veneto.it/servizionline/urp-ufficio-relazioni-con-il-pubblico",
    "file": "ulss4-veneto-orientale/56a4d3d36924.txt",
-   "titolo": "myPortal | Azienda ULSS n. 4 Veneto Orientale",
-   "sha": "6bc2275696536324da914a4390835a8856b32ef9c71aa40dd59c0c5b84156a8f",
-   "caratteri": 45,
+   "titolo": "Contattare l'Ufficio relazioni con il pubblico (URP)",
+   "sha": "b1a39e13ca7163f5e0ec380b0cd0fef4846fa3b8ddc72232ce20b474430f38db",
+   "caratteri": 6861,
    "cambiata": true
   },
   {

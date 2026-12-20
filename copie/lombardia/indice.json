@@ -1,6 +1,6 @@
 {
  "regione": "lombardia",
- "aggiornato": "2026-12-20T03:38:58.127Z",
+ "aggiornato": "2026-12-20T15:20:02.748Z",
  "pagine": [
   {
    "asl": "bergamo",
@@ -160,7 +160,7 @@
    "http": 200,
    "file": "bergamo/1f85c98b9e36.txt",
    "titolo": "Home Page | ASST Papa Giovanni XXIII",
-   "sha": "8866855f439fd2a7746a62a5d29154da86655d6f9a049d962445a9d736fb2742",
+   "sha": "8171d78036864fb10b7837b39c5b04aaadb64804555e0fddea1fa32a85935c9e",
    "caratteri": 331949,
    "cambiata": true
   },
@@ -1620,7 +1620,7 @@
    "titolo": "ASST Lariana",
    "sha": "dd4d2bd83260a38dbc8867d9a770be790a67c5b5cbb8c6511a2de75c7e59ca57",
    "caratteri": 8027,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "como",
@@ -2629,7 +2629,7 @@
      "testo": "Carta dei Servizi Casa di Comunità Introbio"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2651,7 +2651,7 @@
    "titolo": "ASST Lecco – Regione Lombardia",
    "sha": "6092e89726d446b44ef90f4bade41c2f87e9d2e2010b1e4515421c7672888d80",
    "caratteri": 20393,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2692,7 +2692,7 @@
    "titolo": "PRENOTAZIONI – ASST Lecco",
    "sha": "bc68046be524b0de32c5b04380000efbf5d1e50980da9324dc2c381fd03d37aa",
    "caratteri": 27127,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2785,7 +2785,7 @@
      "testo": "Questionari gradimento degenza anno 2018"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2808,7 +2808,7 @@
      "testo": "questa nota per i residenti fuori regione non iscritti al Servizio Sanitario Regionale"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2825,7 +2825,7 @@
      "testo": "VADEMECUM DI UTILIZZO DEGLI STRUMENTI OPERATIVI NELL¿AMBITO DELLE CURE PALLIATIVE, DI CUI ALLA DGR N. 6585 DEL 27/07/202"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2850,7 +2850,7 @@
    "titolo": "ASST Lecco – Regione Lombardia",
    "sha": "6092e89726d446b44ef90f4bade41c2f87e9d2e2010b1e4515421c7672888d80",
    "caratteri": 20393,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2862,7 +2862,7 @@
    "titolo": "ASST Lecco – Regione Lombardia",
    "sha": "6092e89726d446b44ef90f4bade41c2f87e9d2e2010b1e4515421c7672888d80",
    "caratteri": 20393,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -2995,7 +2995,7 @@
      "testo": "Monitoraggio luglio 2026"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -3077,7 +3077,7 @@
      "testo": "Onkologische screeningprogramme, die im gebiet der ats brianza aktiv sind"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "lecco",
@@ -4562,22 +4562,34 @@
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 3374 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/58610140905d.txt",
+   "titolo": "ASST Melegnano Martesana",
+   "sha": "42f59b5a9f8af7dea5ae3e497d5e8ca68ef29f771f590fd6ba77974a1f9a39ab",
+   "caratteri": 7945,
+   "cambiata": true
   },
   {
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/servizi-territoriali/urp-ufficio-relazioni-con-il-pubblico-32",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 2073 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/3eee4e95bfe1.txt",
+   "titolo": "URP - Ufficio Relazioni con il Pubblico - ASST Melegnano Martesana",
+   "sha": "25cfe3d141cf5d7893c25a4042ac7735a7695026cd5b7df91170fa23a962fbd2",
+   "caratteri": 7190,
+   "cambiata": true
   },
   {
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/servizi-territoriali/punto-unico-di-accesso-pua-20",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 3131 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/36bf45b8b2fd.txt",
+   "titolo": "Punto Unico di Accesso PUA - ASST Melegnano Martesana",
+   "sha": "36acf15c1124d7be69b9454f6b9d800963a7f9d6140d19e2d29c8c0846054fa0",
+   "caratteri": 9148,
+   "cambiata": true
   },
   {
    "asl": "milano",
@@ -5253,22 +5265,35 @@
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/servizi-territoriali/prenotazioni-cup-23",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 3154 ms: Couldn't connect to server"
+   "http": 200,
+   "finale": "https://www.asst-melegnano-martesana.it/servizi-territoriali/centro-prenotazioni-cup-23",
+   "file": "milano/024f541bb40a.txt",
+   "titolo": "Centro Prenotazioni - CUP - ASST Melegnano Martesana",
+   "sha": "321291e8c1acaa53f611ea396cfe0d821a89d7e92433590df6aa4acd1207ecdf",
+   "caratteri": 9002,
+   "cambiata": true
   },
   {
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/servizi-territoriali/continuita-assistenziale-ex-guardia-medica-8",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 3095 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/b1f81ac8b1c0.txt",
+   "titolo": "Continuità Assistenziale – ex Guardia Medica - ASST Melegnano Martesana",
+   "sha": "8b0d6ae4e7b123e36cf905b99c8616935ab973db87720bcd15f94e826bc1c48c",
+   "caratteri": 8015,
+   "cambiata": true
   },
   {
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/servizi-territoriali/cure-domiciliari-adi-9",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 3113 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/40e6e7a51547.txt",
+   "titolo": "Cure Domiciliari A.D.I. - ASST Melegnano Martesana",
+   "sha": "603dbbfe0d9cf109e4b2c611fa6c658e1c2fdc8d72330ed75465a1ee63d13781",
+   "caratteri": 10517,
+   "cambiata": true
   },
   {
    "asl": "milano",
@@ -5670,8 +5695,12 @@
    "asl": "milano",
    "url": "https://www.asst-melegnano-martesana.it/amministrazione-trasparente/servizi-erogati-148/liste-di-attesa-152",
    "controllata": "2026-12-20",
-   "http": 0,
-   "errore": "curl: (7) Failed to connect to www.asst-melegnano-martesana.it port 443 after 1732 ms: Couldn't connect to server"
+   "http": 200,
+   "file": "milano/91bb0d244f6b.txt",
+   "titolo": "Liste di attesa - ASST Melegnano Martesana",
+   "sha": "dcb14d1d8772b84eb661fec37931a8d0942e58b0f70ce6a8e77bd7e5b19e00a9",
+   "caratteri": 7312,
+   "cambiata": true
   },
   {
    "asl": "milano",
@@ -6320,7 +6349,7 @@
      "testo": "VADEMECUM DI UTILIZZO DEGLI STRUMENTI OPERATIVI NELL¿AMBITO DELLE CURE PALLIATIVE, DI CUI ALLA DGR N. 6585 DEL 27/07/202"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "monza-brianza",
@@ -6414,7 +6443,7 @@
      "testo": "questa nota per i residenti fuori regione non iscritti al Servizio Sanitario Regionale"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "monza-brianza",
@@ -6434,7 +6463,7 @@
    "url": "https://www.asst-monza.it/",
    "controllata": "2026-12-20",
    "http": 0,
-   "errore": "curl: (28) Connection timed out after 30002 milliseconds"
+   "errore": "curl: (28) Connection timed out after 30003 milliseconds"
   },
   {
    "asl": "monza-brianza",
@@ -6448,7 +6477,7 @@
    "url": "https://asst-monza.it/come-prenotare",
    "controllata": "2026-12-20",
    "http": 0,
-   "errore": "curl: (28) Connection timed out after 30003 milliseconds"
+   "errore": "curl: (28) Connection timed out after 30002 milliseconds"
   },
   {
    "asl": "monza-brianza",
@@ -6572,7 +6601,7 @@
      "testo": "Onkologische screeningprogramme, die im gebiet der ats brianza aktiv sind"
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "monza-brianza",
@@ -7709,7 +7738,7 @@
    "titolo": "URP - Varese - ASST Settelaghi - ASST Settelaghi",
    "sha": "1a32939b112dcd54f5c821cca5ac3590b9add9a7fc094e82005231f472354236",
    "caratteri": 3473,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "varese",
@@ -7772,7 +7801,7 @@
      "testo": ""
     }
    ],
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "varese",
@@ -7781,8 +7810,8 @@
    "http": 200,
    "file": "varese/eb494f844be9.txt",
    "titolo": "URP - Ufficio Relazioni con il Pubblico - ASST Valle Olona",
-   "sha": "fb876e2da271cd631ff4398e1c3039dbf9a413e77e1d37eff356dad6c23b18a2",
-   "caratteri": 6013,
+   "sha": "cdfe0a07bcdb81dbbd834921bb810f341f9691f2146d3ad6ceebfbac67be9fdf",
+   "caratteri": 6003,
    "link_pdf": [
     {
      "url": "https://www.asst-valleolona.it/wp-content/uploads/2023/08/A0652_P13_Pd01_MS06-Opuscolo-rifiuti-sanitari-pericolosi.pdf",
@@ -7883,7 +7912,7 @@
    "http": 200,
    "file": "varese/2e15c4f801d9.txt",
    "titolo": "Servizi Sanitari e Assistenza Medica - ASST Settelaghi - ASST Settelaghi",
-   "sha": "2d1fb1fc75bb9cd2f4d27d7e9cc00a26474a737ce80fc31464d957a3348f2713",
+   "sha": "a688e3b98d1dd1a42330df2755aaca48a7d3200267ce7bb696aa4260119508be",
    "caratteri": 5400,
    "cambiata": true
   },
@@ -7919,9 +7948,9 @@
    "finale": "https://www.asst-settelaghi.it/sedi/cup-ospedale-di-circolo",
    "file": "varese/4d1415008a2b.txt",
    "titolo": "CUP - Ospedale di Circolo - ASST Settelaghi - ASST Settelaghi",
-   "sha": "0725bfc33b1dac7186a95fb7d0157c7f22cefa4edb3ec9ce33235a36f5d0fb75",
-   "caratteri": 2609,
-   "cambiata": false
+   "sha": "e0ea97b331cf6e3f4e7c6c1dcd3c0f565807500e71a3b1ef54c8f9359bbefc9f",
+   "caratteri": 2608,
+   "cambiata": true
   },
   {
    "asl": "varese",
@@ -7930,9 +7959,9 @@
    "http": 200,
    "file": "varese/448fa8f9d06c.txt",
    "titolo": "Continuità assistenziale - Casa di Comunità di Gazzada Schianno - ASST Settelaghi - ASST Settelaghi",
-   "sha": "a84a9f7e282f6f3c248fd537c084a7b936be48b8c8c8fb7b2d227e90ded10641",
-   "caratteri": 6411,
-   "cambiata": false
+   "sha": "4d9d73a42c532b98ab1a19445d6cdd317e417563d3fca90a54f5f2f70b722ef1",
+   "caratteri": 6410,
+   "cambiata": true
   },
   {
    "asl": "varese",
@@ -7953,8 +7982,8 @@
    "http": 200,
    "file": "varese/625ee56036b9.txt",
    "titolo": "Home - ASST Valle Olona",
-   "sha": "6afad65574554f332543ffc35d43bf0816914822300bef81ef9a828d1ea305ff",
-   "caratteri": 4036,
+   "sha": "40d887894feaff215ef45656a87eca5a6ae0fe179db4bebf988ad88b36e2bdfb",
+   "caratteri": 4042,
    "link_pdf": [
     {
      "url": "https://www.asst-valleolona.it/wp-content/uploads/2026/09/Asst-Valleolona-Carta-dei-Servizi-Busto-Via-Stelvio-09.09.2026-Cartacea.pdf",
@@ -8049,7 +8078,7 @@
      "testo": ""
     }
    ],
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "varese",
@@ -8058,8 +8087,8 @@
    "http": 200,
    "file": "varese/f95fa7770007.txt",
    "titolo": "Prenotazione visite specialistiche ed esami - CUP - ASST Valle Olona",
-   "sha": "3fcf49da50a7ade0b469418596a1fb93ccd0629634a3bf07c6e61ed59c937688",
-   "caratteri": 3497,
+   "sha": "8b82794177b46ca9b79badecdcedc5a4b7a8f51fcf1519fe5273a569b5bcc847",
+   "caratteri": 3498,
    "link_pdf": [
     {
      "url": "https://www.asst-valleolona.it/wp-content/uploads/2023/08/A0652_P13_Pd01_MS06-Opuscolo-rifiuti-sanitari-pericolosi.pdf",
@@ -8229,8 +8258,8 @@
    "http": 200,
    "file": "varese/fa7343016054.txt",
    "titolo": "Liste di attesa - ASST Valle Olona",
-   "sha": "374dd9b8fb7824666ce84d7b983126e48943f0194f9432ca7840cfba5e72a3de",
-   "caratteri": 18049,
+   "sha": "b62a73334f12c3aca17661cbf6b884704dbcab4090031197ff00df6bb75e2a46",
+   "caratteri": 18048,
    "link_pdf": [
     {
      "url": "https://www.asst-valleolona.it/wp-content/uploads/2020/12/DGR1865del09_07_2019.pdf",
@@ -8341,7 +8370,7 @@
      "testo": ""
     }
    ],
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "varese",
