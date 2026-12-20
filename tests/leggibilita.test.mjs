@@ -5,6 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', '#39': "'", apos: "'", rsquo: '’', laquo: '«', raquo: '»', egrave: 'è', agrave: 'à', eacute: 'é', ugrave: 'ù', ograve: 'ò', igrave: 'ì', euro: '€', hellip: '…', ndash: '–', mdash: '—' };
 const BLOCK = /^(p|li|h[1-6]|td|th|dt|dd|div|summary|br|tr|ul|ol|section|details|table|blockquote|figcaption|label|button|option|legend|caption|aside|form|header|footer|nav)$/i;
@@ -155,7 +156,7 @@ const JARGON = [
   { re: /\bsollecitare\b/gi, word: 'sollecitare', meglio: 'chiedere di nuovo' },
 ];
 
-const ROOT = process.env.GS_ROOT || new URL('..', import.meta.url).pathname;
+const ROOT = process.env.GS_ROOT || fileURLToPath(new URL('..', import.meta.url)); // .pathname su Windows dà «/C:/…»
 const SOGLIA_PAGINA = 60;   // pagine HTML (testo scritto a mano, senza i blocchi di tools/pagine.mjs)
 const SOGLIA_JS = 65;       // testi delle schermate nei moduli JS (molti bottoni corti: punteggio più alto)
 const MIN_PAROLE = 80;      // sotto questa lunghezza il Gulpease non è affidabile

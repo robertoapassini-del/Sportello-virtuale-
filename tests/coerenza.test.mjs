@@ -299,7 +299,7 @@ test('nessuna parola della ricerca è sparita', () => {
   const ora = new Set(reg.modules.flatMap((m) => (m.keywords || '').split(/\s+/).filter(Boolean).map((w) => `${m.id} ${w}`)));
   const elenco = path.join(path.dirname(fileURLToPath(import.meta.url)), 'ricerca-parole.txt');
   if (process.env.PAROLE === 'scrivi') { writeFileSync(elenco, `${[...ora].sort().join('\n')}\n`); return; }
-  const prima = readFileSync(elenco, 'utf8').split('\n').filter(Boolean);
+  const prima = readFileSync(elenco, 'utf8').split(/\r?\n/).filter(Boolean); // su Windows il file ha fine riga CRLF
   const sparite = prima.filter((x) => !ora.has(x));
   assert.deepEqual(sparite, [], `parole tolte dalla ricerca:\n${sparite.join('\n')}`);
 });
