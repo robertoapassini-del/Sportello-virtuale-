@@ -2,6 +2,11 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 20/12/2026 — Vaccino antinfluenzale: fonte riletta; tre test che su Windows sbagliavano
+
+- `data/rules-prevenzione.json`, provenienza `vaccines.influenza`: andava ricontrollata entro il 30/11/2026 e faceva fallire `npm test` su ogni PR. Riletta per intero la circolare del Ministero della Salute «Prevenzione e controllo dell'influenza: raccomandazioni per la stagione 2026-2027» (prot. 0005134 del 23/06/2026, trovanorme.salute.gov.it): vaccino offerto gratis alle «Persone di età pari o superiore a 60 anni»; campagne «a partire dall'inizio di ottobre». Il sito diceva già così: nessuna frase cambiata. Nuova fonte, `proof: "testo"`, ricontrollo entro il 31/07/2027 (la circolare esce ogni anno verso giugno). Tolto il TODO sull'influenza da `notes_internal`.
+- Tre test fallivano solo su Windows, dove i file hanno fine riga CRLF: `tests/coerenza.test.mjs` (tutte le parole della ricerca risultavano sparite), `tests/seo.test.mjs` (frase sotto il titolo della home) e `tests/leggibilita.test.mjs` (percorso «C:\C:\…» da `.pathname`: ora usa `fileURLToPath`). Su GitHub passavano già.
+
 ## 14/12/2026 — controllo automatico dei contatti
 - Copie del server del 14/12/2026 (branch `copie-siti`). Controllate 869 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
 - Confermati 1.694 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-14, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
