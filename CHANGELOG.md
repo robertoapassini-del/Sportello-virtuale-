@@ -2,6 +2,10 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 20/12/2026 — Liste d'attesa: il piano della Sicilia non è ancora pubblicato
+
+- `data/rules.json`: 4 provenienze (`callback_days`, `max_wait_days`, `prescription_validity_days`, `regional_plan_due`) andavano ricontrollate entro il 22/12/2026, il termine per i piani regionali sulle liste d'attesa. Secondo un giornale (sicilianews.it, 16/12/2026) la giunta siciliana ha approvato il suo piano 2026-2028, ma il testo ufficiale non è ancora pubblicato: su qualitasiciliassr.it c'è solo il piano 2019-2021. Nessun valore cambiato: restano i tempi del piano nazionale. Ricontrollo spostato al 31/01/2027, con una nota in ogni provenienza.
+
 ## 20/12/2026 — Vaccino antinfluenzale: fonte riletta; tre test che su Windows sbagliavano
 
 - `data/rules-prevenzione.json`, provenienza `vaccines.influenza`: andava ricontrollata entro il 30/11/2026 e faceva fallire `npm test` su ogni PR. Riletta per intero la circolare del Ministero della Salute «Prevenzione e controllo dell'influenza: raccomandazioni per la stagione 2026-2027» (prot. 0005134 del 23/06/2026, trovanorme.salute.gov.it): vaccino offerto gratis alle «Persone di età pari o superiore a 60 anni»; campagne «a partire dall'inizio di ottobre». Il sito diceva già così: nessuna frase cambiata. Nuova fonte, `proof: "testo"`, ricontrollo entro il 31/07/2027 (la circolare esce ogni anno verso giugno). Tolto il TODO sull'influenza da `notes_internal`.
