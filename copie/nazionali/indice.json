@@ -1,6 +1,6 @@
 {
  "regione": "nazionali",
- "aggiornato": "2026-12-20T16:45:19.491Z",
+ "aggiornato": "2026-12-20T19:32:26.141Z",
  "pagine": [
   {
    "asl": "urgenze",
@@ -567,7 +567,7 @@
    "titolo": "Polizia Municipale - Comune di Palermo",
    "sha": "4568361ed6522338bd8bd9275b45bf346fed8b61f20791d310e241f43f02b833",
    "caratteri": 5909,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "regole-cure-fuori-regione",
@@ -814,7 +814,7 @@
    "finale": "https://sanitainsicilia.it/sanita-di-prossimita-a-enna-al-via-i-prelievi-di-sangue-a-domicilio-per-i-pazienti-fragili/",
    "file": "regole-domiciliare/a17dfcfe64c9.txt",
    "titolo": "Sanità di prossimità a Enna: al via i prelievi di sangue a domicilio per i pazienti fragili",
-   "sha": "91e052173a5cfbd22574dcf316f0442056ecc8c162391ce91f1ffc676247c6eb",
+   "sha": "298db70c84e0bade2c588c15e5f1aac636fedf60a47f87f879975f75783063e7",
    "caratteri": 5508,
    "cambiata": true
   },
@@ -1034,7 +1034,7 @@
    "http": 200,
    "file": "regole-esenzione/ee32fdd65028.txt",
    "titolo": "Esenzione dal ticket per visite ed esami in gravidanza | Regione Piemonte",
-   "sha": "d0d4da0c80272d267c5f8f6cc781892bbf1733cb59b0d6a577a9ab85f76eaa7c",
+   "sha": "45b97c1b077c2651c3df1976244c349fe80427be7762f458029f580dadf42123",
    "caratteri": 14657,
    "cambiata": true
   },
@@ -1045,7 +1045,7 @@
    "http": 200,
    "file": "regole-esenzione/75d7c08318ea.txt",
    "titolo": "Agenda di gravidanza | Regione Piemonte",
-   "sha": "5d3f6af51e65f7d0df6b08fdf5a99552a21d821dd243580f3d54afda7d1da437",
+   "sha": "c9613cf8af56a1ccf8e0e25d4e0ee72a2b286e85862633f294b7b5911f44ba58",
    "caratteri": 15111,
    "cambiata": true
   },
@@ -1324,7 +1324,7 @@
    "http": 200,
    "file": "regole-fascicolo-e-ricetta/d021709c72a2.txt",
    "titolo": "Ticket sui farmaci | Regione Piemonte",
-   "sha": "f2590a7cb982d515c474009d00e8a2a1b13faf408007c618eb0269ca64ae8fd4",
+   "sha": "f0d19eaa390002a8c98d52ccae39ce6f2bd820d6df33cf4087c7acfe7417c5b5",
    "caratteri": 14406,
    "cambiata": true
   },
@@ -2170,7 +2170,7 @@
    "controllata": "2026-12-20",
    "da_pagina": "https://www.aspbasilicata.it/servizi-on-line/portale-anagrafe-web/",
    "http": 0,
-   "errore": "curl: (28) Connection timed out after 60001 milliseconds"
+   "errore": "curl: (28) Connection timed out after 60002 milliseconds"
   },
   {
    "asl": "regole-palliative",
@@ -2241,7 +2241,7 @@
    "http": 200,
    "file": "regole-piano/0f06e59a557d.txt",
    "titolo": "Note AIFA | Agenzia Italiana del Farmaco",
-   "sha": "d8b5a264284e244457e94906651b011824ade764ea7061cb2301d2bd26a1c0c9",
+   "sha": "3c6d56a6bf14f686d8823a0402442d637c2f7d5662ff66786dc3fb3bde0c651d",
    "caratteri": 13991,
    "link_pdf": [
     {
@@ -2261,7 +2261,7 @@
      "testo": "Piano terapeutico per prescrizione SSN di Lamivudina (ex Nota 32 bis) [0.04 Mb] [PDF] >"
     }
    ],
-   "cambiata": false
+   "cambiata": true
   },
   {
    "asl": "regole-piano",
@@ -2521,7 +2521,7 @@
    "http": 200,
    "file": "regole-prevenzione/a8b3e7fb7065.txt",
    "titolo": "Obbligo vaccinale, le indicazioni operative per gli adempimenti dell'anno scolastico 2025-2026 | Regione Piemonte",
-   "sha": "6797e8f1ffdd4bd772730d8777e9f957ced85eb7bf86ffa65d0410282486156c",
+   "sha": "736e3b20e00ae3f9c6e77f7f76056c4047442339508b19f8617db52d68bf669f",
    "caratteri": 15595,
    "cambiata": true
   },
@@ -2576,7 +2576,7 @@
    "http": 200,
    "file": "regole-prevenzione/5129f546f754.txt",
    "titolo": "Consultori | Regione Piemonte",
-   "sha": "71da558f256428f36555289e731dbf769367569eef01f9d9b3333396ede04f88",
+   "sha": "1ae1677118d469929680bfe4be28cea90b08ec83e805a231e06a6e4a3984cdbc",
    "caratteri": 18316,
    "link_pdf": [
     {
@@ -2646,7 +2646,7 @@
    "sha": "cd575426a6aa4d2986609bdb415d958ac75e00e370813684dcc6319185abb4b8",
    "caratteri": 70202,
    "pdf": true,
-   "cambiata": true
+   "cambiata": false
   },
   {
    "asl": "regole-pronto-soccorso",
@@ -2929,7 +2929,7 @@
    "http": 200,
    "file": "regole-pronto-soccorso/6f2a28e1087b.txt",
    "titolo": "ASL Roma 2 - UOC Medicina d'Urgenza e Pronto Soccorso",
-   "sha": "08afa130f203260e3e26b05a7fc17b9355b3ade2df13d617d0fcff4a1cb3e191",
+   "sha": "78957f51fc5e80138f1e887fb7ef6c61758ea7b61e73b366a0c50e3c3ad052d2",
    "caratteri": 14507,
    "email_nascoste": 4,
    "cambiata": true
@@ -2962,7 +2962,7 @@
    "http": 200,
    "file": "regole-pronto-soccorso/3db9dee43359.txt",
    "titolo": "PRONTO SOCCORSO Teramo – Azienda Sanitaria Locale di Teramo",
-   "sha": "d90cf8e875148823e7b421eda3a8e239a86ae5806c65e28b3487f49e95773aa2",
+   "sha": "330f47444553d77a1806f76dd583b475cce7a056bb6e0f2101a4c5cd2a1556cb",
    "caratteri": 6338,
    "link_pdf": [
     {
@@ -3312,9 +3312,9 @@
    "http": 200,
    "file": "regole-ricorso/be52f8679d51.txt",
    "titolo": "Gazzetta Ufficiale",
-   "sha": "1660de78f1155ee0a2ee147eab36f52a676e3792f07c97b1abe265c83771f11d",
-   "caratteri": 3099,
-   "cambiata": false
+   "sha": "4b259004b55ac0496b86dff59cbc62aaee11c27ed4b8f982f5153b143d635759",
+   "caratteri": 3137,
+   "cambiata": true
   },
   {
    "asl": "regole-ricorso",
@@ -3434,7 +3434,7 @@
    "http": 200,
    "file": "regole-tessera-sanitaria/e766a7604ca0.txt",
    "titolo": "Assistenza sanitaria agli stranieri | Regione Piemonte",
-   "sha": "ed673596956f3654a15a21c80e47bef5c01579e1f4482a9a869e1c7d09e18714",
+   "sha": "fbd2370b8eefb34b1b3f787661f5544a7fd5fa5fe08d08d1c9802f1e36201ae0",
    "caratteri": 19370,
    "cambiata": true
   },
@@ -3948,7 +3948,7 @@
    "http": 200,
    "file": "tema-vaccini-bambini/a8b3e7fb7065.txt",
    "titolo": "Obbligo vaccinale, le indicazioni operative per gli adempimenti dell'anno scolastico 2025-2026 | Regione Piemonte",
-   "sha": "6797e8f1ffdd4bd772730d8777e9f957ced85eb7bf86ffa65d0410282486156c",
+   "sha": "736e3b20e00ae3f9c6e77f7f76056c4047442339508b19f8617db52d68bf669f",
    "caratteri": 15595,
    "cambiata": true
   },
@@ -4039,7 +4039,7 @@
    "http": 200,
    "file": "tema-gravidanza/ee32fdd65028.txt",
    "titolo": "Esenzione dal ticket per visite ed esami in gravidanza | Regione Piemonte",
-   "sha": "d0d4da0c80272d267c5f8f6cc781892bbf1733cb59b0d6a577a9ab85f76eaa7c",
+   "sha": "45b97c1b077c2651c3df1976244c349fe80427be7762f458029f580dadf42123",
    "caratteri": 14657,
    "cambiata": true
   },
@@ -4050,7 +4050,7 @@
    "http": 200,
    "file": "tema-gravidanza/75d7c08318ea.txt",
    "titolo": "Agenda di gravidanza | Regione Piemonte",
-   "sha": "5d3f6af51e65f7d0df6b08fdf5a99552a21d821dd243580f3d54afda7d1da437",
+   "sha": "c9613cf8af56a1ccf8e0e25d4e0ee72a2b286e85862633f294b7b5911f44ba58",
    "caratteri": 15111,
    "cambiata": true
   },
@@ -4238,7 +4238,7 @@
    "http": 200,
    "file": "tema-stranieri/e766a7604ca0.txt",
    "titolo": "Assistenza sanitaria agli stranieri | Regione Piemonte",
-   "sha": "ed673596956f3654a15a21c80e47bef5c01579e1f4482a9a869e1c7d09e18714",
+   "sha": "fbd2370b8eefb34b1b3f787661f5544a7fd5fa5fe08d08d1c9802f1e36201ae0",
    "caratteri": 19370,
    "cambiata": true
   },
@@ -4301,7 +4301,7 @@
    "http": 200,
    "file": "tema-consultorio/5129f546f754.txt",
    "titolo": "Consultori | Regione Piemonte",
-   "sha": "71da558f256428f36555289e731dbf769367569eef01f9d9b3333396ede04f88",
+   "sha": "1ae1677118d469929680bfe4be28cea90b08ec83e805a231e06a6e4a3984cdbc",
    "caratteri": 18316,
    "link_pdf": [
     {
