@@ -2,6 +2,23 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 21/12/2026 — controllo automatico dei contatti
+- Copie del server del 20/12/2026 (branch `copie-siti`). Controllate 870 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.680 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-20, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
+- Dubbi nuovi (un `todo` nell'azienda, decide una persona):
+  - Alessandria, URP: nei dati 0131 306711, 0142 434372, 0143 332379, 0131 865493; sulla pagina ora c'è solo il numero verde 800 234960 (poi 1 Alessandria, 2 Tortona, 3 Casale Monferrato e Valenza, 4 Novi Ligure, Acqui Terme e Ovada).
+  - Chieti, URP di Vasto: il numero 0873 308321 non è più nella pagina, che elenca solo Chieti, Lanciano e Ortona.
+  - Caltanissetta, centro screening: la pagina ora porta a quella dello screening del colon-retto, con il solo numero 0934 559410. Il numero 0934 506056 non c'è.
+  - Palermo, archivio cartelle cliniche di Villa Sofia e del Cervello: la pagina ora dà orari ed email, ma nessun telefono.
+  - Agrigento, anagrafe assistiti del Distretto di Agrigento (5 numeri): la pagina non ha risposto in tempo.
+  - ULSS 4 Veneto Orientale, guardia medica 800 311330: la copia della pagina è quasi vuota (pagina fatta con JavaScript).
+  - ASL TO3, URP: la pagina ora porta a `/urp-2/`; il numero 0121 235099 c'è ancora, basta aggiornare l'url.
+  - Caltanissetta, screening colon-retto: la pagina ora ha un altro indirizzo; il numero 0934 559410 c'è ancora, basta aggiornare l'url.
+- Dubbi già noti, ancora aperti (già nel `todo`): numeri diversi a Napoli 2 Nord (URP), Gorizia (Cormons), Rieti (Magliano Sabina), Cremona (Casalmaggiore), Alessandria (numero verde), Medio Campidano (centralino), Ogliastra (PUA di Tortolì), Bolzano (guardia medica), Milano (PUA di Rozzano); pagine che portano a un altro indirizzo a Imola, Lecce, Taranto, ULSS 4 (CUP), ASST Brianza, Alto Adige (Merano, CUPP, CUPP Prevenzione); numeri che la pagina mostra solo con JavaScript a Enna; Caltanissetta (centralino e URP), Ragusa (4 PUA con `proof: "estratto"`), Firenze (Segretariato sociale Nord Ovest), Palermo (cartelle del Civico).
+- Pagine che non rispondono al server (numeri non ricontrollati, già nel `todo`): 404 ASST Bergamo Ovest e ASST Sette Laghi; 503 ASP di Reggio Calabria (URP) e screening dell'ASP di Trapani; 403 pagine della Regione Liguria; tempo scaduto vecchio sito dell'ASM di Matera, URP di Monza e (nuovo) ASP di Agrigento; homepage con 403 di ASP di Vibo Valentia e ASL VCO.
+- Orari nei dati diversi dalla pagina (solo segnalati): PUA di Maniago (nei dati mercoledì 13:30–15:30, sulla pagina 12:30–15:30); presidi di San Cataldo (nei dati martedì 9:30–12:30, sulla pagina 9:00–12:30); URP di Catania (nei dati lun–ven 9:30–12 e lunedì 15–16:30, sulla pagina lunedì 15–16:30, mercoledì e giovedì 10–12); URP di Grosseto e PUA di Augusta (la pagina non dà orari).
+- Titolo vuoto (la pagina risponde 200 e ha il testo): ASP di Catanzaro, homepage, guardia medica e PUA; comunicato sul 116117 usato da Cosenza e Vibo Valentia.
+
 ## 20/12/2026 — Vaccino antinfluenzale: fonte riletta; tre test che su Windows sbagliavano
 
 - `data/rules-prevenzione.json`, provenienza `vaccines.influenza`: andava ricontrollata entro il 30/11/2026 e faceva fallire `npm test` su ogni PR. Riletta per intero la circolare del Ministero della Salute «Prevenzione e controllo dell'influenza: raccomandazioni per la stagione 2026-2027» (prot. 0005134 del 23/06/2026, trovanorme.salute.gov.it): vaccino offerto gratis alle «Persone di età pari o superiore a 60 anni»; campagne «a partire dall'inizio di ottobre». Il sito diceva già così: nessuna frase cambiata. Nuova fonte, `proof: "testo"`, ricontrollo entro il 31/07/2027 (la circolare esce ogni anno verso giugno). Tolto il TODO sull'influenza da `notes_internal`.
