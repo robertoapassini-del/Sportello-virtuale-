@@ -24,6 +24,41 @@ Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 - Titoli e descrizioni con le parole che si cercano: «Visita fiscale: gli orari per dipendenti pubblici e privati», «Esenzione ticket: chi ne ha diritto, come si chiede, rinnovo», «Esenzione ticket: il rinnovo e la lettera dei controlli»; descrizione della pagina «se non ti trovano» con le tre assenze.
 - `tests/citazioni.txt`: «art. 1 | ?» (D.M. 11/12/2009, riletto sul testo).
 
+## 20/12/2026 — Vaccino antinfluenzale: fonte riletta; tre test che su Windows sbagliavano
+
+- `data/rules-prevenzione.json`, provenienza `vaccines.influenza`: andava ricontrollata entro il 30/11/2026 e faceva fallire `npm test` su ogni PR. Riletta per intero la circolare del Ministero della Salute «Prevenzione e controllo dell'influenza: raccomandazioni per la stagione 2026-2027» (prot. 0005134 del 23/06/2026, trovanorme.salute.gov.it): vaccino offerto gratis alle «Persone di età pari o superiore a 60 anni»; campagne «a partire dall'inizio di ottobre». Il sito diceva già così: nessuna frase cambiata. Nuova fonte, `proof: "testo"`, ricontrollo entro il 31/07/2027 (la circolare esce ogni anno verso giugno). Tolto il TODO sull'influenza da `notes_internal`.
+- Tre test fallivano solo su Windows, dove i file hanno fine riga CRLF: `tests/coerenza.test.mjs` (tutte le parole della ricerca risultavano sparite), `tests/seo.test.mjs` (frase sotto il titolo della home) e `tests/leggibilita.test.mjs` (percorso «C:\C:\…» da `.pathname`: ora usa `fileURLToPath`). Su GitHub passavano già.
+
+## 14/12/2026 — controllo automatico dei contatti
+- Copie del server del 14/12/2026 (branch `copie-siti`). Controllate 869 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.694 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-14, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
+- Dubbi: sul sito ora c'è un numero diverso per lo stesso ufficio (un `todo` nell'azienda, decide una persona):
+  - Napoli 2 Nord, URP: nei dati 081 18840933; sulla pagina dell'URP ora ci sono 081 18840226, 081 18840609, 081 18840248, 081 18840763, 081 18840764.
+  - Gorizia (ASUGI), anagrafe sanitaria di Cormons: nei dati 0481 629288; sulla pagina ora c'è 0481 648837.
+  - Rieti, PUA di Magliano Sabina: nei dati 0744 912286; sulla pagina ora c'è 0744 912222.
+  - Cremona, CUP della Casa di Comunità di Casalmaggiore: nei dati 0375 284120; sulla pagina ora c'è 0375 281821.
+  - Alessandria, URP: nei dati il numero verde 800 200330; sulla pagina ora c'è 800 234960.
+  - Medio Campidano, centralino: nei dati 070 93841; sulla pagina dei contatti ora c'è 070 93781.
+  - Ogliastra, PUA di Tortolì: nei dati 0782 600374; sulla pagina ora c'è 0782 451642.
+  - Bolzano, guardia medica: nei dati 0471 438288; sulla pagina ora c'è il 116117.
+  - Milano, PUA di Rozzano: sulla pagina c'è ancora 02 9805.8990 – 02 9805.8991 (già nel `todo` dal 26/10/2026).
+- Dubbi: pagine che non rispondono al server (numeri non ricontrollati, un `todo` nell'azienda):
+  - 404: ASST Bergamo Ovest (centralini, URP, cartelle cliniche, PUA); ASST Sette Laghi (Contact Center della Regione).
+  - 503: ASP di Reggio Calabria (URP); screening dell'ASP di Trapani; Azienda sanitaria dell'Alto Adige (Ospedale di Merano, CUPP, CUPP Prevenzione).
+  - 403: pagine della Regione Liguria (CUP Liguria, 116117 nel Tigullio, numeri delle Case della Comunità di Sanremo, Albenga, Cairo Montenotte, Pietra Ligure, Vado Ligure).
+  - Tempo scaduto: vecchio sito dell'ASM di Matera (Distretto di Policoro); URP della Fondazione San Gerardo di Monza.
+  - Homepage che non risponde (403): ASP di Vibo Valentia, ASL VCO (già nel `todo`).
+- Dubbi: pagine che ora portano a un altro indirizzo (numeri non ricontrollati, un `todo` nell'azienda): Imola (guardia medica, ora la homepage), Lecce (centralino e guardia medica, ora la homepage di sist.sanita.puglia.it), Taranto (protesica, ora la homepage di aress.sanita.puglia.it), ULSS 4 Veneto Orientale (CUP, ora la homepage), ASST Brianza (URP, già nel `todo`).
+- Dubbi solo segnalati (già noti, senza un numero nuovo): ASP di Enna (7 numeri, la pagina li mostra solo con JavaScript); Caltanissetta, centralino e URP (la pagina dell'URP non ha più il numero); Palermo, cartelle cliniche di Civico, Cervello e Villa Sofia; Ragusa, 4 PUA con `proof: "estratto"`; Firenze, Segretariato sociale Nord Ovest.
+- Orari nei dati che non sono nella pagina (solo segnalati): PUA di Maniago (13:30), PUA di Magliano Sabina (13:30), URP di Grosseto (9:30, 12:15), presidi di San Cataldo (9:30), URP di Catania (9:30), PUA di Augusta (16:30, già noto), Enna (screening e cartelle cliniche), Taranto e ULSS 4 (pagina spostata).
+- Titolo vuoto (la pagina risponde 200 e ha il testo): ASP di Catanzaro, homepage, guardia medica e PUA; comunicato sul 116117 usato da Cosenza e Vibo Valentia.
+- `npm test`: un controllo non passa, ma non dipende da questo giro: in `data/rules-prevenzione.json` la cifra «vaccines.influenza» andava ricontrollata entro il 30/11/2026.
+
+## 09/11/2026 — Home sul telefono: le schede subito
+
+- Sul telefono, sopra le schede c'era un muro di testo. Ora in alto restano il titolo, «Siamo volontari» e la regione. La descrizione si nasconde; la frase sulla regione va nel riquadro in fondo (`js/home.js`, `css/style.css`). Controllo nuovo in `tests/errori-noti.test.mjs`.
+- Sul telefono anche le schede delle aree sono più basse (icona e testo più piccoli): se ne vedono di più senza scorrere.
+
 ## 02/11/2026 — Legge 104: l'accertamento provvisorio se la visita tarda
 - Mancava, e un sito simile (legge104.it) lo spiega: con la vecchia procedura, se la commissione non decide entro 45 giorni dalla domanda, un medico specialista dell'azienda sanitaria fa un accertamento provvisorio, valido solo per permessi, sede di lavoro e congedo straordinario fino al verbale; alla visita si può chiedere anche un certificato provvisorio. Fonte: D.L. 324/1993, art. 2, commi 2, 3 e 3-quater, letto per intero su Normattiva il 02/11/2026 (45 giorni dal D.L. 90/2014, art. 25 c. 4). Il D.Lgs. 62/2024 non cita il D.L. 324/1993: per il nuovo regime la pagina non ne parla.
 - `data/rules-legge-104.json`: nuovo campo `accertamento_provvisorio_giorni` (45) con la provenienza e la fonte nell'elenco. `legge-104/come-si-ottiene/`: nuovo paragrafo «Se la visita tarda e ti servono i permessi». `legge-104/permessi/`: rimando dal requisito del verbale. `data/moduli.json`: parole della ricerca («certificato provvisorio», «visita in ritardo»). `tests/citazioni.txt`: 5 citazioni rilette sul testo.
