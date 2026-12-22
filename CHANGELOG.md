@@ -1228,11 +1228,6 @@ Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
-## 22/12/2026 — Liste d'attesa: ricontrollo del 22/12 e piano siciliano approvato
-
-- `data/rules.json`: quattro schede di provenienza andavano ricontrollate entro il 22/12/2026 e fermavano `npm test` per tutti. Tempi massimi, richiamata del CUP e validità della ricetta: il PNGLA 2026-2028 in vigore è lo stesso (pagina del Ministero aggiornata il 22/09/2026); nuova data di ricontrollo 31/03/2027.
-- Il 16/12/2026 la Giunta della Regione Siciliana ha approvato il piano regionale delle liste d'attesa 2026-2028 (notizie di stampa). Il testo ufficiale non è ancora stato letto: annotato in `regional_plan_due`, da leggere e riportare nel modulo per la Sicilia entro il 31/01/2027.
-
 ## 02/11/2026 — Valle d'Aosta: acceso assistenza-domiciliare, invalidità resta spenta
 - `data/regioni/valle-d-aosta/asl.json`: PUA della Regione in `contacts` `topic: "casa"` (numero verde 800 066214, lun–ven 8:30–16:30, info.pua@regione.vda.it), dalla copia del 01/11/2026 della pagina regionale «Assistenti sociali» (https://www.regione.vda.it/servsociali/famiglia/servizi/assistenti_sociali/default_i.asp). Acceso `assistenza-domiciliare` in `data/regioni/index.json`.
 - Invalidità civile: la pagina regionale «Invalidi civili, ciechi e sordomuti» (copia del 01/11/2026) dice che in Valle d'Aosta la domanda delle provvidenze va alla Regione (legge regionale 11/1999), non all'INPS. Il modulo nazionale non si adatta e resta spento, con il motivo nel `todo`.
