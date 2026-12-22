@@ -2,6 +2,11 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 22/12/2026 — Liste d'attesa: ricontrollo del 22/12 e piano siciliano approvato
+
+- `data/rules.json`: quattro schede di provenienza andavano ricontrollate entro il 22/12/2026 e fermavano `npm test` per tutti. Tempi massimi, richiamata del CUP e validità della ricetta: il PNGLA 2026-2028 in vigore è lo stesso (pagina del Ministero aggiornata il 22/09/2026); nuova data di ricontrollo 31/03/2027.
+- Il 16/12/2026 la Giunta della Regione Siciliana ha approvato il piano regionale delle liste d'attesa 2026-2028 (notizie di stampa). Il testo ufficiale non è ancora stato letto: annotato in `regional_plan_due`, da leggere e riportare nel modulo per la Sicilia entro il 31/01/2027.
+
 ## 20/12/2026 — Vaccino antinfluenzale: fonte riletta; tre test che su Windows sbagliavano
 
 - `data/rules-prevenzione.json`, provenienza `vaccines.influenza`: andava ricontrollata entro il 30/11/2026 e faceva fallire `npm test` su ogni PR. Riletta per intero la circolare del Ministero della Salute «Prevenzione e controllo dell'influenza: raccomandazioni per la stagione 2026-2027» (prot. 0005134 del 23/06/2026, trovanorme.salute.gov.it): vaccino offerto gratis alle «Persone di età pari o superiore a 60 anni»; campagne «a partire dall'inizio di ottobre». Il sito diceva già così: nessuna frase cambiata. Nuova fonte, `proof: "testo"`, ricontrollo entro il 31/07/2027 (la circolare esce ogni anno verso giugno). Tolto il TODO sull'influenza da `notes_internal`.
