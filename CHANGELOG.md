@@ -2,6 +2,27 @@
 
 Ogni modifica ai file `data/*.json` va annotata qui, con la fonte.
 
+## 28/12/2026 — controllo automatico dei contatti
+- Copie del server del 20/12/2026 (branch `copie-siti`). È l'ultima copia: dal 21/12 al 28/12 il server non ha caricato copie nuove. Da controllare il server in Italia.
+- Controllate 870 pagine: quelle dei contatti delle aziende e i link `site_url`, `info_url`, `guardia_medica_url`, `pua_url` di tutte le 20 regioni.
+- Confermati 1.707 numeri: sono nella copia della loro pagina. `verified` ora è 2026-12-20, `proof: "pagina"`. Nessun numero, indirizzo o orario cambiato.
+- Dubbi nuovi (un `todo` nell'azienda, decide una persona):
+  - Chieti, URP di Vasto: il numero 0873 308321 non è più nella pagina dell'URP. La pagina ora ha solo Chieti, Lanciano, Ortona e il numero verde 800 171718.
+  - Alessandria, URP di Alessandria, Casale Monferrato, Novi Ligure e Tortona: i numeri 0131 306711, 0142 434372, 0143 332379 e 0131 865493 non sono più nella pagina. Per tutte le sedi ora c'è solo il numero verde 800 234960.
+  - Caltanissetta, centro screening: la pagina ora porta a quella dello screening del colon-retto. Il numero 0934 506056 non c'è.
+  - ULSS 4 Veneto Orientale, numero verde 800 311330 della guardia medica: la copia della pagina è vuota (pagina fatta con JavaScript).
+  - Alto Adige, CUPP e CUPP Prevenzione (Bolzano, Bressanone, Merano, Brunico): le vecchie pagine ora portano al nuovo sito asdaa.it, e lì i numeri non ci sono. Solo il CUPP di Merano 0473 100100 è confermato.
+- Dubbi già noti, ancora uguali il 20/12 (il `todo` c'era già): Napoli 2 Nord (URP), Gorizia (anagrafe di Cormons), Rieti (PUA di Magliano Sabina), Cremona (CUP di Casalmaggiore), Alessandria (numero verde URP), Medio Campidano (centralino), Ogliastra (PUA di Tortolì), Bolzano (guardia medica), Milano (PUA di Rozzano), Firenze (segretariato sociale Nord Ovest), Palermo (cartelle cliniche), Caltanissetta (centralino e URP), Ragusa (4 PUA con `proof: "estratto"`), Enna (7 numeri, la pagina li mostra solo con JavaScript).
+- Pagine che non rispondono o portano alla homepage (numeri non ricontrollati, `todo` aggiornato al 20/12):
+  - 404: ASST Bergamo Ovest (centralini, URP, cartelle cliniche, PUA); ASST Sette Laghi (Contact Center della Regione).
+  - 503: ASP di Reggio Calabria (URP); screening dell'ASP di Trapani.
+  - 403: pagine della Regione Liguria (CUP Liguria, 116117 nel Tigullio, Case della Comunità di Sanremo, Albenga, Cairo Montenotte, Pietra Ligure, Vado Ligure); homepage dell'ASP di Vibo Valentia e dell'ASL VCO.
+  - Tempo scaduto: vecchio sito dell'ASM di Matera (Distretto di Policoro); URP della Fondazione San Gerardo di Monza; anagrafe assistiti del Distretto di Agrigento (5 numeri, nuovo questa settimana).
+  - Portano alla homepage: Imola (guardia medica), Lecce (centralino e guardia medica), Taranto (protesica), ULSS 4 (CUP), ASST Brianza (centralino).
+- Orari nei dati che non sono nella pagina (solo segnalati, già noti): PUA di Maniago (13:30), presidi di San Cataldo (9:30), PUA di Augusta (16:30), URP di Catania (9:30), URP di Grosseto (9:30, 12:15).
+- Titolo vuoto (la pagina risponde 200 e ha il testo): ASP di Catanzaro, homepage, guardia medica e PUA; comunicato sul 116117 usato da Cosenza e Vibo Valentia.
+- `npm test`: 208 controlli, tutti passati.
+
 ## 22/12/2026 — Liste d'attesa: ricontrollo del 22/12 e piano siciliano approvato
 
 - `data/rules.json`: quattro schede di provenienza andavano ricontrollate entro il 22/12/2026 e fermavano `npm test` per tutti. Tempi massimi, richiamata del CUP e validità della ricetta: il PNGLA 2026-2028 in vigore è lo stesso (pagina del Ministero aggiornata il 22/09/2026); nuova data di ricontrollo 31/03/2027.
